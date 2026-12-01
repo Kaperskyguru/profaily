@@ -17,10 +17,10 @@ export const mcpPage = {
     path: "/mcp",
   },
   hero: {
-    pill: "MCP server",
+    pill: "Now in Claude's connector directory",
     title: "Run your video schedule from ChatGPT or Claude",
     lede: "Connect Profaily to Claude, ChatGPT or any app that speaks MCP, then ask for what you want in plain words. What went out this week. A draft for every channel. A check of next week's plan. Profaily shows a preview before anything is scheduled, and waits for your yes.",
-    image: { src: shot("connect-claude", "add-dialog"), alt: "Claude's Add custom connector dialog with Profaily as the name and https://mcp.useprofaily.com/mcp as the server URL", w: 1600, h: 1322 },
+    image: { src: shot("connect-claude", "directory"), alt: "Profaily's page in Claude's connector directory: by Profaily, the agentic social media scheduler for short-form video, scanned by Anthropic, listed November 2026", w: 1600, h: 884 },
   },
   /** Real prompts, run in Claude on the Masteringbackend brand on 20 Nov 2026. */
   examples: [
@@ -126,8 +126,8 @@ export const mcpPage = {
     {
       app: "Claude",
       icon: "claude" as const,
-      steps: ["Open Plugins in Claude, then Add, then Add custom connector.", "Name it Profaily, paste the server URL and click Continue.", "Approve Profaily when it opens."],
-      plans: "Free (one custom connector), Pro, Max, Team and Enterprise.",
+      steps: ["Open Plugins in Claude and search for Profaily.", "Add it from Claude's connector directory. No URL to paste.", "Approve Profaily when it opens."],
+      plans: "Every Claude plan, on the web, desktop and mobile. On Team and Enterprise, an Owner adds it first.",
       guide: "/help/connect-claude",
     },
     {
@@ -152,7 +152,8 @@ export const mcpPage = {
   ],
   faq: [
     { q: "What is the Profaily MCP server?", a: "It's how AI apps talk to Profaily. MCP, the Model Context Protocol, is an open standard for connecting AI apps to other software. Add Profaily's server URL to Claude, ChatGPT or another MCP app, approve it once, and that app can read and manage your Profaily videos for you." },
-    { q: "Which AI apps work with Profaily?", a: "Claude, ChatGPT, Claude Code, Cursor and any other app that can add a remote MCP server with OAuth sign-in. Claude allows custom connectors on Free, Pro, Max, Team and Enterprise. ChatGPT allows custom MCP servers on Plus, Pro, Business, Enterprise and Education, on the web." },
+    { q: "Which AI apps work with Profaily?", a: "Claude, ChatGPT, Claude Code, Cursor and any other app that can add a remote MCP server with OAuth sign-in. Profaily is in Claude's connector directory, so in Claude you search for it in Plugins and add it, on any plan. ChatGPT allows custom MCP servers on Plus, Pro, Business, Enterprise and Education, on the web." },
+    { q: "Is Profaily in Claude's connector directory?", a: "Yes, since November 2026. Open Plugins in Claude, search for Profaily and add it. You approve it once on Profaily's own page, and it works on the web, in the desktop app and in Claude's mobile apps." },
     { q: "Do I need an API key?", a: "No. Profaily signs you in with OAuth. You approve the app once on Profaily's own page and can disconnect it any time in Settings, AI & Integrations." },
     { q: "Can my AI app post without asking me?", a: "Every tool that schedules, publishes, approves, retries or deletes runs as a preview first and needs a second, confirmed call. The tools tell the app to show you the preview and get your yes in between. On a team, an Editor's app can only send videos for review." },
     { q: "Can it write a different caption for each channel?", a: "Yes. Ask for each platform's style, and the app can give single channels their own caption or title while the others follow the main one, the same as editing one channel's tab in Profaily." },
