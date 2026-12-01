@@ -50,3 +50,16 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 - It turns images into a YouTube video.
 - Drag-and-drop rescheduling; a TikTok privacy setting; a single CSV limit; AI credit numbers.
 - The MCP plans campaigns (Ask Vista does, in the app).
+
+## Re-check, December 1, 2026 (partial: checked date left at November 21)
+- Every cell, step, lede, verdict and price re-confirmed except: video-processing article 10208587806363 (Facebook half of the fix cell) and the changelog at suggestions.vistasocial.com could not be reached.
+- Email cell kept as partial, "by email if set": Notification Center lists "Post failure notification"; email preferences are ticked per notification type and "By default, all types of email notifications are enabled." No page names the failed-post email outright. (/hc/en-us/articles/36197454821403; /hc/en-us/articles/28101273363227; /hc/en-us/articles/17200645206683)
+- Browser notifications for failed posts (article 5801097675035) could not be reached on 1 Dec; unverified.
+- Newest new-feature post is still Ads Manager in Ask Vista (Nov 16, Advanced and up); nothing later. (/insights/new-feature/)
+- Bulk Publishing article 4411200242203 lists computer, media library, Discover, Google Drive, Dropbox and OneDrive as media sources.
+- Queue article 4411057807643 shows "Queue next" (front of the queue), "Queue last" and "Queue available" ("will find the next open slot in your queue").
+- TikTok article now also lists location tags, trending audio and Boost; TikTok error article says re-export "at a constant frame rate" (30 FPS preset).
+- ytImages cross confirmed: "Image to video" turns one image into a clip; no slideshow, no YouTube mention. (/insights/ai-image-and-video-generation/)
+- Roles: admin role is named "Account admin".
+- Prices (from the page's embedded plan data; the page text shows "Custom" to plain fetches): monthly $99 / $199 / $449; yearly totals $950 / $1,910 / $4,310 (about $79 / $159 / $359 a month, the 20% yearly saving; the Nov 21 note rounded these to $80 / $160 / $360). Single-stage approvals on all plans, multi-stage on Advanced and up; 14 days, no card; "$", no region switcher. Monthly prices unchanged since Nov 21.
+
