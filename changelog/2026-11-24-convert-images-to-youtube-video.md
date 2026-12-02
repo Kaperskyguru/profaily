@@ -2,7 +2,6 @@
 title: "Post your image sets to YouTube as a video"
 summary: "YouTube doesn't take images from apps like Profaily. Convert to video turns the images in your post into a video for YouTube, while the other platforms still get your images."
 date: 2026-11-24
-draft: true
 ---
 
 YouTube only takes video from apps like Profaily, so until now YouTube was skipped on any post made of images.
