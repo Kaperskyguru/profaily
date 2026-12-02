@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { helpList } from "@/content/help";
+import { changelog } from "@/content/changelog";
 import { comparisonList } from "@/content/compare";
 import { postList } from "@/content/posts";
 import { routes } from "@/content/routes";
@@ -32,5 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((p) => !listed.has(`/help/${p.slug}`))
       .map((p) => ({ url: `https://useprofaily.com/help/${p.slug}`, lastModified: p.updated })),
   ].filter((h) => h.lastModified);
-  return [...pages, ...compare, ...posts, ...help];
+  // Changelog: one page per live entry (drafts are already left out of production).
+  const updates = changelog.map((e) => ({ url: `https://useprofaily.com${e.href}`, lastModified: e.date }));
+  return [...pages, ...compare, ...posts, ...help, ...updates];
 }
