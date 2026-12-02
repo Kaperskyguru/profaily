@@ -7,15 +7,16 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 
 | Rival | Slug | Status | Last fully checked |
 |---|---|---|---|
-| Metricool | metricool-alternative | live | November 25, 2026 |
+| Metricool | metricool-alternative | live | December 2, 2026 |
 | Buffer | buffer-alternative | live | November 25, 2026 |
-| Postiz | postiz-alternative | live | November 21, 2026 |
+| Postiz | postiz-alternative | live | December 2, 2026 |
 | Repurpose.io | repurpose-io-alternative | live | November 21, 2026 |
 | Later | later-alternative | live | November 25, 2026 |
 | Hootsuite | hootsuite-alternative | live | November 25, 2026 |
 | Publer | publer-alternative | live | November 26, 2026 |
 | Vista Social | vista-social-alternative | live | November 21, 2026 |
 | Pallyy | pallyy-alternative | live | November 25, 2026 |
+| Planoly | planoly-alternative | live | December 2, 2026 |
 
 ## Tier 1: short video
 
@@ -26,7 +27,7 @@ scheduling short video to TikTok, Reels and Shorts come before tools whose main 
 2. Vista Social: live (21 Nov 2026). Facts: `vista-social.md`.
 3. Pallyy: live (25 Nov 2026). Facts: `pallyy.md`.
 4. Sked Social: queued (next)
-5. Planoly: queued
+5. Planoly: live (2 Dec 2026). Facts: `planoly.md`. Prices re-read after the 1 Dec rise.
 6. Plannthat: queued (check the product is current before research)
 7. Blotato: queued
 8. OpusClip: queued. Main job is clipping long video; people searching for an alternative mostly want a clipper, so it sits last in the tier.
