@@ -2,7 +2,6 @@
 title: "Add Profaily to Claude from the connector directory"
 summary: "Profaily is now in Claude's connector directory. Search for it in Claude, add it, approve it once, and ask Claude to draft, check and plan your videos."
 date: 2026-12-01
-draft: true
 ---
 
 Profaily is now listed in Claude's connector directory, so there's no server URL to copy and paste any more.

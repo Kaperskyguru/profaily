@@ -2,7 +2,6 @@
 title: "Post to Instagram and Facebook from Profaily"
 summary: "Instagram and Facebook Pages are live in Profaily. Connect them next to TikTok and YouTube and send one video to all four."
 date: 2026-11-20
-draft: true
 ---
 
 Meta approved Profaily for Instagram and for Facebook, so you can now connect both and post your short videos there too, next to TikTok and YouTube.
