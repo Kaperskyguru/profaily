@@ -113,7 +113,7 @@ const publishingCenter = (
     <div className="pc-top"><b>Publishing Center</b><span className="pc-tabs"><span className="on">All 2</span><span>Published 1</span><span>Failed 1</span></span></div>
     <div className="pc-item">
       <div className="pc-h"><span className="pc-th"><img src="/assets/app/welcome-frame.webp" alt="" width="540" height="960" loading="lazy" /></span><div><b>Welcome to Profaily</b><span>Wed 28 Oct, 10:00</span></div></div>
-      <div className="row"><Glyph name="tiktok" id="pc-tt" /><span className="nm">TikTok <small>tiktok.com/@profaily/…</small></span><span className="st ok">Posted</span></div>
+      <div className="row"><Glyph name="tiktok" id="pc-tt" /><span className="nm">TikTok <small>tiktok.com/@useprofaily/…</small></span><span className="st ok">Posted</span></div>
       <div className="row"><Glyph name="instagram" id="pc-ig" /><span className="nm">Instagram <small>instagram.com/p/…</small></span><span className="st ok">Posted</span></div>
       <div className="row"><Glyph name="youtube" id="pc-yt" /><span className="nm">YouTube <small>youtube.com/shorts/…</small></span><span className="st ok">Posted</span></div>
       <div className="row"><Glyph name="facebook" id="pc-fb" /><span className="nm">Facebook</span><span className="st">Scheduled 18:00</span></div>
