@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1394.12;
-export const RATE_DATE = "24 November 2026";
+export const NGN_PER_USD = 1381.29;
+export const RATE_DATE = "30 November 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -70,8 +70,8 @@ export const rivalPricing: Record<string, RivalPricing> = {
     team: { name: "Team", usd: 39, brands: "Not stated", channels: "10", people: "Unlimited", posts: "Unlimited", approvals: "Preview links only", trial: "7 days" },
   },
   "repurpose-io-alternative": {
-    solo: { name: "Starter", usd: 35, brands: "Not stated", channels: "3 per network", people: "Not stated", posts: "5,000 videos a month" },
-    team: { name: "Pro", usd: 79, brands: "Not stated", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "14 days or 10 videos" },
+    solo: { name: "Starter", usd: 35, brands: "Not stated", channels: "3 per network", people: "Not stated", posts: "1,000 posts a month" },
+    team: { name: "Pro", usd: 79, brands: "Not stated", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Free plan, 10 posts" },
   },
   "hootsuite-alternative": {
     solo: { name: "Standard", usd: 99, basis: "per user, billed yearly", brands: "Not stated", channels: "10", people: "Paid per seat", posts: "Unlimited" },

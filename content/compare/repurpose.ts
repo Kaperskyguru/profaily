@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Repurpose.io, checklist layout. Repurpose.io cells come from Repurpose.io's own docs (research notes in
- * research/compare/repurpose.md, re-checked 21 Nov 2026). A feature its docs don't show is left out and renders as a cross.
+ * research/compare/repurpose.md, re-checked 1 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const repurpose: ChecklistComparison = {
   kind: "checklist",
@@ -13,7 +13,7 @@ export const repurpose: ChecklistComparison = {
     description:
       "Profaily vs Repurpose.io: every Profaily feature side by side with Repurpose.io, from scheduling and captions to pre-post checks, retries and teams.",
   },
-  checked: "November 21, 2026",
+  checked: "December 1, 2026",
   hero: {
     lede:
       "Repurpose.io moves videos along workflows, one per platform. Profaily starts with the file on your phone or computer. You upload it once, write it up for each platform in one place, and schedule all three together.",

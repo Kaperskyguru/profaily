@@ -1,4 +1,5 @@
 #### Planoly facts (planoly.com, checked December 1, 2026, re-checked December 2, 2026)
+
 Help articles under planoly.com/help show "Updated" dates. help.planoly.com is the old help centre and now redirects to planoly.com/help. The pricing page and the /ai pages show no date. No dated changelog found; the blog is the only news feed.
 
 Current and video publishing
