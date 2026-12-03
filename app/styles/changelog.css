@@ -1,0 +1,22 @@
+/* /changelog: a dated rail on the left, each update on the right (stacks on phones). Prose comes from blog.css. */
+.pg-changelog .cl-list { max-width: 980px; display: grid; gap: 0; }
+.pg-changelog .cl-entry { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 40px; padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-top: 112px; }
+.pg-changelog .cl-entry:first-of-type { border-top: 0; padding-top: 24px; }
+.pg-changelog .cl-rail time { position: sticky; top: 112px; display: block; font-size: 15px; font-weight: 600; color: var(--muted); }
+.pg-changelog .cl-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.pg-changelog .cl-tag { font-size: 12.5px; font-weight: 650; padding: 3px 10px; border-radius: 999px; background: var(--mint); color: var(--forest); }
+.pg-changelog .cl-tag-improved { background: var(--soft); }
+.pg-changelog .cl-tag-fixed { background: var(--shell); }
+.pg-changelog .cl-tag-draft { background: #f9eeda; color: #7a4b00; }
+.pg-changelog .cl-title { margin-top: 14px; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.035em; }
+.pg-changelog .cl-title a:hover { color: var(--mint-ink); }
+.pg-changelog .cl-by { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.pg-changelog .cl-prose { margin-top: 24px; }
+.pg-changelog .cl-prose > p:first-child { font-size: 18.5px; line-height: 1.72; }
+.pg-changelog .cl-back { font-size: 15px; font-weight: 600; color: var(--muted); }
+.pg-changelog .cl-back:hover { color: var(--ink); }
+.pg-changelog .cl-single .cl-entry { border-top: 0; padding-top: 24px; }
+@media (max-width: 760px) {
+  .pg-changelog .cl-entry { grid-template-columns: 1fr; gap: 8px; padding-block: 40px; }
+  .pg-changelog .cl-rail time { position: static; }
+}

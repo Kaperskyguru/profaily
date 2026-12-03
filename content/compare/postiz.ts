@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Postiz, checklist layout. Postiz cells come from Postiz's own docs (research notes in
- * research/compare/postiz.md, re-checked 21 Nov 2026). A feature its docs don't show is left out and renders as a cross.
+ * research/compare/postiz.md, re-checked 2 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const postiz: ChecklistComparison = {
   kind: "checklist",
@@ -13,7 +13,7 @@ export const postiz: ChecklistComparison = {
     description:
       "Profaily vs Postiz: every Profaily feature side by side with Postiz, from scheduling and captions to pre-post checks, approvals and AI apps.",
   },
-  checked: "November 21, 2026",
+  checked: "December 2, 2026",
   hero: {
     lede:
       "Postiz posts to a long list of networks, and you can run it on your own server. Profaily is for people whose week is short videos. It checks each one against TikTok, Instagram and YouTube before you schedule, and fixes the file when a platform would refuse it.",

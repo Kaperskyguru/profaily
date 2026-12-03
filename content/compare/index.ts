@@ -3,6 +3,7 @@ import { hootsuite } from "./hootsuite";
 import { later } from "./later";
 import { metricool } from "./metricool";
 import { pallyy } from "./pallyy";
+import { planoly } from "./planoly";
 import { postiz } from "./postiz";
 import { publer } from "./publer";
 import { repurpose } from "./repurpose";

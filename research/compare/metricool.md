@@ -1,4 +1,18 @@
-#### Metricool facts (metricool.com, checked November 25, 2026)
+#### Metricool facts (metricool.com, checked November 25, 2026, re-checked December 2, 2026)
+
+## Re-check, December 2, 2026 (every cell, step, lede, verdict and price field; no page change)
+- Instagram: "all videos scheduled from Metricool are sent as Reels". Carousels take up to 20 images or videos; carousel videos 60 s, 4:5 to 16:9. (help.metricool.com/schedule-and-post-on-instagram-6b6q5, 2026-12-01)
+- Network table: Instagram images up to 20, videos up to 10, Reels up to 15 min; TikTok up to 35 images; YouTube images "No"; Facebook up to 35 images. (help.metricool.com/scheduling-and-posting-options-by-social-network-cwmb3, 2026-11-27)
+- Failure notification renamed "Post failed to publish", by email and in-app, configurable. (help.metricool.com/types-of-notifications-in-metricool-ynqf8, 2026-11-25)
+- Automatic retry: "Metricool keeps retrying for up to 3 hours past the scheduled time" for temporary network failures; no user retry button. Retry stays partial. (help.metricool.com/post-stays-pending-or-publishes-late-what-to-check-r58fq, 2026-11-24)
+- Duplicate can "re-schedule past or failed posts" as a new copy. (help.metricool.com/how-to-duplicate-posts-in-metricool-17prr, 2026-07-01)
+- Bulk actions: duplicate, send for review, approve/reject, delete, campaign dashboard, tags. No retry. (help.metricool.com/what-you-can-do-in-bulk-with-your-posts-8tdwp, 2026-11-27)
+- CSV import: Drive links public with Editor permission; Dropbox links. Google Drive integration attaches one file at a time. (help.metricool.com/en/article/how-to-schedule-posts-in-batch-with-a-csv-file-in-metricool-3wihqx/, 2026-11-27; google-drive-integration-0u1ei, 2026-11-24)
+- MCP: "MCP works with any Metricool plan, including Free." (help.metricool.com/faqs-about-the-metricool-mcp-1i3w0, 2026-11-27)
+- Changelog: whats-new newest October 2026; November update (2026-11-24) adds tags, members vs collaborators, Flows add-on, Slack notifications. Nothing changes a cell. (metricool.com/whats-new/; metricool.com/product-updates-november-2026/)
+- Crossed rows re-searched (variables, ytImages, fix): still nothing on Metricool's pages.
+- Prices unchanged, monthly, USD (EUR/USD selector, excl. VAT): Starter "Up to 5 brands for $25/month"; Advanced "Up to 15 brands for $67/month"; free plan, no trial. (metricool.com/pricing/)
+
 
 Planning and scheduling
 - The calendar has Day, Week and Month views. Statuses: Draft (gray), Pending, Published/Sent, With errors (red), From autolist, plus approval statuses. (help.metricool.com/how-to-manage-your-calendar-in-metricool-xhlbw, updated 2026-11-20)

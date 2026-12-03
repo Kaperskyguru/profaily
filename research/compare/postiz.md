@@ -1,4 +1,15 @@
-#### Postiz facts (docs.postiz.com, postiz.com and Postiz's GitHub releases, checked November 26, 2026)
+#### Postiz facts (docs.postiz.com, postiz.com and Postiz's GitHub releases, checked November 26, 2026, re-checked December 2, 2026)
+
+## Re-check, December 2, 2026 (every cell, step, lede, verdict and price field; no page change)
+- GitHub PRs readable again: "The web app already adjusts every upload to the platforms' limits" (merged 20 Oct 2026); no user-facing docs page says this. (github.com/gitroomhq/postiz-app/pull/2281; github.com/gitroomhq/postiz-docs/pull/259)
+- v2.25.2 (23 Oct 2026): "opt-in adjust to platform limits on API, MCP and widget uploads". (github.com/gitroomhq/postiz-app/releases/tag/v2.25.2)
+- PR #2452 (merged 17 Nov 2026) shows a reason on posts whose publish couldn't be confirmed; no retry, no email change. (github.com/gitroomhq/postiz-app/pull/2452)
+- The YouTube channel marketing page says "route every YouTube video through approval before it goes live"; docs still say no approved flag blocks publishing. Keep approvals partial. (postiz.com/channels/youtube; docs.postiz.com/general/approvals)
+- Retry: "Postiz does not silently retry a rejected post: fix the cause and reschedule". (docs.postiz.com/general/composer/scheduling)
+- Crossed rows re-searched (import, variables, ytImages): nothing on Postiz's pages.
+- postiz.com/news newest entry still 11 Feb 2026. v2.26.0 release page and a current releases list could not be read; no newer release found by search.
+- Prices unchanged: Standard $29 (5 channels, no team), Team $39 (10 channels, unlimited members), Pro $49, Ultimate $99; 7-day trial, no free plan. (postiz.com/pricing; docs.postiz.com/cloud/plans)
+
 None of the docs pages show an updated date. postiz.com/ metadata shows modified 2026-04-27. GitHub (releases, PRs) could not be re-opened on 26 Nov (blocked from this session); lines sourced only from GitHub are carried over from 21 Nov and marked so.
 - Publishes to 34 social platforms (docs intro and platforms overview); the homepage says "30+ channels". (docs.postiz.com/general/introduction; general/platforms/overview; postiz.com/)
 - Open source (AGPL-3.0), can be self-hosted; self-hosters "handle updates, backups, and API approvals yourself." (postiz.com/)
