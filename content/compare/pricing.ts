@@ -89,6 +89,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited" },
     team: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited", approvals: "Clients approve by link", trial: "14 days" },
   },
+  "planoly-alternative": {
+    solo: { name: "Starter", usd: 29, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
+    team: { name: "Growth", usd: 48, brands: "2 social sets", channels: "1 of each network per set", people: "2", posts: "Unlimited", approvals: "No; comments and view-only links", trial: "14 days" },
+  },
 };
 
 /** "$18" or "$18.50". */

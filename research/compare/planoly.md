@@ -1,4 +1,5 @@
-#### Planoly facts (planoly.com, checked December 1, 2026)
+#### Planoly facts (planoly.com, checked December 1, 2026, re-checked December 2, 2026)
+
 Help articles under planoly.com/help show "Updated" dates. help.planoly.com is the old help centre and now redirects to planoly.com/help. The pricing page and the /ai pages show no date. No dated changelog found; the blog is the only news feed.
 
 Current and video publishing
@@ -52,6 +53,7 @@ Team and approvals
 - Seats: Starter 1 (you only), Growth 2, Pro 6; extra seats on Growth and Pro. (/help/account-and-workspace/manage-team-members, 2026-11-04)
 - Two roles only: owner and team member. Only the owner renames, deletes, invites or removes; everyone invited can create and schedule posts; no view-only invite. (/help/account-and-workspace/manage-team-members, 2026-11-04)
 - No approval step. Clients review through a Plan Report link (no login, no seat). (/help/account-and-workspace/manage-team-members, 2026-11-04)
+- Plan Report links are view-only: "Nobody can edit a post, approve it, leave a comment". (/help/scheduling-and-publishing/plan-report, 2026-11-04)
 - Comments on posts and media for review, with @mentions by email and push; paid plan. (/help/account-and-workspace/work-with-your-team, 2026-09-04)
 - "A team member gets access only to the workspace they were added to." (/help/account-and-workspace/manage-team-members, 2026-11-04)
 
@@ -64,20 +66,23 @@ AI apps
 - Campaigns are created and filled by hand; the page doesn't say Oly can plan one. (/help/scheduling-and-publishing/campaigns, 2026-11-17)
 - Pricing page lists "AI social media assistant" as "Coming Dec 1" on all plans. (/pricing)
 
-## Prices
-- HOLD: on December 1, 2026 the pricing page still said "Prices go up December 1" and showed the old prices. Re-read the pricing page (monthly toggle) before building the price entry.
+## Prices (planoly.com/pricing, checked December 2, 2026)
+- The 1 Dec price rise is in effect; the "Prices go up December 1" notice and the "Coming Dec 1" tag are gone. The plan help article is Updated December 1, 2026. (/pricing; /help/account-and-workspace/choose-a-paid-plan, 2026-12-01)
+- The pricing cards default to "Pay annually" and show the yearly-billing figures ($24, $38, $64). Monthly figures read from the pricing page itself (monthlyPrice 29/48/79), the plan help article and the homepage ("$29/mo month to month"). Annual saves "up to 20%". (/pricing; /help/account-and-workspace/choose-a-paid-plan; /)
+- Currency: "$" only, no region switcher; help says "Prices are in USD." Not read from a Nigerian connection. (/help/account-and-workspace/choose-a-paid-plan, 2026-12-01)
+- A social set holds up to one of each channel (Instagram, Facebook, X, Pinterest, LinkedIn, YouTube, Threads, TikTok). (/pricing FAQ)
+- Free: mobile app only, 10 uploads a month. (/pricing FAQ)
+- Starter: $29 a month, $24/month billed yearly, 1 social set, 1 of each network, 1 user, unlimited uploads, no approval step, 14-day trial (card not stated).
+- Growth: $48 a month, $38/month billed yearly, 2 social sets, 1 of each network per set, 2 users, unlimited uploads, comments and Plan Report links (no approval step), 14-day trial. Extra set $10, extra user $5 a month.
+- Pro ("Professional" in help): $79 a month, $64/month billed yearly, 6 social sets, 6 users, unlimited uploads, no approval step, 14-day trial. Extra set $8, extra user $3 a month.
+- Trial: "All paid plans include a 14-day free trial"; "You are not charged until the trial ends." Card not stated.
+- Solo column: Starter, $29 (monthly billing) for TikTok, Instagram and YouTube in one social set.
+- Team column: Growth, $48 (monthly billing), cheapest plan with a team member (2 users). No plan has approvals.
 
-## Prices (old, before the Dec 1 increase) (planoly.com/pricing, checked December 1, 2026)
-- Currency: "$" only; no currency or region switcher, no note about local pricing. Help pages don't cover currency. Not read from a Nigerian connection (the page sits behind a Vercel bot check for plain requests).
-- The pricing page cards show $14, $24 and $47 "/month" with a Pay Monthly / Pay Annually toggle ("Save up to 15% with an annual plan"); the default toggle could not be read. The plan help page gives both: Starter $16 monthly or $14 billed annually, Growth $28 or $24, Professional $55 or $47 — so the cards show the annual figures. (/help/account-and-workspace/choose-a-paid-plan, 2026-10-22)
-- The pricing page says "Prices go up December 1 … Start a free trial by November 30 to lock in today's price" and does not state the new prices. Today is December 1: recheck the page before using any figure.
-- A social set holds up to one of each channel (Instagram, Facebook, X, Pinterest, LinkedIn, YouTube, Threads, TikTok). The help page calls it a workspace. (/pricing FAQ)
-- Free: mobile app, 10 uploads (posts) a month; collaboration, media library and AI captions need a paid plan. (/pricing; /help/getting-started/faq)
-- Starter: $16 a month, $14/month billed yearly, 1 social set, 1 of each channel (8), 1 user, unlimited uploads, no approvals, 14-day trial (card not stated).
-- Growth: $28 a month, $24/month billed yearly, 2 social sets, 1 of each channel per set, 2 users, unlimited uploads, no approvals (comments and Plan Report links only), 14-day trial. Extra set $10, extra user $5 a month.
-- Pro ("Professional" in help): $55 a month, $47/month billed yearly, 6 social sets, 6 users, unlimited uploads, no approvals, 14-day trial. Extra set $8, extra user $3 a month.
-- Solo column: Starter, $16 a month (monthly billing) for TikTok, Instagram and YouTube in one social set.
-- Team column: Growth, $28 a month (monthly billing), cheapest with a team member (2 users). No plan has approvals.
+## Re-check, December 2, 2026
+- Every row decision below re-confirmed against the same help pages (no Updated dates after 25 Nov except the plan article).
+- Homepage (no date) now says "AI plans the month", with a sample "13 posts drafted by AI" and "Approve all". Oly help (2026-11-19): drafts posts, "Nothing is scheduled until you select Schedule or type a yes"; still "not turned on for your account yet" for some accounts. Campaigns themselves are made by hand (/help/scheduling-and-publishing/campaigns, 2026-11-17). (/; /help/getting-started/oly)
+- /whats-new newest entries are November (Facebook in the Inbox, Campaigns, Media Library, workspace order). Blog newest 23 Oct 2026.
 
 ## Do NOT say
 - Planoly has approvals or an approval workflow. No page documents one; members can all create and schedule.
@@ -91,7 +96,7 @@ AI apps
 - Planoly plans a whole campaign with AI. Campaigns are manual; Oly and routines draft posts.
 - Planoly has caption variables (placeholders are grid slots).
 - Facebook carousels with video, or Facebook profiles or groups.
-- Prices quoted as monthly from the pricing cards ($14/$24/$47 are annual-billing figures), or that prices are current after December 1 without rechecking.
+- Prices from the pricing cards as monthly ($24/$38/$64 are yearly-billing figures), or any pre-December price ($16/$28/$55, $14/$24/$47). Annual saving is up to 20%, not 15%.
 - The trial needs no card (not stated).
 
 ## Row decisions
@@ -110,7 +115,7 @@ AI apps
 - images: yes — Carousels on Instagram, TikTok, Facebook, LinkedIn, Threads — /help/scheduling-and-publishing/carousel-posts
 - ytImages: no — "Images aren't accepted" on YouTube — /help/getting-started/auto-post-to-youtube
 - ready: yes — Checks each channel's rules and holds the post until fixed — /help/scheduling-and-publishing/auto-post-validation
-- fix: partial — Images compressed and re-encoded automatically; video must be cropped or trimmed by hand — /help/scheduling-and-publishing/media-quality-issues; /auto-post-validation
+- fix: partial — A crop banner for the wrong shape ("the post builder shows a banner with a crop action"); otherwise crop or trim and re-upload, or switch to Reminder — /help/creating-content/edit-photos-and-videos; /help/scheduling-and-publishing/auto-post-validation (reviewer round 1, 2 Dec)
 - status: partial — Each channel shown as published or failed; no reason documented — /help/scheduling-and-publishing/post-now
 - email: yes — Email and push when an auto-post fails — /help/account-and-workspace/manage-notifications
 - retry: yes — Publish now retries only the failed channels — /help/scheduling-and-publishing/post-now
@@ -119,4 +124,4 @@ AI apps
 - approvals: no — Every member can schedule; clients review by Plan Report link — /help/account-and-workspace/manage-team-members
 - brandAccess: yes — Per workspace — /help/account-and-workspace/manage-team-members
 - mcp: yes — Planoly MCP in Claude and ChatGPT; drafting and scheduling on the free plan — /help/getting-started/planoly-mcp-setup
-- campaigns: none (Oly drafts posts and routines draft a weekly batch, but campaigns are manual; use partial only if the page wants "AI drafts a week of posts" — /help/scheduling-and-publishing/routines)
+- campaigns: partial — AI drafts a month of posts for you to approve; campaign groups are made by hand — / ("AI plans the month"); /help/getting-started/oly

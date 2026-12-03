@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { Glyph, Icon, type IconName } from "@/components/ui/Glyph";
-import { clipUrl, posterUrl, useLite, useNarrow, useNear } from "@/lib/media";
+import { clipUrl, posterUrl, useNarrow, useNear } from "@/lib/media";
 import { channels } from "@/content/channels";
 
 type Feature = {
@@ -84,11 +84,9 @@ function Group({ g }: { g: Group }) {
   const [held, setHeld] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const vid = useRef<HTMLVideoElement>(null);
-  const lite = useLite();
   const narrow = useNarrow();
   const near = useNear(root, "500px");
-  const [forced, setForced] = useState(false);
-  const playable = near && (!lite || forced);
+  const playable = near;
   useEffect(() => { setMotion(!matchMedia("(prefers-reduced-motion: reduce)").matches); }, []);
   useEffect(() => {
     const el = root.current;
@@ -147,12 +145,6 @@ function Group({ g }: { g: Group }) {
               <>
                 {/* eslint-disable-next-line @next/next/no-img-element -- the recording's finished frame, until the recording is allowed to load */}
                 <img key={`${g.id}-${f.clip}`} className="vp" src={posterUrl(`feat-${f.clip}`, narrow)} alt={`${f.title}: the app`} decoding="async" loading="lazy" style={{ width: `${10000 / f.crop[2]}cqw`, left: `${-(100 * f.crop[0]) / f.crop[2]}cqw`, top: `${-(f.crop[1] / 100) * (10000 / f.crop[2]) * (f.ar ?? 0.625)}cqw` }} />
-                {lite && !forced && (
-                  <button type="button" className="mf-play" onClick={() => setForced(true)}>
-                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L13 8z" fill="currentColor" /></svg>
-                    Play demo
-                  </button>
-                )}
               </>
             )}
           </div>

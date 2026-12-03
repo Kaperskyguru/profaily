@@ -50,6 +50,7 @@ export const learnLinks: NavLink[] = [
   { href: "/blog", title: "Blog", text: "Guides on short-form video for business", icon: "text" },
   { href: "/help", title: "Help center", text: "Step-by-step answers for using Profaily", icon: "lines" },
   { href: "/compare", title: "Compare", text: "Profaily next to Buffer, Later and more", icon: "table" },
+  { href: "/changelog", title: "Changelog", text: "What's new, shown in the real app", icon: "spark" },
   { href: "/contact", title: "Contact", text: "Talk to the Profaily team", icon: "chat" },
 ];
 
@@ -90,7 +91,7 @@ export const footerGroups: { heading: string; links: { href: string; label: stri
   { heading: "Made for", links: madeForLinks.map((l) => ({ href: l.href, label: l.title })) },
   {
     heading: "Resources",
-    links: [{ href: "/blog", label: "Blog" }, { href: "/help", label: "Help center" }, { href: "/compare", label: "Compare" }, { href: links.roadmap, label: "Roadmap" }],
+    links: [{ href: "/blog", label: "Blog" }, { href: "/help", label: "Help center" }, { href: "/compare", label: "Compare" }, { href: "/changelog", label: "Changelog" }, { href: links.roadmap, label: "Roadmap" }],
   },
   {
     heading: "Company",
@@ -100,6 +101,18 @@ export const footerGroups: { heading: string; links: { href: string; label: stri
       { href: links.terms, label: "Terms" },
       { href: links.deletion, label: "Data deletion" },
       { href: links.status, label: "Status" },
+    ],
+  },
+  {
+    heading: "Follow",
+    links: [
+      { href: "https://x.com/useprofaily", label: "X" },
+      { href: "https://www.linkedin.com/company/useprofaily/", label: "LinkedIn" },
+      { href: "https://www.youtube.com/@UseProfaily", label: "YouTube" },
+      { href: "https://www.instagram.com/profailyhq/", label: "Instagram" },
+      { href: "https://www.tiktok.com/@useprofaily", label: "TikTok" },
+      { href: "https://www.facebook.com/useprofaily", label: "Facebook" },
+      { href: "https://www.threads.com/@profailyhq", label: "Threads" },
     ],
   },
 ];

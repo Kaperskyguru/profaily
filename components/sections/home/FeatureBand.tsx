@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { OAuthButtons } from "@/components/sections/shared/OAuthButtons";
 import { FeatureTip } from "@/components/ui/FeatureTip";
-import { clipUrl, posterUrl, useLite, useNarrow, useNear } from "@/lib/media";
+import { clipUrl, posterUrl, useNarrow, useNear } from "@/lib/media";
 import { Glyph, Icon, type IconName } from "@/components/ui/Glyph";
 import { channels } from "@/content/channels";
 
@@ -253,12 +253,10 @@ export function FeatureBand({ light = false }: { light?: boolean } = {}) {
   const seen = useRef(false);
   const reduce = useRef(false);
   const [tick, setTick] = useState(0);
-  const lite = useLite();
   const narrow = useNarrow();
   const near = useNear(root, "700px");
   /** On a weak connection the visitor chooses to load the recording. */
-  const [forced, setForced] = useState(false);
-  const playable = near && (!lite || forced);
+  const playable = near;
 
   useEffect(() => {
     reduce.current = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -285,13 +283,13 @@ export function FeatureBand({ light = false }: { light?: boolean } = {}) {
   });
 
   useEffect(() => {
-    if (reduce.current || !seen.current || (lite && !forced)) return;
+    if (reduce.current || !seen.current) return;
     const t = window.setTimeout(
       () => setCur((c) => (c + 1) % ITEMS.length),
       ms(cur),
     );
     return () => clearTimeout(t);
-  }, [cur, tick, lite, forced]);
+  }, [cur, tick]);
 
   const it = ITEMS[cur];
   const c = it.crop;
@@ -344,12 +342,6 @@ export function FeatureBand({ light = false }: { light?: boolean } = {}) {
                               <>
                                 {/* eslint-disable-next-line @next/next/no-img-element -- the recording's finished frame, until the recording is allowed to load */}
                                 <img className="vp" src={posterUrl(`feat-${x.clip}`, narrow)} alt="" decoding="async" style={mediaStyle} />
-                                {lite && !forced && (
-                                  <button type="button" className="mf-play" onClick={() => setForced(true)}>
-                                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L13 8z" fill="currentColor" /></svg>
-                                    Play demo
-                                  </button>
-                                )}
                               </>
                             )
                           ) : (
