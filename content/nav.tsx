@@ -109,10 +109,10 @@ export const footerGroups: { heading: string; links: { href: string; label: stri
       { href: "https://x.com/useprofaily", label: "X" },
       { href: "https://www.linkedin.com/company/useprofaily/", label: "LinkedIn" },
       { href: "https://www.youtube.com/@UseProfaily", label: "YouTube" },
-      { href: "https://www.instagram.com/useprofaily/", label: "Instagram" },
+      { href: "https://www.instagram.com/profailyhq/", label: "Instagram" },
       { href: "https://www.tiktok.com/@useprofaily", label: "TikTok" },
       { href: "https://www.facebook.com/useprofaily", label: "Facebook" },
-      { href: "https://www.threads.com/@useprofaily", label: "Threads" },
+      { href: "https://www.threads.com/@profailyhq", label: "Threads" },
     ],
   },
 ];
