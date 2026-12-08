@@ -71,10 +71,13 @@ export function DocsBehavior() {
       if (target.closest(".docs-side a")) closeMenu();
     };
 
-    const search = root.querySelector<HTMLInputElement>("[data-docs-search]");
+    // Two search boxes, one in the top bar and one in the phone menu: they say the same thing.
+    const searches = [...root.querySelectorAll<HTMLInputElement>("[data-docs-search]")];
     const empty = root.querySelector<HTMLElement>("[data-docs-empty]");
-    const onSearch = () => {
-      const words = (search?.value ?? "").trim().toLowerCase();
+    const onSearch = (event: Event) => {
+      const typed = event.target as HTMLInputElement;
+      for (const box of searches) if (box !== typed) box.value = typed.value;
+      const words = typed.value.trim().toLowerCase();
       let shown = 0;
       root.querySelectorAll<HTMLElement>(".docs-side li").forEach((item) => {
         const hit = !words || (item.dataset.find ?? "").includes(words);
@@ -111,16 +114,21 @@ export function DocsBehavior() {
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") closeMenu();
+      const typing = (event.target as HTMLElement).closest("input, textarea, select, [contenteditable]");
+      if (event.key === "/" && !typing && !event.metaKey && !event.ctrlKey) {
+        event.preventDefault();
+        (searches.find((box) => box.offsetParent !== null) ?? searches[0])?.focus();
+      }
     };
 
     root.addEventListener("click", onClick);
-    search?.addEventListener("input", onSearch);
+    for (const box of searches) box.addEventListener("input", onSearch);
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("keydown", onKey);
     mark();
     return () => {
       root.removeEventListener("click", onClick);
-      search?.removeEventListener("input", onSearch);
+      for (const box of searches) box.removeEventListener("input", onSearch);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("keydown", onKey);
       cancelAnimationFrame(frame);

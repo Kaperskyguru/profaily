@@ -67,6 +67,14 @@ function EndpointRow({ endpoint }: { endpoint: Endpoint }) {
   );
 }
 
+/** The product's own sequence, each step linked to the call that does it. */
+const path = [
+  { title: "Upload", call: "POST /media/uploads", body: "Send the file, then complete the upload.", href: `#${anchor("post /media/uploads")}` },
+  { title: "Draft", call: "POST /posts", body: "Choose channels and write the caption.", href: `#${anchor("post /posts")}` },
+  { title: "Schedule", call: "POST /posts/{id}/schedule", body: "Pick a time, or publish now.", href: `#${anchor("post /posts/{id}/schedule")}` },
+  { title: "Published", call: "post.published", body: "A signed webhook says it went out.", href: "#webhooks" },
+];
+
 export default function Page() {
   return (
     <>
@@ -79,6 +87,12 @@ export default function Page() {
             <img src="/assets/profaily-lockup-trim.svg" alt="" width="112" height="24" />
           </a>
           <span className="docs-name">API reference</span>
+          <label className="docs-search">
+            <span className="sr-only">Search the reference</span>
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" strokeWidth="1.5" /><path d="m10.5 10.5 3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
+            <input type="search" placeholder="Search endpoints" data-docs-search autoComplete="off" />
+            <kbd aria-hidden="true">/</kbd>
+          </label>
           <nav aria-label="Links">
             <a href={OPENAPI_URL}>OpenAPI file</a>
             <a href="/mcp">MCP server</a>
@@ -87,8 +101,10 @@ export default function Page() {
         </header>
 
         <nav className="docs-side" id="docs-nav" aria-label="API reference">
-          <label className="sr-only" htmlFor="docs-search">Search the reference</label>
-          <input id="docs-search" type="search" placeholder="Search endpoints" data-docs-search autoComplete="off" />
+          <label className="docs-side-search">
+            <span className="sr-only">Search the reference</span>
+            <input type="search" placeholder="Search endpoints" data-docs-search autoComplete="off" />
+          </label>
           <p className="docs-empty" data-docs-empty hidden>Nothing matches. Try a path such as /posts.</p>
           <div data-group>
             <p className="d-side-title">Guides</p>
@@ -117,8 +133,22 @@ export default function Page() {
           <Row id="introduction" code={<Code title="Base URL" code={API_BASE} />}>
             <h1 id="introduction-h">Profaily API</h1>
             <p className="d-lead">Upload, schedule and publish your brands&rsquo; videos to YouTube, TikTok, Instagram and Facebook from your own software.</p>
-            <p>It is a REST API: JSON in, JSON out, over https. Included in every plan. Within v1 only additions are made; a change that would break your code is released as v2.</p>
           </Row>
+
+          <section className="d-path" aria-labelledby="path-h">
+            <h2 id="path-h">A video&rsquo;s path through the API</h2>
+            <ol>
+              {path.map((s) => (
+                <li key={s.title}>
+                  <a href={s.href}>
+                    <b>{s.title}</b>
+                    <code>{s.call}</code>
+                    <span>{s.body}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
 
           <Row id="quickstart" code={<>{c.quickstart.map((s, i) => <Code key={s.title} title={`${i + 1}. ${s.title}`} code={s.code} />)}</>}>
             <h2 id="quickstart-h">Quickstart</h2>
@@ -144,8 +174,8 @@ export default function Page() {
             <p>Every error has the same shape. Branch on <code>code</code>; <code>message</code> is for people and may change.</p>
             <div className="d-table-scroll">
               <table>
-                <thead><tr><th>Status</th><th>Code</th><th>When</th></tr></thead>
-                <tbody>{c.errors.map((e) => <tr key={e.code}><td>{e.status}</td><td><code>{e.code}</code></td><td>{e.when}</td></tr>)}</tbody>
+                <thead><tr><th className="num">Status</th><th>Code</th><th>When</th></tr></thead>
+                <tbody>{c.errors.map((e) => <tr key={e.code}><td className="num">{e.status}</td><td><code>{e.code}</code></td><td>{e.when}</td></tr>)}</tbody>
               </table>
             </div>
           </Row>
@@ -156,8 +186,8 @@ export default function Page() {
             <p>Each paying account also has a monthly allowance, separate from the one for AI apps, which resets on the 1st.</p>
             <div className="d-table-scroll">
               <table>
-                <thead><tr><th>Plan</th><th>Requests a month</th></tr></thead>
-                <tbody>{c.limits.map((l) => <tr key={l.plan}><td>{l.plan}</td><td>{l.requests}</td></tr>)}</tbody>
+                <thead><tr><th>Plan</th><th className="num">Requests a month</th></tr></thead>
+                <tbody>{c.limits.map((l) => <tr key={l.plan}><td>{l.plan}</td><td className="num">{l.requests}</td></tr>)}</tbody>
               </table>
             </div>
           </Row>
