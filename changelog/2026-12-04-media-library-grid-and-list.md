@@ -3,7 +3,6 @@ title: "See every video in one place, as a grid or a list"
 summary: "The Publishing Center is now the Media Library's List layout. One switch moves between every video by its cover and what happened to each one on every platform."
 date: 2026-12-04
 tags: [Improved]
-draft: true
 ---
 
 The Publishing Center and the Media Library are now one place. Open **Media Library** and use the **Grid / List** switch at the top right.
