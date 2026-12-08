@@ -1,0 +1,7520 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Profaily API",
+  "version": "1",
+  "description": "Upload, schedule and publish your brands' videos from your own software."
+ },
+ "servers": [
+  {
+   "url": "https://api.useprofaily.com/public/v1"
+  }
+ ],
+ "security": [
+  {
+   "apiKey": []
+  }
+ ],
+ "paths": {
+  "/account": {
+   "get": {
+    "operationId": "get_account",
+    "summary": "The team this key belongs to, and this month's API usage",
+    "description": "Needs the read permission.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "user": {
+           "type": "object",
+           "properties": {
+            "id": {
+             "type": "string"
+            },
+            "name": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "email": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "plan": {
+             "type": "string"
+            },
+            "state": {
+             "type": "string"
+            },
+            "timezone": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "id",
+            "name",
+            "email",
+            "plan",
+            "state",
+            "timezone"
+           ],
+           "additionalProperties": false
+          },
+          "teams": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "team_id": {
+              "type": "string"
+             },
+             "name": {
+              "type": "string"
+             },
+             "kind": {
+              "type": "string"
+             },
+             "role": {
+              "type": "string"
+             },
+             "is_owner": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "team_id",
+             "name",
+             "kind",
+             "role",
+             "is_owner"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "active_social_set_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "usage": {
+           "type": "object",
+           "properties": {
+            "used": {
+             "type": "number"
+            },
+            "limit": {
+             "type": "number"
+            },
+            "resets_at": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "used",
+            "limit",
+            "resets_at"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "user",
+          "teams",
+          "active_social_set_id",
+          "usage"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/brands": {
+   "get": {
+    "operationId": "list_workspaces",
+    "summary": "The team's brands",
+    "description": "Needs the read permission.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "teams": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "team_id": {
+              "type": "string"
+             },
+             "name": {
+              "type": "string"
+             },
+             "kind": {
+              "type": "string"
+             },
+             "role": {
+              "type": "string"
+             },
+             "is_owner": {
+              "type": "boolean"
+             },
+             "social_sets": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "social_set_id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": "string"
+                },
+                "timezone": {
+                 "type": "string"
+                },
+                "role": {
+                 "type": "string"
+                },
+                "people_count": {
+                 "type": "number"
+                }
+               },
+               "required": [
+                "social_set_id",
+                "name",
+                "timezone",
+                "role",
+                "people_count"
+               ],
+               "additionalProperties": false
+              }
+             }
+            },
+            "required": [
+             "team_id",
+             "name",
+             "kind",
+             "role",
+             "is_owner",
+             "social_sets"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "teams"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/brands/{id}/channels": {
+   "get": {
+    "operationId": "list_channels",
+    "summary": "A brand's connected channels",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "channels": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "display_name": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "handle": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "needs_reconnect": {
+              "type": "boolean"
+             },
+             "capabilities": {
+              "type": "object",
+              "properties": {
+               "publishes_video": {
+                "type": "boolean"
+               },
+               "publishes_image": {
+                "type": "boolean"
+               },
+               "tiktok_private_only": {
+                "type": "boolean"
+               },
+               "tiktok_account_private": {
+                "type": [
+                 "boolean",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "publishes_video",
+               "publishes_image"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "required": [
+             "channel_id",
+             "platform",
+             "display_name",
+             "handle",
+             "status",
+             "needs_reconnect",
+             "capabilities"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "channels"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/media": {
+   "get": {
+    "operationId": "list_media",
+    "summary": "The team's files, newest first",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "social_set_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "format": "uuid",
+       "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "cursor",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 50
+      },
+      "style": "form",
+      "explode": false
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "media": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "media_id": {
+              "type": "string"
+             },
+             "kind": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "mime_type": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "size_bytes": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "duration_ms": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "width": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "height": {
+              "type": [
+               "number",
+               "null"
+              ]
+             },
+             "filename": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "social_set_id": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_code": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "scan": {
+              "type": "string",
+              "enum": [
+               "clean",
+               "skipped"
+              ]
+             },
+             "created_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "media_id",
+             "kind",
+             "status",
+             "mime_type",
+             "size_bytes",
+             "duration_ms",
+             "width",
+             "height",
+             "filename",
+             "social_set_id",
+             "failure_reason",
+             "failure_code",
+             "scan",
+             "created_at"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "next_cursor": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "media",
+          "next_cursor"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/media/{id}": {
+   "get": {
+    "operationId": "get_media",
+    "summary": "One file and whether it is ready",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "media_id": {
+           "type": "string"
+          },
+          "kind": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "mime_type": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "size_bytes": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "duration_ms": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "width": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "height": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "filename": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "social_set_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "failure_reason": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "failure_code": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scan": {
+           "type": "string",
+           "enum": [
+            "clean",
+            "skipped"
+           ]
+          },
+          "created_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "media_id",
+          "kind",
+          "status",
+          "mime_type",
+          "size_bytes",
+          "duration_ms",
+          "width",
+          "height",
+          "filename",
+          "social_set_id",
+          "failure_reason",
+          "failure_code",
+          "scan",
+          "created_at"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/media/uploads": {
+   "post": {
+    "operationId": "create_video_upload",
+    "summary": "Start an upload and get the URL to PUT the file to",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "social_set_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         },
+         "filename": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+         },
+         "content_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+         },
+         "size_bytes": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+         },
+         "sha256": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[a-fA-F0-9]{64}$"
+         }
+        },
+        "required": [
+         "social_set_id",
+         "filename",
+         "content_type",
+         "size_bytes",
+         "sha256"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "upload_session_id": {
+           "type": "string"
+          },
+          "state": {
+           "type": "string",
+           "const": "created"
+          },
+          "method": {
+           "type": "string",
+           "const": "PUT"
+          },
+          "upload_url": {
+           "type": "string"
+          },
+          "required_headers": {
+           "type": "object",
+           "propertyNames": {
+            "type": "string"
+           },
+           "additionalProperties": {
+            "type": "string"
+           }
+          },
+          "expires_at": {
+           "type": "string"
+          },
+          "max_size_bytes": {
+           "type": "number"
+          }
+         },
+         "required": [
+          "upload_session_id",
+          "state",
+          "method",
+          "upload_url",
+          "required_headers",
+          "expires_at",
+          "max_size_bytes"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/media/uploads/{id}/complete": {
+   "post": {
+    "operationId": "upload_video",
+    "summary": "Finish an upload after the PUT",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "media_id": {
+           "type": "string"
+          },
+          "upload_session_id": {
+           "type": "string"
+          },
+          "validation_status": {
+           "type": "string",
+           "enum": [
+            "processing",
+            "ready"
+           ]
+          },
+          "mime_type": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "size_bytes": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "duration_ms": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "warnings": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "media_id",
+          "upload_session_id",
+          "validation_status",
+          "mime_type",
+          "size_bytes",
+          "duration_ms",
+          "warnings"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/media/imports": {
+   "post": {
+    "operationId": "import_video_from_link",
+    "summary": "Bring a file in from a link",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "social_set_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         },
+         "url": {
+          "type": "string",
+          "maxLength": 2048,
+          "format": "uri"
+         }
+        },
+        "required": [
+         "social_set_id",
+         "url"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "202": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "media": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "media_id": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "filename": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "media_id",
+             "status",
+             "filename"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "media"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts": {
+   "get": {
+    "operationId": "list_posts",
+    "summary": "A brand's videos",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "social_set_id",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid",
+       "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "tab",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "drafts",
+        "queue",
+        "posted"
+       ]
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "state",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "maxItems": 8,
+       "type": "array",
+       "items": {
+        "type": "string",
+        "enum": [
+         "draft",
+         "scheduled",
+         "publishing",
+         "published",
+         "partial",
+         "failed",
+         "in_review",
+         "changes_requested"
+        ]
+       }
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "q",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 100
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "from",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "format": "date-time",
+       "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "format": "date-time",
+       "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "cursor",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 50
+      },
+      "style": "form",
+      "explode": false
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "videos": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "post_id": {
+              "type": "string"
+             },
+             "social_set_id": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "version": {
+              "type": "string"
+             },
+             "created_by": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "id": {
+                  "type": "string"
+                 },
+                 "name": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "id",
+                 "name"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "updated_by": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "id": {
+                  "type": "string"
+                 },
+                 "name": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "id",
+                 "name"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "media_ids": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             },
+             "tags": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             },
+             "destinations": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "destination_id": {
+                 "type": "string"
+                },
+                "channel_id": {
+                 "type": "string"
+                },
+                "platform": {
+                 "type": "string"
+                },
+                "account": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "status": {
+                 "type": "string"
+                },
+                "scheduled_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "published_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "permalink": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "failure_reason": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "attempts": {
+                 "type": "number"
+                },
+                "options": {
+                 "type": "object",
+                 "propertyNames": {
+                  "type": "string"
+                 },
+                 "additionalProperties": {}
+                },
+                "synced": {
+                 "type": "boolean"
+                },
+                "caption": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "title": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "destination_id",
+                "channel_id",
+                "platform",
+                "account",
+                "status",
+                "scheduled_at",
+                "published_at",
+                "permalink",
+                "failure_reason",
+                "attempts",
+                "options",
+                "synced",
+                "caption",
+                "title"
+               ],
+               "additionalProperties": false
+              }
+             },
+             "review": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "review_id": {
+                  "type": "string"
+                 },
+                 "status": {
+                  "type": "string"
+                 },
+                 "wanted_at": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 },
+                 "note": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "review_id",
+                 "status",
+                 "wanted_at",
+                 "note"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "review_link": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "post_id",
+             "social_set_id",
+             "status",
+             "caption",
+             "title",
+             "scheduled_at",
+             "published_at",
+             "version",
+             "created_by",
+             "updated_by",
+             "media_ids",
+             "tags",
+             "destinations",
+             "review",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "next_cursor": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "videos",
+          "next_cursor"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "operationId": "create_draft",
+    "summary": "Create a draft",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "social_set_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         },
+         "media_ids": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "format": "uuid",
+           "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          }
+         },
+         "caption": {
+          "type": "string",
+          "maxLength": 5000
+         },
+         "title": {
+          "type": "string",
+          "maxLength": 500
+         },
+         "channel_ids": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "format": "uuid",
+           "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          }
+         },
+         "platform_options": {
+          "type": "object",
+          "properties": {
+           "youtube": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "tiktok": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "instagram": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "facebook": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           }
+          },
+          "additionalProperties": false,
+          "description": "Per-platform options keyed by platform, e.g. { youtube: { madeForKids: false }, tiktok: { privacy: 'public' } }. TikTok defaults to privacy public with comments, duet and stitch on; send only what differs."
+         },
+         "channel_text": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "channel_id": {
+             "type": "string",
+             "format": "uuid",
+             "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+            },
+            "caption": {
+             "type": "string",
+             "maxLength": 5000
+            },
+            "title": {
+             "type": "string",
+             "maxLength": 500
+            }
+           },
+           "required": [
+            "channel_id"
+           ],
+           "additionalProperties": false
+          },
+          "description": "A caption and/or title for single channels, for writing each platform in its own style. A channel listed here publishes this text instead of the video's caption and title (its Sync turns off); channels not listed use the video's. The channel must also be one of the video's destinations."
+         },
+         "tags": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 100
+          }
+         }
+        },
+        "required": [
+         "social_set_id",
+         "media_ids",
+         "caption"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "verdicts": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "valid": {
+              "type": "boolean"
+             },
+             "errors": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "code": {
+                 "type": "string"
+                },
+                "message": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "code",
+                "message"
+               ],
+               "additionalProperties": false
+              }
+             },
+             "warnings": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "code": {
+                 "type": "string"
+                },
+                "message": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "code",
+                "message"
+               ],
+               "additionalProperties": false
+              }
+             }
+            },
+            "required": [
+             "channel_id",
+             "platform",
+             "valid",
+             "errors",
+             "warnings"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link",
+          "verdicts"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}": {
+   "get": {
+    "operationId": "get_post",
+    "summary": "One video",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "allowed_actions": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link",
+          "allowed_actions"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "patch": {
+    "operationId": "update_draft",
+    "summary": "Edit a video",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         },
+         "caption": {
+          "type": "string",
+          "maxLength": 5000
+         },
+         "title": {
+          "type": "string",
+          "maxLength": 500
+         },
+         "media_ids": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "format": "uuid",
+           "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          }
+         },
+         "channel_ids": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "format": "uuid",
+           "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          }
+         },
+         "platform_options": {
+          "type": "object",
+          "properties": {
+           "youtube": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "tiktok": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "instagram": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           },
+           "facebook": {
+            "type": "object",
+            "propertyNames": {
+             "type": "string",
+             "maxLength": 64
+            },
+            "additionalProperties": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 500
+              },
+              {
+               "type": "number"
+              },
+              {
+               "type": "boolean"
+              },
+              {
+               "type": "null"
+              },
+              {
+               "maxItems": 50,
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               }
+              }
+             ]
+            }
+           }
+          },
+          "additionalProperties": false,
+          "description": "Per-platform options keyed by platform, e.g. { youtube: { madeForKids: false }, tiktok: { privacy: 'public' } }. TikTok defaults to privacy public with comments, duet and stitch on; send only what differs."
+         },
+         "channel_text": {
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "channel_id": {
+             "type": "string",
+             "format": "uuid",
+             "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+            },
+            "caption": {
+             "type": "string",
+             "maxLength": 5000
+            },
+            "title": {
+             "type": "string",
+             "maxLength": 500
+            }
+           },
+           "required": [
+            "channel_id"
+           ],
+           "additionalProperties": false
+          },
+          "description": "A caption and/or title for single channels, for writing each platform in its own style. A channel listed here publishes this text instead of the video's caption and title (its Sync turns off); channels not listed use the video's. The channel must also be one of the video's destinations."
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "verdicts": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "valid": {
+              "type": "boolean"
+             },
+             "errors": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "code": {
+                 "type": "string"
+                },
+                "message": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "code",
+                "message"
+               ],
+               "additionalProperties": false
+              }
+             },
+             "warnings": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "code": {
+                 "type": "string"
+                },
+                "message": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "code",
+                "message"
+               ],
+               "additionalProperties": false
+              }
+             }
+            },
+            "required": [
+             "channel_id",
+             "platform",
+             "valid",
+             "errors",
+             "warnings"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link",
+          "verdicts"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "operationId": "delete_draft",
+    "summary": "Delete a draft",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "deleted": {
+           "type": "boolean"
+          },
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "deleted",
+          "video"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/status": {
+   "get": {
+    "operationId": "get_job_status",
+    "summary": "Where each destination is",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "platform_post_id": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "next_attempt_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "status",
+             "attempts",
+             "platform_post_id",
+             "permalink",
+             "failure_reason",
+             "next_attempt_at"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "post_id",
+          "status",
+          "scheduled_at",
+          "destinations"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/calendar": {
+   "get": {
+    "operationId": "get_calendar",
+    "summary": "Scheduled and published videos between two times",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "social_set_ids",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "minItems": 1,
+       "maxItems": 20,
+       "type": "array",
+       "items": {
+        "type": "string",
+        "format": "uuid",
+        "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+       }
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "from",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "date-time",
+       "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "date-time",
+       "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "style": "form",
+      "explode": false
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "videos": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "post_id": {
+              "type": "string"
+             },
+             "social_set_id": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "version": {
+              "type": "string"
+             },
+             "created_by": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "id": {
+                  "type": "string"
+                 },
+                 "name": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "id",
+                 "name"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "updated_by": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "id": {
+                  "type": "string"
+                 },
+                 "name": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "id",
+                 "name"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "media_ids": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             },
+             "tags": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             },
+             "destinations": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "destination_id": {
+                 "type": "string"
+                },
+                "channel_id": {
+                 "type": "string"
+                },
+                "platform": {
+                 "type": "string"
+                },
+                "account": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "status": {
+                 "type": "string"
+                },
+                "scheduled_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "published_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "permalink": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "failure_reason": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "attempts": {
+                 "type": "number"
+                },
+                "options": {
+                 "type": "object",
+                 "propertyNames": {
+                  "type": "string"
+                 },
+                 "additionalProperties": {}
+                },
+                "synced": {
+                 "type": "boolean"
+                },
+                "caption": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "title": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "destination_id",
+                "channel_id",
+                "platform",
+                "account",
+                "status",
+                "scheduled_at",
+                "published_at",
+                "permalink",
+                "failure_reason",
+                "attempts",
+                "options",
+                "synced",
+                "caption",
+                "title"
+               ],
+               "additionalProperties": false
+              }
+             },
+             "review": {
+              "anyOf": [
+               {
+                "type": "object",
+                "properties": {
+                 "review_id": {
+                  "type": "string"
+                 },
+                 "status": {
+                  "type": "string"
+                 },
+                 "wanted_at": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 },
+                 "note": {
+                  "type": [
+                   "string",
+                   "null"
+                  ]
+                 }
+                },
+                "required": [
+                 "review_id",
+                 "status",
+                 "wanted_at",
+                 "note"
+                ],
+                "additionalProperties": false
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "review_link": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "post_id",
+             "social_set_id",
+             "status",
+             "caption",
+             "title",
+             "scheduled_at",
+             "published_at",
+             "version",
+             "created_by",
+             "updated_by",
+             "media_ids",
+             "tags",
+             "destinations",
+             "review",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "videos"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/schedule": {
+   "post": {
+    "operationId": "schedule_post",
+    "summary": "Schedule a video",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     },
+     {
+      "name": "dry_run",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean"
+      },
+      "description": "Answer what would happen and change nothing."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         },
+         "scheduled_at": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+         },
+         "next_slot": {
+          "type": "boolean"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "confirmed": {
+           "type": "boolean"
+          },
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          },
+          "scheduled_for": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "valid": {
+           "type": "boolean"
+          },
+          "verdicts": {
+           "type": "array",
+           "items": {}
+          },
+          "warning": {
+           "type": "string"
+          },
+          "post_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "review_links": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "post_id": {
+              "type": "string"
+             },
+             "review_link": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "post_id",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "confirmed",
+          "video",
+          "scheduled_for"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "patch": {
+    "operationId": "reschedule_post",
+    "summary": "Move a scheduled video",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     },
+     {
+      "name": "dry_run",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean"
+      },
+      "description": "Answer what would happen and change nothing."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         },
+         "scheduled_at": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+         }
+        },
+        "required": [
+         "scheduled_at"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "confirmed": {
+           "type": "boolean"
+          },
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          },
+          "scheduled_for": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "valid": {
+           "type": "boolean"
+          },
+          "verdicts": {
+           "type": "array",
+           "items": {}
+          },
+          "warning": {
+           "type": "string"
+          },
+          "post_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "review_links": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "post_id": {
+              "type": "string"
+             },
+             "review_link": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "post_id",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "confirmed",
+          "video",
+          "scheduled_for"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "operationId": "cancel_job",
+    "summary": "Unschedule a video",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/publish": {
+   "post": {
+    "operationId": "publish_now",
+    "summary": "Publish a video now",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     },
+     {
+      "name": "dry_run",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean"
+      },
+      "description": "Answer what would happen and change nothing."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "202": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "confirmed": {
+           "type": "boolean"
+          },
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          },
+          "scheduled_for": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "valid": {
+           "type": "boolean"
+          },
+          "verdicts": {
+           "type": "array",
+           "items": {}
+          },
+          "warning": {
+           "type": "string"
+          },
+          "post_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "review_links": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "post_id": {
+              "type": "string"
+             },
+             "review_link": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "post_id",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "confirmed",
+          "video",
+          "scheduled_for"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/retry": {
+   "post": {
+    "operationId": "retry_destination",
+    "summary": "Send a failed destination again",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "destination_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         },
+         "at": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+         }
+        },
+        "required": [
+         "destination_id"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "retried": {
+           "type": "boolean"
+          },
+          "destination": {
+           "type": "object",
+           "properties": {
+            "destination_id": {
+             "type": "string"
+            },
+            "post_id": {
+             "type": "string"
+            },
+            "platform": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "attempts": {
+             "type": "number"
+            },
+            "failure_reason": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "destination_id",
+            "post_id",
+            "platform",
+            "status",
+            "scheduled_at",
+            "attempts",
+            "failure_reason"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "retried",
+          "destination"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/review": {
+   "post": {
+    "operationId": "send_for_review",
+    "summary": "Send a video for review",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         },
+         "channel_ids": {
+          "minItems": 1,
+          "maxItems": 20,
+          "type": "array",
+          "items": {
+           "type": "string",
+           "format": "uuid",
+           "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          }
+         },
+         "scheduled_at": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+         }
+        },
+        "required": [
+         "channel_ids"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/review/approve": {
+   "post": {
+    "operationId": "approve_review",
+    "summary": "Approve and schedule a video in review",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": false,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "version": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "confirmed": {
+           "type": "boolean"
+          },
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          },
+          "scheduled_for": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "moved_to_next_slot": {
+           "type": "boolean"
+          }
+         },
+         "required": [
+          "confirmed",
+          "video",
+          "scheduled_for",
+          "moved_to_next_slot"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/review/request-changes": {
+   "post": {
+    "operationId": "request_changes",
+    "summary": "Send a video back with a note",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+         }
+        },
+        "required": [
+         "note"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "video": {
+           "type": "object",
+           "properties": {
+            "post_id": {
+             "type": "string"
+            },
+            "social_set_id": {
+             "type": "string"
+            },
+            "status": {
+             "type": "string"
+            },
+            "caption": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "title": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "scheduled_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "published_at": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "version": {
+             "type": "string"
+            },
+            "created_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "updated_by": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "id",
+                "name"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "media_ids": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "tags": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "destinations": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "destination_id": {
+                "type": "string"
+               },
+               "channel_id": {
+                "type": "string"
+               },
+               "platform": {
+                "type": "string"
+               },
+               "account": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "status": {
+                "type": "string"
+               },
+               "scheduled_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "published_at": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "permalink": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "failure_reason": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "attempts": {
+                "type": "number"
+               },
+               "options": {
+                "type": "object",
+                "propertyNames": {
+                 "type": "string"
+                },
+                "additionalProperties": {}
+               },
+               "synced": {
+                "type": "boolean"
+               },
+               "caption": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               },
+               "title": {
+                "type": [
+                 "string",
+                 "null"
+                ]
+               }
+              },
+              "required": [
+               "destination_id",
+               "channel_id",
+               "platform",
+               "account",
+               "status",
+               "scheduled_at",
+               "published_at",
+               "permalink",
+               "failure_reason",
+               "attempts",
+               "options",
+               "synced",
+               "caption",
+               "title"
+              ],
+              "additionalProperties": false
+             }
+            },
+            "review": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "review_id": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "wanted_at": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "note": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "review_id",
+                "status",
+                "wanted_at",
+                "note"
+               ],
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "review_link": {
+             "type": [
+              "string",
+              "null"
+             ]
+            }
+           },
+           "required": [
+            "post_id",
+            "social_set_id",
+            "status",
+            "caption",
+            "title",
+            "scheduled_at",
+            "published_at",
+            "version",
+            "created_by",
+            "updated_by",
+            "media_ids",
+            "tags",
+            "destinations",
+            "review",
+            "review_link"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "video"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/posts/{id}/review-link": {
+   "get": {
+    "operationId": "get_review_link",
+    "summary": "The video's public review link",
+    "description": "Needs the write permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "post_id": {
+           "type": "string"
+          },
+          "social_set_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "caption": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "title": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "scheduled_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "published_at": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "version": {
+           "type": "string"
+          },
+          "created_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "updated_by": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "id": {
+               "type": "string"
+              },
+              "name": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "id",
+              "name"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "media_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "tags": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "destinations": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "destination_id": {
+              "type": "string"
+             },
+             "channel_id": {
+              "type": "string"
+             },
+             "platform": {
+              "type": "string"
+             },
+             "account": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "published_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "permalink": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "failure_reason": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "attempts": {
+              "type": "number"
+             },
+             "options": {
+              "type": "object",
+              "propertyNames": {
+               "type": "string"
+              },
+              "additionalProperties": {}
+             },
+             "synced": {
+              "type": "boolean"
+             },
+             "caption": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "title": {
+              "type": [
+               "string",
+               "null"
+              ]
+             }
+            },
+            "required": [
+             "destination_id",
+             "channel_id",
+             "platform",
+             "account",
+             "status",
+             "scheduled_at",
+             "published_at",
+             "permalink",
+             "failure_reason",
+             "attempts",
+             "options",
+             "synced",
+             "caption",
+             "title"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "review_id": {
+               "type": "string"
+              },
+              "status": {
+               "type": "string"
+              },
+              "wanted_at": {
+               "type": [
+                "string",
+                "null"
+               ]
+              },
+              "note": {
+               "type": [
+                "string",
+                "null"
+               ]
+              }
+             },
+             "required": [
+              "review_id",
+              "status",
+              "wanted_at",
+              "note"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "review_link": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "post_id",
+          "social_set_id",
+          "status",
+          "caption",
+          "title",
+          "scheduled_at",
+          "published_at",
+          "version",
+          "created_by",
+          "updated_by",
+          "media_ids",
+          "tags",
+          "destinations",
+          "review",
+          "review_link"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/campaigns/validate": {
+   "post": {
+    "operationId": "validate_distribution_plan",
+    "summary": "Check a plan of many videos",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "social_set_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         },
+         "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+         },
+         "items": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "media_id": {
+             "type": "string",
+             "format": "uuid",
+             "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+            },
+            "caption": {
+             "type": "string",
+             "maxLength": 5000
+            },
+            "title": {
+             "type": "string",
+             "maxLength": 500
+            },
+            "platforms": {
+             "maxItems": 4,
+             "type": "array",
+             "items": {
+              "type": "string",
+              "enum": [
+               "youtube",
+               "tiktok",
+               "instagram",
+               "facebook"
+              ]
+             }
+            },
+            "scheduled_at": {
+             "anyOf": [
+              {
+               "type": "string",
+               "maxLength": 64,
+               "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "tags": {
+             "maxItems": 20,
+             "type": "array",
+             "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+             }
+            }
+           },
+           "required": [
+            "media_id"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "spread": {
+          "type": "object",
+          "properties": {
+           "from": {
+            "type": "string",
+            "maxLength": 64,
+            "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+           },
+           "to": {
+            "type": "string",
+            "maxLength": 64,
+            "description": "An ISO 8601 date-time with an offset, e.g. 2026-11-02T09:00:00Z."
+           }
+          },
+          "required": [
+           "from",
+           "to"
+          ],
+          "additionalProperties": false
+         },
+         "allow_duplicates": {
+          "description": "Commit rows whose only problem is a file already used on another video (verdict 'duplicate'). Off by default: ask the person first.",
+          "type": "boolean"
+         },
+         "answers": {
+          "type": "object",
+          "properties": {
+           "made_for_kids": {
+            "type": "boolean"
+           },
+           "tiktok_privacy": {
+            "type": "string",
+            "enum": [
+             "public",
+             "friends",
+             "followers",
+             "self"
+            ]
+           }
+          },
+          "additionalProperties": false
+         }
+        },
+        "required": [
+         "social_set_id",
+         "name",
+         "items"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "plan_id": {
+           "type": "string"
+          },
+          "expires_at": {
+           "type": "string"
+          },
+          "rows": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "media_id": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "verdict": {
+              "type": "string"
+             },
+             "problems": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "code": {
+                 "type": "string"
+                },
+                "message": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "code",
+                "message"
+               ],
+               "additionalProperties": false
+              }
+             },
+             "at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "platforms": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "n",
+             "media_id",
+             "verdict",
+             "problems",
+             "at",
+             "platforms"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "counts": {
+           "type": "object",
+           "propertyNames": {
+            "type": "string"
+           },
+           "additionalProperties": {
+            "type": "number"
+           }
+          },
+          "open_questions": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "code": {
+              "type": "string"
+             },
+             "question": {
+              "type": "string"
+             },
+             "rows": {
+              "type": "array",
+              "items": {
+               "type": "number"
+              }
+             }
+            },
+            "required": [
+             "code",
+             "question",
+             "rows"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "plan_id",
+          "expires_at",
+          "rows",
+          "counts",
+          "open_questions"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/campaigns": {
+   "post": {
+    "operationId": "schedule_campaign",
+    "summary": "Commit a checked plan",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "plan_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+         }
+        },
+        "required": [
+         "plan_id"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "campaign_id": {
+           "type": "string"
+          },
+          "scheduled": {
+           "type": "number"
+          },
+          "sent_for_review": {
+           "type": "number"
+          },
+          "failed": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "code": {
+              "type": "string"
+             },
+             "message": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "n",
+             "code",
+             "message"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "skipped": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "verdict": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "n",
+             "verdict"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "review_links": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "post_id": {
+              "type": "string"
+             },
+             "review_link": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "n",
+             "post_id",
+             "review_link"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "campaign_id",
+          "scheduled",
+          "sent_for_review",
+          "failed",
+          "skipped",
+          "review_links"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "operationId": "list_campaigns",
+    "summary": "The team's campaigns",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "social_set_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "format": "uuid",
+       "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+      },
+      "style": "form",
+      "explode": false
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 50
+      },
+      "style": "form",
+      "explode": false
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "campaigns": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "campaign_id": {
+              "type": "string"
+             },
+             "name": {
+              "type": "string"
+             },
+             "social_set_id": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "item_count": {
+              "type": "number"
+             },
+             "created_at": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "campaign_id",
+             "name",
+             "social_set_id",
+             "status",
+             "item_count",
+             "created_at"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "campaigns"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/campaigns/{id}": {
+   "get": {
+    "operationId": "get_campaign_status",
+    "summary": "One campaign's videos",
+    "description": "Needs the read permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "campaign_id": {
+           "type": "string"
+          },
+          "name": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "items": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "post_id": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string"
+             },
+             "scheduled_at": {
+              "type": [
+               "string",
+               "null"
+              ]
+             },
+             "in_review": {
+              "type": "boolean"
+             },
+             "destinations": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "platform": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string"
+                },
+                "failure_reason": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "permalink": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                }
+               },
+               "required": [
+                "platform",
+                "status",
+                "failure_reason",
+                "permalink"
+               ],
+               "additionalProperties": false
+              }
+             }
+            },
+            "required": [
+             "n",
+             "post_id",
+             "status",
+             "scheduled_at",
+             "in_review",
+             "destinations"
+            ],
+            "additionalProperties": false
+           }
+          },
+          "failed": {
+           "type": "array",
+           "items": {}
+          }
+         },
+         "required": [
+          "campaign_id",
+          "name",
+          "status",
+          "items",
+          "failed"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "operationId": "cancel_campaign",
+    "summary": "Cancel a campaign",
+    "description": "Needs the publish permission.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "campaign_id": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "items": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "n": {
+              "type": "number"
+             },
+             "post_id": {
+              "type": "string"
+             },
+             "result": {
+              "type": "string",
+              "enum": [
+               "unscheduled",
+               "withdrawn",
+               "kept"
+              ]
+             },
+             "reason": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "n",
+             "post_id",
+             "result"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "campaign_id",
+          "status",
+          "items"
+         ],
+         "additionalProperties": false
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "webhooks": {
+  "post.published": {
+   "post": {
+    "summary": "Sent to your server: post.published",
+    "description": "Signed with the Profaily-Signature header: t=<unix seconds>,v1=<hex HMAC-SHA256 of \"t.body\">.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/WebhookEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  },
+  "post.partially_published": {
+   "post": {
+    "summary": "Sent to your server: post.partially_published",
+    "description": "Signed with the Profaily-Signature header: t=<unix seconds>,v1=<hex HMAC-SHA256 of \"t.body\">.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/WebhookEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  },
+  "post.failed": {
+   "post": {
+    "summary": "Sent to your server: post.failed",
+    "description": "Signed with the Profaily-Signature header: t=<unix seconds>,v1=<hex HMAC-SHA256 of \"t.body\">.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/WebhookEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "apiKey": {
+    "type": "http",
+    "scheme": "bearer",
+    "description": "An API key from Settings → API."
+   }
+  },
+  "schemas": {
+   "Error": {
+    "type": "object",
+    "required": [
+     "error"
+    ],
+    "properties": {
+     "error": {
+      "type": "object",
+      "required": [
+       "code",
+       "message",
+       "request_id"
+      ],
+      "properties": {
+       "code": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       },
+       "details": {
+        "type": "object"
+       },
+       "request_id": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   },
+   "WebhookEvent": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time"
+     },
+     "data": {
+      "type": "object",
+      "properties": {
+       "post_id": {
+        "type": "string"
+       },
+       "social_set_id": {
+        "type": "string"
+       },
+       "status": {
+        "type": "string"
+       },
+       "destinations": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "destination_id": {
+           "type": "string"
+          },
+          "channel_id": {
+           "type": "string"
+          },
+          "platform": {
+           "type": "string"
+          },
+          "status": {
+           "type": "string"
+          },
+          "permalink": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "failure_reason": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -84,6 +84,7 @@ export const footerGroups: { heading: string; links: { href: string; label: stri
       { href: "/#distributing", label: "Channels and calendar" },
       { href: "/#distributing", label: "Team approval" },
       { href: "/mcp", label: "ChatGPT and Claude (MCP)" },
+      { href: "/developers", label: "API" },
       { href: "/pricing", label: "Pricing" },
     ],
   },

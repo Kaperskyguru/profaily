@@ -1,0 +1,1073 @@
+{
+ "get /account": {
+  "status": 200,
+  "body": {
+   "user": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello",
+    "email": "amara@northwind.example",
+    "plan": "business",
+    "state": "active",
+    "timezone": "UTC"
+   },
+   "teams": [
+    {
+     "team_id": "33d4d5b5-0915-4f2b-9f49-d96ff46e3dcb",
+     "name": "Northwind Studio",
+     "kind": "shared",
+     "role": "admin",
+     "is_owner": true
+    }
+   ],
+   "active_social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "usage": {
+    "used": 214,
+    "limit": 10000,
+    "resets_at": "2027-01-01T00:00:00.000Z"
+   }
+  }
+ },
+ "get /brands": {
+  "status": 200,
+  "body": {
+   "teams": [
+    {
+     "team_id": "33d4d5b5-0915-4f2b-9f49-d96ff46e3dcb",
+     "name": "Northwind Studio",
+     "kind": "shared",
+     "role": "admin",
+     "is_owner": true,
+     "social_sets": [
+      {
+       "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+       "name": "Northwind Coffee",
+       "timezone": "Europe/London",
+       "role": "admin",
+       "people_count": 3
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "get /brands/{id}/channels": {
+  "status": 200,
+  "body": {
+   "channels": [
+    {
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "display_name": "Northwind Coffee",
+     "handle": "@northwindcoffee",
+     "status": "active",
+     "needs_reconnect": false,
+     "capabilities": {
+      "publishes_video": true,
+      "publishes_image": false
+     }
+    }
+   ]
+  }
+ },
+ "post /media/uploads": {
+  "status": 201,
+  "body": {
+   "upload_session_id": "f78912b3-11d4-40ce-abff-20b8686387a9",
+   "state": "created",
+   "method": "PUT",
+   "upload_url": "https://uploads.useprofaily.com/…signed address…",
+   "required_headers": {
+    "Content-Type": "video/mp4"
+   },
+   "expires_at": "2026-12-08T14:43:28.480Z",
+   "max_size_bytes": 2048
+  }
+ },
+ "post /media/uploads/{id}/complete": {
+  "status": 200,
+  "body": {
+   "media_id": "f78912b3-11d4-40ce-abff-20b8686387a9",
+   "upload_session_id": "f78912b3-11d4-40ce-abff-20b8686387a9",
+   "validation_status": "ready",
+   "mime_type": "video/mp4",
+   "size_bytes": 2048,
+   "duration_ms": 42000,
+   "warnings": []
+  }
+ },
+ "post /media/imports": {
+  "status": 202,
+  "body": {
+   "media": [
+    {
+     "media_id": "89ff6dad-b6fe-493b-8150-4ed361edb76b",
+     "status": "uploading",
+     "filename": "Download link"
+    }
+   ]
+  }
+ },
+ "get /media/{id}": {
+  "status": 200,
+  "body": {
+   "media_id": "c742ec75-9917-43e7-a735-eeab31f75d0d",
+   "kind": "video",
+   "status": "ready",
+   "mime_type": "video/mp4",
+   "size_bytes": 41943040,
+   "duration_ms": 42000,
+   "width": 1080,
+   "height": 1920,
+   "filename": "spring-blend.mp4",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "failure_reason": null,
+   "failure_code": null,
+   "scan": "skipped",
+   "created_at": "2026-12-08T14:33:28.249Z"
+  }
+ },
+ "get /media": {
+  "status": 200,
+  "body": {
+   "media": [
+    {
+     "media_id": "89ff6dad-b6fe-493b-8150-4ed361edb76b",
+     "kind": "video",
+     "status": "uploading",
+     "mime_type": "video/mp4",
+     "size_bytes": null,
+     "duration_ms": null,
+     "width": null,
+     "height": null,
+     "filename": "Download link",
+     "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+     "failure_reason": null,
+     "failure_code": null,
+     "scan": "skipped",
+     "created_at": "2026-12-08T14:33:28.568Z"
+    },
+    {
+     "media_id": "f78912b3-11d4-40ce-abff-20b8686387a9",
+     "kind": "video",
+     "status": "ready",
+     "mime_type": "video/mp4",
+     "size_bytes": 2048,
+     "duration_ms": 42000,
+     "width": 1080,
+     "height": 1920,
+     "filename": "autumn-blend.mp4",
+     "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+     "failure_reason": null,
+     "failure_code": null,
+     "scan": "skipped",
+     "created_at": "2026-12-08T14:33:28.474Z"
+    }
+   ],
+   "next_cursor": "MjAyNi0xMi0wOFQxNDozMzoyOC40NzRafGY3ODkxMmIzLTExZDQtNDBjZS1hYmZmLTIwYjg2ODYzODdhOQ"
+  }
+ },
+ "post /posts": {
+  "status": 201,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "draft",
+   "caption": "Our spring blend is here.",
+   "title": "Spring blend",
+   "scheduled_at": null,
+   "published_at": null,
+   "version": "2026-12-08T14:33:28.717Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "draft",
+     "scheduled_at": null,
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Our spring blend is here.",
+     "title": "Spring blend"
+    }
+   ],
+   "review": null,
+   "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv",
+   "verdicts": [
+    {
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "valid": true,
+     "errors": [],
+     "warnings": []
+    }
+   ]
+  }
+ },
+ "get /posts/{id}": {
+  "status": 200,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "draft",
+   "caption": "Our spring blend is here.",
+   "title": "Spring blend",
+   "scheduled_at": null,
+   "published_at": null,
+   "version": "2026-12-08T14:33:28.717Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "draft",
+     "scheduled_at": null,
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Our spring blend is here.",
+     "title": "Spring blend"
+    }
+   ],
+   "review": null,
+   "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv",
+   "allowed_actions": [
+    "update_draft",
+    "schedule_post",
+    "publish_now",
+    "delete_draft"
+   ]
+  }
+ },
+ "patch /posts/{id}": {
+  "status": 200,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "draft",
+   "caption": "Our spring blend is here. Order today.",
+   "title": "Spring blend",
+   "scheduled_at": null,
+   "published_at": null,
+   "version": "2026-12-08T14:33:28.817Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "draft",
+     "scheduled_at": null,
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Our spring blend is here. Order today.",
+     "title": "Spring blend"
+    }
+   ],
+   "review": null,
+   "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv",
+   "verdicts": [
+    {
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "valid": true,
+     "errors": [],
+     "warnings": []
+    }
+   ]
+  }
+ },
+ "get /posts": {
+  "status": 200,
+  "body": {
+   "videos": [
+    {
+     "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+     "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+     "status": "draft",
+     "caption": "Our spring blend is here. Order today.",
+     "title": "Spring blend",
+     "scheduled_at": null,
+     "published_at": null,
+     "version": "2026-12-08T14:33:28.817Z",
+     "created_by": {
+      "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+      "name": "Amara Bello"
+     },
+     "updated_by": {
+      "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+      "name": "Amara Bello"
+     },
+     "media_ids": [
+      "c742ec75-9917-43e7-a735-eeab31f75d0d"
+     ],
+     "tags": [],
+     "destinations": [
+      {
+       "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+       "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+       "platform": "youtube",
+       "account": "Northwind Coffee",
+       "status": "draft",
+       "scheduled_at": null,
+       "published_at": null,
+       "permalink": null,
+       "failure_reason": null,
+       "attempts": 0,
+       "options": {
+        "privacy": "public",
+        "madeForKids": false
+       },
+       "synced": true,
+       "caption": "Our spring blend is here. Order today.",
+       "title": "Spring blend"
+      }
+     ],
+     "review": null,
+     "review_link": null
+    }
+   ],
+   "next_cursor": null
+  }
+ },
+ "post /posts/{id}/schedule": {
+  "status": 200,
+  "body": {
+   "confirmed": true,
+   "video": {
+    "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "scheduled",
+    "caption": "Our spring blend is here. Order today.",
+    "title": "Spring blend",
+    "scheduled_at": "2027-01-15T09:00:00.000Z",
+    "published_at": null,
+    "version": "2026-12-08T14:33:28.901Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "scheduled",
+      "scheduled_at": "2027-01-15T09:00:00.000Z",
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Our spring blend is here. Order today.",
+      "title": "Spring blend"
+     }
+    ],
+    "review": null,
+    "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+   },
+   "scheduled_for": "2027-01-15T09:00:00.000Z",
+   "post_ids": [
+    "c62add92-2001-4c8f-bb77-ceece9966298"
+   ],
+   "review_links": [
+    {
+     "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+     "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+    }
+   ]
+  }
+ },
+ "patch /posts/{id}/schedule": {
+  "status": 200,
+  "body": {
+   "confirmed": true,
+   "video": {
+    "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "scheduled",
+    "caption": "Our spring blend is here. Order today.",
+    "title": "Spring blend",
+    "scheduled_at": "2027-01-16T09:00:00.000Z",
+    "published_at": null,
+    "version": "2026-12-08T14:33:28.967Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "scheduled",
+      "scheduled_at": "2027-01-16T09:00:00.000Z",
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Our spring blend is here. Order today.",
+      "title": "Spring blend"
+     }
+    ],
+    "review": null,
+    "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+   },
+   "scheduled_for": "2027-01-16T09:00:00.000Z",
+   "post_ids": [
+    "c62add92-2001-4c8f-bb77-ceece9966298"
+   ],
+   "review_links": [
+    {
+     "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+     "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+    }
+   ]
+  }
+ },
+ "get /posts/{id}/status": {
+  "status": 200,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "status": "scheduled",
+   "scheduled_at": "2027-01-16T09:00:00.000Z",
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "status": "scheduled",
+     "attempts": 0,
+     "platform_post_id": null,
+     "permalink": null,
+     "failure_reason": null,
+     "next_attempt_at": null
+    }
+   ]
+  }
+ },
+ "get /calendar": {
+  "status": 200,
+  "body": {
+   "videos": [
+    {
+     "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+     "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+     "status": "scheduled",
+     "caption": "Our spring blend is here. Order today.",
+     "title": "Spring blend",
+     "scheduled_at": "2027-01-16T09:00:00.000Z",
+     "published_at": null,
+     "version": "2026-12-08T14:33:28.967Z",
+     "created_by": {
+      "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+      "name": "Amara Bello"
+     },
+     "updated_by": {
+      "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+      "name": "Amara Bello"
+     },
+     "media_ids": [
+      "c742ec75-9917-43e7-a735-eeab31f75d0d"
+     ],
+     "tags": [],
+     "destinations": [
+      {
+       "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+       "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+       "platform": "youtube",
+       "account": "Northwind Coffee",
+       "status": "scheduled",
+       "scheduled_at": "2027-01-16T09:00:00.000Z",
+       "published_at": null,
+       "permalink": null,
+       "failure_reason": null,
+       "attempts": 0,
+       "options": {
+        "privacy": "public",
+        "madeForKids": false
+       },
+       "synced": true,
+       "caption": "Our spring blend is here. Order today.",
+       "title": "Spring blend"
+      }
+     ],
+     "review": null,
+     "review_link": null
+    }
+   ]
+  }
+ },
+ "get /posts/{id}/review-link": {
+  "status": 200,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "scheduled",
+   "caption": "Our spring blend is here. Order today.",
+   "title": "Spring blend",
+   "scheduled_at": "2027-01-16T09:00:00.000Z",
+   "published_at": null,
+   "version": "2026-12-08T14:33:28.967Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "scheduled",
+     "scheduled_at": "2027-01-16T09:00:00.000Z",
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Our spring blend is here. Order today.",
+     "title": "Spring blend"
+    }
+   ],
+   "review": null,
+   "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+  }
+ },
+ "delete /posts/{id}/schedule": {
+  "status": 200,
+  "body": {
+   "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "draft",
+   "caption": "Our spring blend is here. Order today.",
+   "title": "Spring blend",
+   "scheduled_at": null,
+   "published_at": null,
+   "version": "2026-12-08T14:33:29.087Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "draft",
+     "scheduled_at": null,
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Our spring blend is here. Order today.",
+     "title": "Spring blend"
+    }
+   ],
+   "review": null,
+   "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+  }
+ },
+ "post /posts/{id}/publish": {
+  "status": 202,
+  "body": {
+   "confirmed": true,
+   "video": {
+    "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "scheduled",
+    "caption": "Our spring blend is here. Order today.",
+    "title": "Spring blend",
+    "scheduled_at": "2026-12-08T14:33:29.129Z",
+    "published_at": null,
+    "version": "2026-12-08T14:33:29.133Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "scheduled",
+      "scheduled_at": "2026-12-08T14:33:29.129Z",
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Our spring blend is here. Order today.",
+      "title": "Spring blend"
+     }
+    ],
+    "review": null,
+    "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+   },
+   "scheduled_for": "2026-12-08T14:33:29.129Z",
+   "post_ids": [
+    "c62add92-2001-4c8f-bb77-ceece9966298"
+   ],
+   "review_links": [
+    {
+     "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+     "review_link": "https://app.useprofaily.com/share/tKv7TcIx-mfEIeslEpCAvtjEC_piiGbv"
+    }
+   ]
+  }
+ },
+ "post /posts/{id}/retry": {
+  "status": 200,
+  "body": {
+   "retried": true,
+   "destination": {
+    "destination_id": "5eae5e2f-7116-4a28-928e-1d27d7cbd536",
+    "post_id": "c62add92-2001-4c8f-bb77-ceece9966298",
+    "platform": "youtube",
+    "status": "scheduled",
+    "scheduled_at": "2026-12-08T14:33:29.195Z",
+    "attempts": 0,
+    "failure_reason": null
+   }
+  }
+ },
+ "post /posts/{id}/review": {
+  "status": 200,
+  "body": {
+   "post_id": "a5367e76-544b-4789-adcb-7d0cd677250d",
+   "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+   "status": "draft",
+   "caption": "Behind the roast.",
+   "title": "Behind the roast",
+   "scheduled_at": null,
+   "published_at": null,
+   "version": "2026-12-08T14:33:29.311Z",
+   "created_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "updated_by": {
+    "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+    "name": "Amara Bello"
+   },
+   "media_ids": [
+    "c742ec75-9917-43e7-a735-eeab31f75d0d"
+   ],
+   "tags": [],
+   "destinations": [
+    {
+     "destination_id": "a9774d7e-f243-4878-b049-e03562542d90",
+     "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+     "platform": "youtube",
+     "account": "Northwind Coffee",
+     "status": "draft",
+     "scheduled_at": null,
+     "published_at": null,
+     "permalink": null,
+     "failure_reason": null,
+     "attempts": 0,
+     "options": {
+      "privacy": "public",
+      "madeForKids": false
+     },
+     "synced": true,
+     "caption": "Behind the roast.",
+     "title": "Behind the roast"
+    }
+   ],
+   "review": {
+    "review_id": "fa68794b-3b5a-471b-8658-532f765dad91",
+    "status": "requested",
+    "wanted_at": null,
+    "note": null
+   },
+   "review_link": "https://app.useprofaily.com/share/ixVas_6WL_tOrj6KVRpFGZPkq4tbfcXR"
+  }
+ },
+ "post /posts/{id}/review/request-changes": {
+  "status": 200,
+  "body": {
+   "video": {
+    "post_id": "a5367e76-544b-4789-adcb-7d0cd677250d",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "draft",
+    "caption": "Behind the roast.",
+    "title": "Behind the roast",
+    "scheduled_at": null,
+    "published_at": null,
+    "version": "2026-12-08T14:33:29.472Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "a9774d7e-f243-4878-b049-e03562542d90",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "draft",
+      "scheduled_at": null,
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Behind the roast.",
+      "title": "Behind the roast"
+     }
+    ],
+    "review": {
+     "review_id": "fa68794b-3b5a-471b-8658-532f765dad91",
+     "status": "changes_requested",
+     "wanted_at": null,
+     "note": "Please shorten the opening."
+    },
+    "review_link": "https://app.useprofaily.com/share/ixVas_6WL_tOrj6KVRpFGZPkq4tbfcXR"
+   }
+  }
+ },
+ "post /posts/{id}/review/approve": {
+  "status": 200,
+  "body": {
+   "confirmed": true,
+   "video": {
+    "post_id": "a5367e76-544b-4789-adcb-7d0cd677250d",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "scheduled",
+    "caption": "Behind the roast.",
+    "title": "Behind the roast",
+    "scheduled_at": "2026-12-08T17:00:00.000Z",
+    "published_at": null,
+    "version": "2026-12-08T14:33:29.627Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "a9774d7e-f243-4878-b049-e03562542d90",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "scheduled",
+      "scheduled_at": "2026-12-08T17:00:00.000Z",
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Behind the roast.",
+      "title": "Behind the roast"
+     }
+    ],
+    "review": null,
+    "review_link": "https://app.useprofaily.com/share/ixVas_6WL_tOrj6KVRpFGZPkq4tbfcXR"
+   },
+   "scheduled_for": "2026-12-08T17:00:00.000Z",
+   "moved_to_next_slot": false
+  }
+ },
+ "delete /posts/{id}": {
+  "status": 200,
+  "body": {
+   "deleted": true,
+   "video": {
+    "post_id": "9f7acfb1-2c12-4e54-8ae5-da41fde35f47",
+    "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+    "status": "draft",
+    "caption": "Draft to remove.",
+    "title": "Draft",
+    "scheduled_at": null,
+    "published_at": null,
+    "version": "2026-12-08T14:33:29.681Z",
+    "created_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "updated_by": {
+     "id": "394e441e-5dec-4f94-902e-c955f5c18011",
+     "name": "Amara Bello"
+    },
+    "media_ids": [
+     "c742ec75-9917-43e7-a735-eeab31f75d0d"
+    ],
+    "tags": [],
+    "destinations": [
+     {
+      "destination_id": "3bd66de9-4787-42cb-a6c5-a9fd2d5f32d3",
+      "channel_id": "378da280-87a0-4adf-9978-b6660e7d5e2a",
+      "platform": "youtube",
+      "account": "Northwind Coffee",
+      "status": "draft",
+      "scheduled_at": null,
+      "published_at": null,
+      "permalink": null,
+      "failure_reason": null,
+      "attempts": 0,
+      "options": {
+       "privacy": "public",
+       "madeForKids": false
+      },
+      "synced": true,
+      "caption": "Draft to remove.",
+      "title": "Draft"
+     }
+    ],
+    "review": null,
+    "review_link": "https://app.useprofaily.com/share/DIhmTffkrHkOvnU6wLIt4yxLaAS4pwcn"
+   }
+  }
+ },
+ "post /campaigns/validate": {
+  "status": 200,
+  "body": {
+   "plan_id": "c64f5cb8-8d67-47c3-bdec-0e9519528105",
+   "expires_at": "2026-12-08T15:03:29.780Z",
+   "rows": [
+    {
+     "n": 1,
+     "media_id": "c742ec75-9917-43e7-a735-eeab31f75d0d",
+     "verdict": "duplicate",
+     "problems": [
+      {
+       "code": "DUPLICATE_VIDEO",
+       "message": "This video is already used by “Our spring blend is here. Order today.”."
+      }
+     ],
+     "at": "2027-01-18T09:00:00.000Z",
+     "platforms": [
+      "youtube"
+     ]
+    }
+   ],
+   "counts": {
+    "ready": 0,
+    "fetching": 0,
+    "attention": 0,
+    "duplicate": 1,
+    "error": 0
+   },
+   "open_questions": []
+  }
+ },
+ "post /campaigns": {
+  "status": 201,
+  "body": {
+   "campaign_id": "8cccb7e4-3311-4a1d-88e4-bf5cb731be0c",
+   "scheduled": 1,
+   "sent_for_review": 0,
+   "failed": [],
+   "skipped": [],
+   "review_links": [
+    {
+     "n": 1,
+     "post_id": "db7486ae-89bd-4a07-8301-2889d07d885d",
+     "review_link": "https://app.useprofaily.com/share/d9shW-HjKpu20JPbaUjQmljs8cjjg6op"
+    }
+   ]
+  }
+ },
+ "get /campaigns": {
+  "status": 200,
+  "body": {
+   "campaigns": [
+    {
+     "campaign_id": "8cccb7e4-3311-4a1d-88e4-bf5cb731be0c",
+     "name": "Spring launch",
+     "social_set_id": "7b5e28b0-8562-42d1-a8d3-f822f940de99",
+     "status": "committed",
+     "item_count": 1,
+     "created_at": "2026-12-08T14:33:29.857Z"
+    }
+   ]
+  }
+ },
+ "get /campaigns/{id}": {
+  "status": 200,
+  "body": {
+   "campaign_id": "8cccb7e4-3311-4a1d-88e4-bf5cb731be0c",
+   "name": "Spring launch",
+   "status": "committed",
+   "items": [
+    {
+     "n": 1,
+     "post_id": "db7486ae-89bd-4a07-8301-2889d07d885d",
+     "status": "scheduled",
+     "scheduled_at": "2027-01-18T09:00:00.000Z",
+     "in_review": false,
+     "destinations": [
+      {
+       "platform": "youtube",
+       "status": "scheduled",
+       "failure_reason": null,
+       "permalink": null
+      }
+     ]
+    }
+   ],
+   "failed": []
+  }
+ },
+ "delete /campaigns/{id}": {
+  "status": 200,
+  "body": {
+   "campaign_id": "8cccb7e4-3311-4a1d-88e4-bf5cb731be0c",
+   "status": "cancelled",
+   "items": [
+    {
+     "n": 1,
+     "post_id": "db7486ae-89bd-4a07-8301-2889d07d885d",
+     "result": "unscheduled"
+    }
+   ]
+  }
+ }
+}
