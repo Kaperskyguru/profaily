@@ -4,6 +4,7 @@ export const routes: { path: string; lastModified: string }[] = [
   { path: "/blog/post-to-tiktok-reels-shorts-at-the-same-time", lastModified: "2026-11-06" },
   { path: "/changelog", lastModified: "2026-12-01" },
   { path: "/contact", lastModified: "2026-09-29" },
+  { path: "/developers", lastModified: "2026-12-08" },
   { path: "/facebook", lastModified: "2026-09-29" },
   { path: "/feature-content-intelligence", lastModified: "2026-09-29" },
   { path: "/feature-content-operations", lastModified: "2026-09-29" },

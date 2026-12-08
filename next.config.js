@@ -18,6 +18,8 @@ const securityHeaders = [
 const nextConfig = {
   async redirects() {
     return [
+      // The pre-launch page is gone; old links to it go home.
+      { source: "/waitlist", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/:path*/index.html", destination: "/:path*", permanent: true },
       { source: "/:path*.html", destination: "/:path*", permanent: true },
