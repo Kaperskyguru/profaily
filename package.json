@@ -12,6 +12,7 @@
     "smoke": "tsx scripts/smoke.ts",
     "cover": "tsx scripts/cover.ts",
     "shot": "tsx scripts/shot.ts",
+    "email-shots": "tsx scripts/email-shots.ts",
     "clip": "tsx scripts/clip.ts"
   },
   "dependencies": {
