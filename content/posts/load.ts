@@ -52,6 +52,8 @@ import type { PostContent } from "./types";
 const POSTS_DIR = path.join(process.cwd(), "posts");
 const WORDS_PER_MINUTE = 220;
 const DEFAULT_CTA = { href: "/features", label: "Explore features" };
+/** The only remote image a post may use: Profaily's own listing badge on Glama. */
+const PROFAILY_BADGE_PREFIX = "https://glama.ai/mcp/connectors/com.useprofaily.mcp/";
 
 /** A mistake in a post file, named so the fix is obvious: file, field, what was expected. */
 export class PostError extends Error {
@@ -121,6 +123,7 @@ export function loadPost(slug: string): PostContent {
   if (!body) throw new PostError(file, "the article body is empty");
   for (const [, alt, src] of body.matchAll(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g)) {
     if (!alt.trim()) throw new PostError(file, `the image ${src} needs alt text: say what the reader should see`);
+    if (src.startsWith(PROFAILY_BADGE_PREFIX)) continue; // Profaily's own live badge on Glama: a score that updates, so it can't be a local copy
     if (!src.startsWith(`/assets/blog/${slug}/`)) {
       throw new PostError(file, `the image ${src} must be a framed app screenshot or recording in /assets/blog/${slug}/: make it with yarn shot or yarn clip`);
     }
