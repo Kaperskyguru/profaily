@@ -17,7 +17,7 @@ Composer and scheduling
 - Templates exist (Custom Post Templates, July 22, 2026). The help page says to swap in your own text; it no longer mentions placeholders and shows no values that change per channel. (support.buffer.com/articles/using-templates-in-buffer-Gbn93vR56i, re-checked 2026-11-25)
 
 Video handling
-- Buffer transcodes some videos: HEVC, video bitrate over 25 Mbps, audio over 128 kbps, over 1080p, and all mobile uploads. "There is no setting to turn transcoding off." Over 1080p is downscaled. X videos over 60fps are converted to 60fps. (support.buffer.com/article/935-troubleshooting-video-uploads-in-buffer, no date shown)
+- Buffer transcodes some videos: HEVC, video bitrate over 15 Mbps (was 25 Mbps before Dec 2026), certain audio formats, over 1080p, and all mobile uploads. "There is no setting to turn transcoding off." Over 1080p is downscaled. X videos over 60fps are converted to 60fps. (support.buffer.com/article/935-troubleshooting-video-uploads-in-buffer, no date shown)
 - Length and aspect-ratio problems are not fixed. The page tells users to re-encode to H.264 (HandBrake, QuickTime) and crop or resize. (same page)
 - Composer: "If a linked video or image can't be used, Buffer shows an explanation right in the composer so you know what to fix." Mastodon issues are caught before scheduling. (same page)
 - Instagram help lists specs Buffer doesn't change; out-of-range media falls back to notification publishing. (support.buffer.com/articles/using-instagram-with-buffer-YSjg2dXFV8, updated November 24, 2026)
@@ -93,3 +93,12 @@ AI
 - Every cell, step, the lede, the verdict and the price entry re-confirmed on Buffer's own pages. No mark changed.
 - Changelog newest entry is November 19, 2026 ("More tags on the free plan"); nothing on bulk video import, caption variables or YouTube images. (buffer.com/changelog)
 - Pricing re-confirmed: Essentials and Team per channel a month on monthly billing, 14-day trial, Team has unlimited team members; posts unlimited with a 5,000 per channel fair-use cap. (buffer.com/pricing)
+
+## Re-check 2026-12-09
+- Every cell, step, the lede, the verdict and the price entry re-confirmed on Buffer's own pages. No mark or text changed. Several help pages came back as stored copies (Oct to Dec 2026); bulk upload article still "Last updated on July 25, 2026".
+- Changelog newest entry Nov 30, 2026, "New ways to add media to your posts": "New pickers for Google Drive, Google Photos and Dropbox"; paste a URL to an image or video. One post at a time; no bulk import, so import stays crossed. OneDrive not named there. (buffer.com/changelog/new-ways-to-add-media-to-your-posts)
+- Watch: API changelog Nov 24, 2026 added a `regularVideo` post type and a `type` field on YouTube post metadata (developers.buffer.com/changelog.html). Help still says "Buffer currently only supports scheduling for YouTube Shorts" (buffer.com/youtube). Re-check the youtube cell next audit.
+- Instagram help (updated Nov 25, 2026): "Videos above 60 fps are converted to 60 fps before publishing."
+- YouTube Shorts in Buffer: video only, 1 video per post, up to 3 minutes, 10GB or less. (support.buffer.com/articles/sharing-videos-through-buffer-LOe2p2rnAI)
+- MCP: 23 tools incl. post-template CRUD; create_post takes one channelId; only prompt is review_weekly_posts. "MCP access is included on every plan, including Free." (developers.buffer.com/guides/integrations/mcp.html; buffer.com/mcp)
+- Prices unchanged: Essentials $6 and Team $12 per channel a month on monthly billing for channels 1 to 10 (lower tiers above 10); Essentials 1 user, Team unlimited; approvals Team only; 14-day trial; 5,000 posts per channel fair-use cap. (buffer.com/pricing.md, copy Dec 8; support.buffer.com/articles/buffer-pricing-and-features-6pJrOPuzIt)
