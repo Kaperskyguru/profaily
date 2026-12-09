@@ -46,7 +46,7 @@ coverImage: "/assets/blog-featured-publish-videos-with-grok-build.jpg?v=ee587cf9
 
 I gave Grok Build one sentence and a Profaily account to see what it would do.
 
-The sentence asked it to make a video and schedule it on my page for the next day. It found my channels, uploaded the file, wrote the caption and stopped to ask me before every call. I recorded the whole thing, and this post walks through it in order with the real screens.
+The sentence asked it to make a video and schedule it on my page for the next day. It found my channels, uploaded the file, wrote the caption and stopped to ask me before every call. I recorded the whole thing, and this post walks through it in order.
 
 If you already use Profaily, this shows you how to run it from Grok Build. If you don't, it shows what an AI app can do once it can schedule posts on your channels, and which steps still need your click.
 
@@ -54,7 +54,7 @@ I'm Solomon, the founder of Profaily. Our MasteringBackend channels get a short 
 
 ## How do you post a video to TikTok, Reels and Shorts with Grok Build? {#short-answer}
 
-Add Profaily to Grok Build from the Grok Build Directory, approve it on Profaily's own page, then ask Grok Build in plain words to upload one video and schedule it to TikTok, Instagram Reels and YouTube Shorts. Grok Build calls Profaily's tools one at a time, and Profaily previews every schedule before it confirms it.
+Add Profaily to Grok Build from the [Grok Build Directory](https://grok-build.directory/plugins/profaily), approve it on Profaily's own page, then ask Grok Build in plain words to upload one video and schedule it to TikTok, Instagram Reels and YouTube Shorts. Grok Build calls Profaily's tools one at a time, and Profaily previews every schedule before it confirms it.
 
 - **You add it once.** One button in the Directory installs it, and one approval page connects your Profaily account.
 - **You stay in the loop.** Profaily previews every schedule before it confirms it, and the review link lets you check each platform's preview.
@@ -80,7 +80,7 @@ Two naming notes before we start. Cursor is now Grok Build, though you can still
 
 ## Step 1: How do you add Profaily to Grok Build? {#step-1-add}
 
-Open Profaily's page in the Grok Build Directory and click **Add to Grok Build**. As of December 9, 2026, Profaily is listed there as the agentic social media scheduler for short-form video.
+Open Profaily's page in the [Grok Build Directory](https://grok-build.directory/plugins/profaily) and click **Add to Grok Build**. As of December 9, 2026, Profaily is listed there as the agentic social media scheduler for short-form video.
 
 ![Profaily's page in the Grok Build Directory, with the Add to Grok Build button and the server config showing https://mcp.useprofaily.com/mcp](/assets/blog/publish-videos-with-grok-build/directory.jpg)
 
@@ -88,7 +88,7 @@ Your browser asks to open Grok Build. Allow it, and Grok Build shows an **Instal
 
 ![Grok Build's Install MCP server dialog for Profaily MCP, type Remote HTTPS, server URL https://mcp.useprofaily.com/mcp](/assets/blog/publish-videos-with-grok-build/install-dialog.jpg)
 
-The name is Profaily MCP, the type is Remote HTTPS and the server address is `https://mcp.useprofaily.com/mcp`. Leave the optional fields empty and click **Install**. Grok Build writes the entry into its settings file, `~/.cursor/mcp.json`. The folder still has the old name.
+The name is Profaily MCP, the type is Remote HTTPS and the server address is `https://mcp.useprofaily.com/mcp`. Leave the optional fields empty and click **Install**. Grok Build writes the entry into its settings file, `~/.cursor/mcp.json`.
 
 ### Can you add it from the command line instead?
 
@@ -108,7 +108,7 @@ Your browser opens Profaily's sign-in page. Read it before you click Allow. It l
 
 ![Profaily's approval page for Grok Build, listing the three permissions with Allow and Cancel buttons](/assets/blog/publish-videos-with-grok-build/consent.jpg)
 
-Here's where the old name shows. The page says "Cursor wants to use your Profaily account." That's Grok Build, still introducing itself by its former name when it signs in. The page also tells you to allow it only if you started from that app. You did, so you're in the right place.
+The page says "Cursor wants to use your Profaily account." That's Grok Build, still introducing itself by its former name when it signs in. The page also tells you to allow it only if you started from that app. You did, so you're in the right place.
 
 If you only want it to look around, untick the last two permissions before you click **Allow**. You sign in on Profaily's page, so Grok Build never sees your password. It receives an access token, which you can cancel whenever you like. That's how OAuth works, the sign-in standard described in [RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749).
 
@@ -189,5 +189,3 @@ Grok Build wrote the draft. I still watched each platform's preview and commente
 Connect it, then ask for something small and reversible first. A draft is a good start: it stays in Profaily until you schedule it.
 
 Once that feels right, try the same prompt with your own video. The [help article](/help/connect-grok-build) has the setup steps in short form, and the same server also works in [Claude](/help/connect-claude) and other MCP apps.
-
-*Written by Solomon Eseme, founder of Profaily. Checked against Profaily's code and a screen recording on December 9, 2026.*
