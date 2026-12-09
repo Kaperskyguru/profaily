@@ -6,7 +6,7 @@ import { links } from "@/lib/links";
 const DEMO_ID = "WIstMNIGUQg";
 
 /**
- * "Watch the demo" over the middle of the hero recording. The recording keeps playing behind it; a tap opens the
+ * "Watch the full demo" over the middle of the hero recording. The recording keeps playing behind it; a tap opens the
  * demo in a player on the page. The YouTube player (the privacy-friendly youtube-nocookie address) is only
  * created once the player is open, so nothing from YouTube loads or sets a cookie before then, and closing it
  * removes the player, which stops the video.
@@ -25,7 +25,7 @@ export function HeroDemo() {
     <>
       <button type="button" className="demo-btn" onClick={show} aria-haspopup="dialog">
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor" /></svg>
-        Watch the demo
+        Watch the full demo
       </button>
       <dialog
         ref={dialog}
