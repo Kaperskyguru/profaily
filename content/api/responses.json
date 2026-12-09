@@ -80,7 +80,7 @@
     "Content-Type": "video/mp4"
    },
    "expires_at": "2026-12-08T14:43:28.480Z",
-   "max_size_bytes": 2048
+   "max_size_bytes": 18874368
   }
  },
  "post /media/uploads/{id}/complete": {

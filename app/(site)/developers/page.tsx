@@ -213,7 +213,7 @@ export default function Page() {
               {c.webhookEvents.map((e) => <div key={e.name}><dt><code>{e.name}</code></dt><dd>{e.when}</dd></div>)}
             </dl>
             <h4>Receiving</h4>
-            <p>Answer with any 2xx within 10 seconds. A failed delivery is retried for about 18 hours, and an address that keeps failing for three days is switched off. A delivery can repeat: use the <code>Profaily-Delivery</code> header to ignore one you have handled.</p>
+            <p>Answer with any 2xx within 10 seconds. A failed delivery is retried for about 18 hours, and an address that keeps failing for three days is switched off. A delivery can repeat: use the <code>Profaily-Delivery</code> header, a UUID that is the same on every retry of one delivery, to ignore one you have handled.</p>
             <h4>Verifying</h4>
             <p><code>Profaily-Signature</code> is <code>t=&lt;unix seconds&gt;,v1=&lt;HMAC-SHA256 of &quot;t.body&quot;&gt;</code>, keyed with the signing secret shown when you added the address. Refuse anything older than five minutes.</p>
           </Row>
