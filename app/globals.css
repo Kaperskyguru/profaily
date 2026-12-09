@@ -995,7 +995,7 @@ a.tile-card .more-link { margin-top: 6px; text-decoration: none; }
 
 .hero-play { left: 18px; bottom: 18px; }
 
-/* "Watch the demo" over the middle of the hero recording; the recording stays fully visible around it */
+/* "Watch the full demo" over the middle of the hero recording; the recording stays fully visible around it */
 .demo-btn { position: absolute; z-index: 3; left: 50%; top: 40%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.35); background: rgba(13, 36, 31, 0.72); color: #fff; font: 600 17px/1 var(--text); white-space: nowrap; cursor: pointer; transition: background-color 0.2s; }
 .demo-btn:hover, .demo-btn:focus-visible { background: rgba(13, 36, 31, 0.94); }
 .demo-dlg { width: min(960px, 92vw); max-width: none; padding: 0; border: 0; background: transparent; overflow: visible; }
