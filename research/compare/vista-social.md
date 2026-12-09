@@ -63,3 +63,12 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 - Roles: admin role is named "Account admin".
 - Prices (from the page's embedded plan data; the page text shows "Custom" to plain fetches): monthly $99 / $199 / $449; yearly totals $950 / $1,910 / $4,310 (about $79 / $159 / $359 a month, the 20% yearly saving; the Nov 21 note rounded these to $80 / $160 / $360). Single-stage approvals on all plans, multi-stage on Advanced and up; 14 days, no card; "$", no region switcher. Monthly prices unchanged since Nov 21.
 
+
+## Re-check, December 9, 2026 (partial: checked date left at November 21)
+- Every cell, step, lede and verdict re-confirmed against help pages (mostly stored copies, Oct to Dec 2026). No mark or text changed.
+- Video processing article 10208587806363 reached (stored copy): "processes all videos before publishing them to Twitter, Instagram, and Facebook"; on by default, can be turned off. Fix cell (partial) holds.
+- Not reached again: browser-notification article 5801097675035; Bulk Publishing article 4411200242203 (a stored copy listed only computer, media library and Discover). Live /pricing lists "Google Drive, OneDrive, Dropbox" ("Add media from your cloud storage"), so the import cell holds.
+- Live /pricing (Dec 9): Professional 15 profiles / 2 users, Advanced 30 / 3, Scale 70 / 4, Enterprise unlimited / 8+; "Post scheduling: Unlimited"; 14 days, no card; multi-stage approvals on Advanced. Monthly dollar prices render client-side and did not come through the fetch, so prices could not be re-read live today. A stored copy (Oct 22) and the vs-Buffer post (Dec 7 copy) still show $99 / $199 / $449.
+- Pricing FAQ says Professional 3 users and Advanced 6, against 2 and 3 in the plan table; the entry follows the table.
+- New posts since Nov 16: Ask Vista in Microsoft Teams (Nov 27), Ask Vista in Slack (Nov 30), Brand Voice AI / Ask Vista memory (Dec 3). None add pre-post checks, video fixes, retry or failure emails. (/insights/new-feature/)
+- YouTube help marks single image, carousel and GIF posts unsupported; ytImages cross holds. (/hc/en-us/articles/4475062292763)
