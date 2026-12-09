@@ -111,14 +111,24 @@ const childrenOf = (s: Schema): Field[] | undefined => {
   return fieldsOf(object);
 };
 
-const fieldOf = (name: string, s: Schema, required: boolean): Field => ({
-  name,
-  type: typeName(s),
-  required,
-  help: s.description ?? HELP[name],
-  limits: limitsOf(s),
-  children: childrenOf(s),
-});
+/** Names that mean one thing in a request and another in an answer. */
+const USAGE_HELP: Record<string, string> = {
+  used: "API calls made this month.",
+  limit: "API calls allowed this month on the plan.",
+  resets_at: "When the count goes back to zero.",
+};
+
+const fieldOf = (name: string, s: Schema, required: boolean): Field => {
+  const children = childrenOf(s);
+  return {
+    name,
+    type: typeName(s),
+    required,
+    help: s.description ?? HELP[name],
+    limits: limitsOf(s),
+    children: name === "usage" ? children?.map((c) => ({ ...c, help: USAGE_HELP[c.name] ?? c.help })) : children,
+  };
+};
 
 const fieldsOf = (s: Schema): Field[] => Object.entries(s.properties ?? {}).map(([name, child]) => fieldOf(name, child, (s.required ?? []).includes(name)));
 
