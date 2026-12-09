@@ -24,9 +24,9 @@ You need a Profaily account with your channels connected ([start a free trial](/
 
 ## Add Profaily in Grok Build {#add}
 
-Profaily is listed in the Grok Build Directory, so there's no URL to copy.
+Profaily is listed in the [Grok Build Directory](https://grok-build.directory/plugins/profaily), so there's no URL to copy.
 
-1. Open Profaily's page in the Grok Build Directory. It's described as the agentic social media scheduler for short-form video.
+1. Open Profaily's page in the [Grok Build Directory](https://grok-build.directory/plugins/profaily). It's described as the agentic social media scheduler for short-form video.
 2. Click **Add to Grok Build**. Your browser asks to open Grok Build. Allow it.
 
 ![Profaily's page in the Grok Build Directory, with the Add to Grok Build button and the server config showing https://mcp.useprofaily.com/mcp](/assets/help/connect-grok-build/directory.jpg)
