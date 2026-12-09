@@ -33,6 +33,9 @@ export class HelpError extends Error {
   }
 }
 
+/** The only remote image a page may use: Profaily's own listing badge on Glama. */
+const PROFAILY_BADGE_PREFIX = "https://glama.ai/mcp/connectors/com.useprofaily.mcp/";
+
 const label = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
@@ -51,6 +54,7 @@ export function loadHelpPage(slug: string): HelpPage & { draft: boolean } {
   if (!body) throw new HelpError(file, "the page body is empty");
   for (const [, alt, src] of body.matchAll(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g)) {
     if (!alt.trim()) throw new HelpError(file, `the image ${src} needs alt text: say what the reader should see`);
+    if (src.startsWith(PROFAILY_BADGE_PREFIX)) continue; // Profaily's own live badge on Glama: a score that updates, so it can't be a local copy
     if (!src.startsWith(`/assets/help/${slug}/`)) throw new HelpError(file, `the image ${src} must be in /assets/help/${slug}/: make it with yarn shot`);
     if (!fs.existsSync(path.join(process.cwd(), "public", src.split("?")[0]))) throw new HelpError(file, `the image ${src} does not exist`);
     if (/\.mp4$/.test(src) && !fs.existsSync(path.join(process.cwd(), "public", src.replace(/\.mp4$/, ".jpg")))) {
