@@ -72,3 +72,13 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 - Pricing FAQ says Professional 3 users and Advanced 6, against 2 and 3 in the plan table; the entry follows the table.
 - New posts since Nov 16: Ask Vista in Microsoft Teams (Nov 27), Ask Vista in Slack (Nov 30), Brand Voice AI / Ask Vista memory (Dec 3). None add pre-post checks, video fixes, retry or failure emails. (/insights/new-feature/)
 - YouTube help marks single image, carousel and GIF posts unsupported; ytImages cross holds. (/hc/en-us/articles/4475062292763)
+
+## Re-check, December 10, 2026 (partial: checked date left at November 21)
+- Live /pricing (served Dec 10, 2026), embedded plan data: Professional 99 / yr 950, 15 profiles, 2 users; Advanced 199 / 1910, 30 / 3; Scale 449 / 4310, 70 / 4; 14 days, no card; single-stage approvals on all plans, multi-stage on Advanced and up. Monthly prices unchanged. (vistasocial.com/pricing/)
+- Pricing FAQ now matches the plan table: Professional 2 users, Advanced 3. (vistasocial.com/pricing/)
+- Newest new-feature post still "Brand Voice AI" (Dec 3, 2026). (/insights/new-feature/)
+- Help articles came back only as stored copies of unknown date, so cells are re-confirmed but not from pages read live today; checked left at November 21. No mark or text changed.
+- YouTube Shorts now "less than 180 seconds (3 minutes)" (was under 60); image and carousel posts "not currently available"; ytImages cross holds. (/hc/en-us/articles/4475062292763)
+- Browser notifications: "Get alerts for when your posts fail". Bulk Publishing: CSV, RSS, Import media; sources include Dropbox, Google Drive, OneDrive. Both reached at last. (/hc/en-us/articles/5801097675035; /hc/en-us/articles/4411200242203)
+- New MCP help article: sets "the same network-specific options you'd set in the Publish window"; not a pre-post check. (/hc/en-us/articles/50115412758683)
+- Republish is still "Duplicate post"; video processing still Twitter, Instagram and Facebook only; no failed-post email type named. (/hc/en-us/articles/14548254932891; 10208587806363; 28101273363227)
