@@ -11,7 +11,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Buffer | buffer-alternative | live | December 9, 2026 |
 | Postiz | postiz-alternative | live | December 2, 2026 |
 | Repurpose.io | repurpose-io-alternative | live | December 1, 2026 |
-| Later | later-alternative | live | November 25, 2026 |
+| Later | later-alternative | live | December 10, 2026 |
 | Hootsuite | hootsuite-alternative | live | November 25, 2026 |
 | Publer | publer-alternative | live | November 26, 2026 |
 | Vista Social | vista-social-alternative | live | November 21, 2026 |

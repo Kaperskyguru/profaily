@@ -12,7 +12,7 @@
 - Open item resolved: no Later page says Shorts can be scheduled from Android mobile web. Android mobile browsers are covered by browser requirements, but the Shorts article names desktop and iOS only. Keep the Android step. (help.later.com/hc/en-us/articles/360060680453, updated November 6, 2024; articles/14720878941463)
 - Facebook: Business Pages only; single image, text and video on all plans; Reels and multi-photo need Starter or higher. (plan guide 40920284785687; Facebook Reels article 11605658940183 could not be loaded on this check)
 - Carousels: "Multi-Photo (carousel) and Instagram Stories publishing are only available on current paid plans." (help.later.com/hc/en-us/articles/360060842914, no date shown)
-- Failed posts article lists expired profile, unfinished notification post, iOS photo access, Instagram 50 Auto Publish posts in 24 hours, TikTok spam risk. No failure email, no retry button; fixes are manual. Missed notification posts can be published with "Publish Now" in the app. Notification Center is Scale only. (help.later.com/hc/en-us/articles/360060833574; articles/30384265888151; 40954654500375, no dates shown)
+- Failed posts article lists expired profile, unfinished notification post, iOS photo access, Instagram 50 Auto Publish posts in 24 hours, TikTok spam risk. No retry button (failure emails: see the 10 Dec re-check); fixes are manual. Missed notification posts can be published with "Publish Now" in the app. Notification Center is Scale only. (help.later.com/hc/en-us/articles/360060833574; articles/30384265888151; 40954654500375, no dates shown)
 - Teams: "current Growth plans and higher". Roles: Account Owner, Reviewer, Member, Member (Restricted). "Approval status doesn't block publishing" unless Publish Without Approval is off for a user. External review links expire after 7 days. Access Groups: 1 on Free and Starter, unlimited on Growth and up. (help.later.com/hc/en-us/articles/40954654500375; plan guide 40920284785687, no dates shown)
 - AI: Caption Writer and Ideas, run on AI credits (Starter 5, Growth 50, Scale 100 a month); Best Time to Post; Future Insights. No MCP server, ChatGPT app or Claude connector found on later.com, help.later.com or the product updates feed. (later.com/blog/ai-social-media-management/, June 16, 2026; later.com/pricing; product-updates)
 - No caption variables, no image-to-video for YouTube, no per-platform live status found.
@@ -33,3 +33,23 @@
 - Later schedules long YouTube videos, or Shorts from Android.
 - Later approval blocks publishing by default (it doesn't).
 - Prices; links; Profaily gaps; the Black Friday offer.
+
+## Re-check, December 10, 2026 (full; checked moved to December 10, 2026)
+- Failed-post emails: "Email notifications now alert you when a scheduled post fails to publish." Product update May 14, 2025, "live across all Later Social accounts on the web", no plan named. Email cell added (yes). Still no retry button. (help.later.com/hc/en-us/p/product-updates)
+- Failed-posts article lists the same causes; no emails or retry mentioned. (help.later.com/hc/articles/360060833574)
+- Quick Schedule covers Instagram, Facebook, TikTok and LinkedIn only; "Quick Schedule isn't available for multi-profile scheduling." Queue text now "not for Shorts or multi-profile posts". (help.later.com/hc/articles/360043243793)
+- Shorts: "currently available on Later for desktop and iOS (not on Android)"; Shorts only, always Auto Published, 15 seconds to 3 minutes. (help.later.com/hc/articles/14720878941463)
+- Multi-profile scheduling on web, iOS and Android; unsupported profiles are "greyed out". (help.later.com/hc/articles/360043243873)
+- Auto Publish or notification for Instagram and TikTok only; other networks always Auto Publish. (help.later.com/hc/articles/360043360553)
+- Facebook Reels: Pages only, current paid plans, always Auto Published. (help.later.com/hc/articles/11605658940183)
+- Carousels: "Current paid plans (Starter, Growth & Scale)". (help.later.com/hc/en-us/articles/360042773934, edited Nov 26, 2026)
+- Plan guide: post and campaign tags; Access Groups unlimited on Growth and up; Notification Center on Scale only. (help.later.com/hc/en-us/articles/40920284785687, edited Nov 26, 2026)
+- Teams on Growth and up; "Approval status doesn't block publishing." (help.later.com/hc/en-us/articles/40954654500375, edited Nov 27, 2026)
+- Media Library article lists computer, Dropbox, Canva and mobile; later.com/social-media-publishing/ still says "Upload files from your computer, Dropbox, Google Drive or import from Canva." Google Drive article 360043245053 did not load. Import cell kept.
+- No MCP, ChatGPT or Claude connector, or AI campaign planner for Later Social. EdgeAI is for Later Influence. (later.com/social-media-scheduler; later.com/blog/later-edgeai/)
+- No product update after Oct 27, 2026. (help.later.com/hc/en-us/p/product-updates)
+
+## Prices (later.com/pricing, checked December 10, 2026)
+- Printed prices are yearly-billed: Starter $18.75, Growth $37.50, Scale $82.50 a month, "3 months free | 25% off". Monthly billing works out to $25 / $50 / $110 (toggle, not printed as text). Unchanged since Nov 25.
+- Starter: 1 social set, 1 of each network, 1 user, 30 posts per profile, no approvals. Growth: 2 social sets, 2 users, 180 posts per profile, approvals. Scale: 6 social sets, 4 users, unlimited posts. 14-day trial on all.
+- Help article on choosing a plan says yearly plans give "4 months free", against "3 months free | 25% off" on /pricing; the pricing page is followed. (help.later.com/hc/en-us/articles/360059362253)
