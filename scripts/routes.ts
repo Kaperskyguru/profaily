@@ -7,6 +7,7 @@ export const ROUTES: { route: string; file: string }[] = [
   ["/blog/short-form-video-publishing-workflow", "blog/short-form-video-publishing-workflow/index.html"],
   ["/blog/turn-video-comments-into-leads", "blog/turn-video-comments-into-leads/index.html"],
   ["/compare", "compare/index.html"],
+  ["/compare/blotato-alternative", "compare/blotato-alternative/index.html"],
   ["/compare/buffer-alternative", "compare/buffer-alternative/index.html"],
   ["/compare/hootsuite-alternative", "compare/hootsuite-alternative/index.html"],
   ["/compare/later-alternative", "compare/later-alternative/index.html"],

@@ -19,6 +19,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Sked Social | sked-social-alternative | live | November 26, 2026 |
 | Planoly | planoly-alternative | live | December 2, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |
+| Blotato | blotato-alternative | pr-open #75 | December 10, 2026 |
 
 ## Tier 1: short video
 
@@ -31,7 +32,7 @@ scheduling short video to TikTok, Reels and Shorts come before tools whose main 
 4. Sked Social: live (merged 3 Dec 2026). Facts: `sked-social.md`.
 5. Planoly: live (2 Dec 2026). Facts: `planoly.md`. Prices re-read after the 1 Dec rise.
 6. Plann (plannthat.com, owned by Linktree, still sold on its own): live (9 Dec 2026). Facts: `plann.md`.
-7. Blotato: queued
+7. Blotato: pr-open #75 (10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
 8. OpusClip: queued. Main job is clipping long video; people searching for an alternative mostly want a clipper, so it sits last in the tier.
 
 ## Tier 2: general schedulers

@@ -101,6 +101,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Power User", usd: 15, brands: "1", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
     team: { name: "Build", usd: 30, brands: "2", channels: "1 of each network per brand", people: "2", posts: "Unlimited", approvals: "Approve in team chat", trial: "7 days" },
   },
+  "blotato-alternative": {
+    solo: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time" },
+    team: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time", approvals: "No", trial: "7 days" },
+  },
 };
 
 /** "$18" or "$18.50". */
