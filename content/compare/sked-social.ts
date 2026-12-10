@@ -12,18 +12,18 @@ export const skedSocial: ChecklistComparison = {
   meta: {
     title: "Sked Social Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Sked Social: every Profaily feature side by side with Sked Social, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Sked Social for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "November 26, 2026",
   hero: {
     lede:
-      "Sked Social is a social workspace for agencies and brands with many accounts. It has client approvals, an inbox and reports next to auto-publishing on nine networks. Profaily is built for short video: one upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
+      "Sked Social is a social workspace for agencies and brands with many accounts. It has client approvals, an inbox and reports next to auto-publishing on nine networks. Profaily is the video-first scheduler for video marketing teams. Each video is uploaded once and marked Ready for TikTok, Reels and Shorts, or told what to fix, before you schedule.",
   },
   verdict:
-    "If your week is mostly short videos, Profaily shows which platforms are Ready before anything is booked. When TikTok or Instagram would refuse a file, one tap fixes it.",
+    "Profaily is made for the team that posts short video every day. A file TikTok or Instagram would refuse is fixed with one tap, and captions can carry values that change per platform. If one platform fails, you get an email with its reason while the others carry on.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Sked Social's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Sked Social's own help center.",
     them: [
       "Open Create Post, pick your TikTok, Instagram and YouTube accounts, and add the video.",
       "Write one caption. To change it for a platform, turn on Customize for that one. It then becomes its own post.",

@@ -85,7 +85,7 @@ export function CompareChecklistPage({ c }: { c: ChecklistComparison }) {
         <PageHero
           solo
           crumbs={[{ href: "/compare", label: "Compare" }, { label: `Profaily vs ${c.rival}` }]}
-          title={<>Looking for a <em className="cf-em">{c.rival} alternative</em>?</>}
+          title={<>The <em className="cf-em">{c.rival} alternative</em> built for short-form video</>}
           lede={c.hero.lede}
           secondary={{ href: "#features", label: "Compare features" }}
           note={`${c.rival} details checked ${c.checked}.`}
@@ -124,7 +124,7 @@ export function CompareChecklistPage({ c }: { c: ChecklistComparison }) {
         <section className="section tight" id="features" aria-labelledby="ck-score">
           <div className="wrap">
             <div className="sec-head">
-              <h2 id="ck-score">{`Profaily vs ${c.rival}, feature by feature`}</h2>
+              <h2 id="ck-score">{`Profaily vs ${c.rival} for video teams, feature by feature`}</h2>
             </div>
 
             <div className="ck-groups">
@@ -184,7 +184,7 @@ export function CompareChecklistPage({ c }: { c: ChecklistComparison }) {
                   Profaily
                   <svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C48 4 120 2 197 6" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" /></svg>
                 </span>{" "}
-                if video is how you grow
+                for short-form video
               </h2>
               <p>{positioning.sub}</p>
             </div>

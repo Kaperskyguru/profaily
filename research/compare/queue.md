@@ -19,12 +19,19 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Sked Social | sked-social-alternative | live | November 26, 2026 |
 | Planoly | planoly-alternative | live | December 2, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |
-| Blotato | blotato-alternative | pr-open #75 | December 10, 2026 |
+| Blotato | blotato-alternative | live | December 10, 2026 |
 
-## Tier 1: short video
+## Focus (Solomon, 10 Dec 2026)
 
-Ahrefs keyword data wasn't available on 20 Nov 2026 ("Insufficient plan"), so the order is by fit: tools that sell
-scheduling short video to TikTok, Reels and Shorts come before tools whose main job is clipping long video.
+Profaily is the video-first scheduler for short-form video and video marketing teams. The queue covers direct
+competitors only: video-first tools first, then the team schedulers that sell to video or content teams on
+approvals. General schedulers with no video-first or video-team pitch come off the queue.
+
+## Tier 1: video-first tools
+
+Tools whose main job is getting short video onto TikTok, Reels and Shorts, or that sell short-video scheduling
+hard (including clip-and-post tools with their own scheduler). Ahrefs keyword data wasn't available on 20 Nov 2026
+("Insufficient plan"), so the order is by fit.
 
 1. Publer: live (20 Nov 2026). Facts: `publer.md`.
 2. Vista Social: live (21 Nov 2026). Facts: `vista-social.md`.
@@ -32,11 +39,25 @@ scheduling short video to TikTok, Reels and Shorts come before tools whose main 
 4. Sked Social: live (merged 3 Dec 2026). Facts: `sked-social.md`.
 5. Planoly: live (2 Dec 2026). Facts: `planoly.md`. Prices re-read after the 1 Dec rise.
 6. Plann (plannthat.com, owned by Linktree, still sold on its own): live (9 Dec 2026). Facts: `plann.md`.
-7. Blotato: pr-open #75 (10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
-8. OpusClip: queued. Main job is clipping long video; people searching for an alternative mostly want a clipper, so it sits last in the tier.
+7. Blotato: live (merged 10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
+8. OpusClip: queued. Sells a scheduler for TikTok, Reels and Shorts next to clipping (opus.pro/tools/tiktok-scheduler, /calendar). Check plans and publishing on its own pages first.
+9. quso.ai (formerly vidyo.ai): queued. Has a social media scheduler product (quso.ai/products/social-media-scheduler). Check it publishes to TikTok, Instagram and YouTube.
+10. Submagic: queued. Has a social media scheduler page (submagic.co/social-media-scheduler). Check it publishes, not only exports.
+11. ShortSync (shortsync.app): candidate. Seen running a "Planable alternative" page; check it is real, current and publishes before queueing.
 
-## Tier 2: general schedulers
+## Tier 2: team tools for video and content teams
 
-Sprout Social, SocialPilot, Agorapulse, Sendible, Loomly, SocialBee, ContentStudio, Statusbrew, Zoho Social,
-Iconosquare, Tailwind, Sprinklr: all queued, in this order. Check each publishes to TikTok, Instagram or YouTube
-before research (Tailwind especially).
+Schedulers that sell to video or content teams on approvals. Check each publishes video to TikTok, Instagram or
+YouTube and sells approvals before research.
+
+1. Planable: queued (approval workflows; TikTok and YouTube pages on planable.io).
+2. Sendible: queued (sells scheduling Reels, TikToks and Shorts to agencies).
+3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
+4. Sprout Social: queued.
+5. Agorapulse: queued.
+
+## Skipped (Solomon, 10 Dec 2026: not direct competitors)
+
+SocialPilot, Loomly, SocialBee, Statusbrew, Zoho Social, Iconosquare, Tailwind, Sprinklr: skipped: general
+scheduler with no video-first or video-team pitch. Move one back only if it starts selling short-video publishing
+to teams.

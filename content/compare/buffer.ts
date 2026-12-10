@@ -11,18 +11,18 @@ export const buffer: ChecklistComparison = {
   meta: {
     title: "Buffer Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Buffer: every Profaily feature side by side with Buffer, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Buffer for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 9, 2026",
   hero: {
     lede:
-      "Buffer is a good queue for every kind of post. Profaily does one thing: it gets short videos onto TikTok, Instagram Reels and YouTube in batches, each one checked against each platform before it's scheduled.",
+      "Buffer is a good queue for every kind of post. Profaily is the video-first scheduler for video marketing teams. A week of videos comes in as one batch, and each one is checked against TikTok, Reels and Shorts before it's scheduled.",
   },
   verdict:
-    "If your week is short videos, Profaily brings the whole batch in from Drive, Dropbox, OneDrive or a CSV file. When a platform would refuse a file, one tap fixes it, and if one platform fails you retry just that one while the rest stay posted.",
+    "A video team's week starts with a folder of finished videos. Profaily brings the whole batch in from Drive, Dropbox, OneDrive or a CSV file. Set your weekly slots once and each video can take the next free one. On the Business plan, an Editor's video waits for a Producer or Admin before it goes out. If one platform fails, you retry just that one while the rest stay posted.",
   workflow: {
     title: "A week of short videos, three platforms",
-    lede: "Here's what getting a batch of videos onto TikTok, Reels and Shorts looks like in each tool, going by Buffer's own help center.",
+    lede: "A video team plans its week in batches. Here's a week of short videos going to TikTok, Reels and Shorts in each tool, based on Buffer's own help center.",
     them: [
       "Upload each video by hand. Buffer's CSV upload takes text and single images, not video, and not YouTube.",
       "Customize the post for each network, then schedule it.",

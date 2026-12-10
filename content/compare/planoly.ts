@@ -12,18 +12,18 @@ export const planoly: ChecklistComparison = {
   meta: {
     title: "Planoly Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Planoly: every Profaily feature side by side with Planoly, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Planoly for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 2, 2026",
   hero: {
     lede:
-      "Planoly is a social planner for eight networks, with an Instagram grid preview, campaigns and an AI assistant that drafts posts for you. Profaily is built for short video: one upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
+      "Planoly is a social planner for eight networks, with an Instagram grid preview, campaigns and an AI assistant that drafts posts for you. Profaily is the video-first scheduler for video marketing teams: a week of videos comes in at once, and each is checked against TikTok, Reels and Shorts before you schedule.",
   },
   verdict:
-    "If most of your week is short video, Profaily pulls the whole batch in from a CSV file or OneDrive, as well as Drive and Dropbox. When TikTok or Instagram would refuse a file, one tap fixes it. When a platform fails, you see that platform's own reason for it.",
+    "Profaily is set up for a video team. On the Business plan, an Editor's video waits for a Producer or Admin before it goes out. The week's batch comes in from a CSV file, OneDrive, Drive or Dropbox. When TikTok or Instagram would refuse a file, one tap fixes it, and when a platform fails you see that platform's own reason.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Planoly's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Planoly's own help center.",
     them: [
       "Create a post, pick your TikTok, Instagram and YouTube channels, and add the video.",
       "Write the caption, change it on any channel's tab, and give the YouTube video a title.",
@@ -43,7 +43,7 @@ export const planoly: ChecklistComparison = {
     calendar: { mark: "yes", text: "Month, week and day views" },
     scheduling: { mark: "yes", text: "Pick a time, or a saved weekly slot" },
     queue: { mark: "partial", text: "Weekly slots you pick from yourself" },
-    drafts: { mark: "yes", text: "Drafts, and campaign colour labels" },
+    drafts: { mark: "yes", text: "Drafts, and campaign color labels" },
     import: { mark: "partial", text: "Bulk create from Drive or Dropbox, as drafts" },
     // TikTok: planoly.com/help/getting-started/auto-post-to-tiktok (checked 2026-12-02)
     tiktok: { mark: "yes", text: "Videos and photo carousels auto-posted" },

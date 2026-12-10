@@ -11,18 +11,18 @@ export const postiz: ChecklistComparison = {
   meta: {
     title: "Postiz Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Postiz: every Profaily feature side by side with Postiz, from scheduling and captions to pre-post checks, approvals and AI apps.",
+      "Profaily vs Postiz for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, approvals and AI apps.",
   },
   checked: "December 2, 2026",
   hero: {
     lede:
-      "Postiz posts to a long list of networks, and you can run it on your own server. Profaily is for people whose week is short videos. It checks each one against TikTok, Instagram and YouTube before you schedule, and fixes the file when a platform would refuse it.",
+      "Postiz posts to a long list of networks, and you can run it on your own server. Profaily is the video-first scheduler, made for teams whose week is short video. Every video is checked against TikTok, Instagram and YouTube before you schedule, and one tap fixes the file when TikTok or Instagram would refuse it.",
   },
   verdict:
-    "If your week is short videos, Profaily checks each one against TikTok, Reels and Shorts before you schedule, fixes the file in one tap when a platform would refuse it, and lets your team approve videos before they go out.",
+    "Profaily starts where a video team's files already are: Drive, Dropbox, OneDrive or a CSV file. Captions can carry values that change per platform. A set of images turns into a sliding video for YouTube in one tap. And on the Business plan, an Editor's video waits for a Producer or Admin before it goes out.",
   workflow: {
     title: "One short video, three platforms",
-    lede: "Here's what posting the same video to TikTok, Reels and Shorts looks like in each tool, going by Postiz's own docs.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Postiz's own docs.",
     them: [
       "Export the video as MP4 under 1 GB. A MOV has to be converted first.",
       "Write it in the Global tab, then detach any channel that needs its own text.",
@@ -58,7 +58,7 @@ export const postiz: ChecklistComparison = {
     approvals: { mark: "partial", text: "Drafts held for sign-off via a preview link" },
     team: { mark: "yes", text: "Team plan and up" },
     roles: { mark: "yes", text: "User, Admin and Super Admin" },
-    brandAccess: { mark: "partial", text: "Separate organisations per brand" },
+    brandAccess: { mark: "partial", text: "Separate organizations per brand" },
     mcp: { mark: "yes", text: "MCP server, CLI and API" },
     campaigns: { mark: "partial", text: "AI agents plan and schedule posts" },
   },
