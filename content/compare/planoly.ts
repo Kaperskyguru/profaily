@@ -43,7 +43,7 @@ export const planoly: ChecklistComparison = {
     calendar: { mark: "yes", text: "Month, week and day views" },
     scheduling: { mark: "yes", text: "Pick a time, or a saved weekly slot" },
     queue: { mark: "partial", text: "Weekly slots you pick from yourself" },
-    drafts: { mark: "yes", text: "Drafts, and campaign colour labels" },
+    drafts: { mark: "yes", text: "Drafts, and campaign color labels" },
     import: { mark: "partial", text: "Bulk create from Drive or Dropbox, as drafts" },
     // TikTok: planoly.com/help/getting-started/auto-post-to-tiktok (checked 2026-12-02)
     tiktok: { mark: "yes", text: "Videos and photo carousels auto-posted" },
