@@ -39,7 +39,7 @@ You don't need to sign in to Profaily for this.
 - **YouTube:** go to your Google Account at [myaccount.google.com/connections](https://myaccount.google.com/connections), choose Profaily, and remove its access.
 - **TikTok and Instagram:** open the app's settings, find the list of apps and websites that have access to your account, and remove Profaily. The menu names change from time to time, so the exact path may differ on your phone.
 
-Once you remove it there, the platform has cancelled Profaily's access. To post again, you'd have to reconnect on purpose.
+Once you remove it there, the platform has canceled Profaily's access. To post again, you'd have to reconnect on purpose.
 
 ## Delete your Profaily account {#delete-account}
 

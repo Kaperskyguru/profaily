@@ -11,7 +11,7 @@ export const HELP_SECTIONS: { name: string; id: string; icon: IconName; about: s
   { name: "Post videos", id: "post-videos", icon: "calendar", about: "Schedule and publish your videos, and fix one that didn't go out." },
   { name: "AI apps", id: "ai-apps", icon: "chat", about: "Connect Claude, ChatGPT or any MCP app to Profaily and run your schedule from a conversation." },
   { name: "Teams and brands", id: "teams-and-brands", icon: "users", about: "Bring in your team, approve videos before they post, and keep each business or client separate." },
-  { name: "Plans and billing", id: "plans-and-billing", icon: "tag", about: "Your trial, your plan, payments and cancelling." },
+  { name: "Plans and billing", id: "plans-and-billing", icon: "tag", about: "Your trial, your plan, payments and canceling." },
   { name: "Privacy and security", id: "privacy-and-security", icon: "shield", about: "Stay in control of your accounts and your data." },
 ];
 

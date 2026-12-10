@@ -52,7 +52,7 @@ Profaily's approval page lists three permissions. You can untick the last two be
 |---|---|---|
 | See your videos, channels and calendar | `profaily:read` | Brands, channels, the media library, drafts, the queue, the calendar and post status |
 | Draft videos and upload files | `profaily:write` | Uploads, imports from a link, drafts, review links, sending for review |
-| Schedule, publish and change scheduled videos | `profaily:publish` | Scheduling, publishing now, approving, rescheduling, cancelling, retrying a failed channel |
+| Schedule, publish and change scheduled videos | `profaily:publish` | Scheduling, publishing now, approving, rescheduling, canceling, retrying a failed channel |
 
 Every tool that schedules, publishes, approves, retries or deletes works in two steps. Called with `confirm: false` it returns a preview and changes nothing. Called again with `confirm: true` and the same version, it does the work. The tools tell the app to show you the preview and get your yes in between.
 
