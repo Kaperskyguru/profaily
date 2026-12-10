@@ -19,7 +19,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Sked Social | sked-social-alternative | live | November 26, 2026 |
 | Planoly | planoly-alternative | live | December 2, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |
-| Blotato | blotato-alternative | pr-open #75 | December 10, 2026 |
+| Blotato | blotato-alternative | live | December 10, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -39,7 +39,7 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 4. Sked Social: live (merged 3 Dec 2026). Facts: `sked-social.md`.
 5. Planoly: live (2 Dec 2026). Facts: `planoly.md`. Prices re-read after the 1 Dec rise.
 6. Plann (plannthat.com, owned by Linktree, still sold on its own): live (9 Dec 2026). Facts: `plann.md`.
-7. Blotato: pr-open #75 (10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
+7. Blotato: live (merged 10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
 8. OpusClip: queued. Sells a scheduler for TikTok, Reels and Shorts next to clipping (opus.pro/tools/tiktok-scheduler, /calendar). Check plans and publishing on its own pages first.
 9. quso.ai (formerly vidyo.ai): queued. Has a social media scheduler product (quso.ai/products/social-media-scheduler). Check it publishes to TikTok, Instagram and YouTube.
 10. Submagic: queued. Has a social media scheduler page (submagic.co/social-media-scheduler). Check it publishes, not only exports.
