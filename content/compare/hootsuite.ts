@@ -13,18 +13,18 @@ export const hootsuite: ChecklistComparison = {
   meta: {
     title: "Hootsuite Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Hootsuite: every Profaily feature side by side with Hootsuite, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Hootsuite for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "November 25, 2026",
   hero: {
     lede:
-      "Hootsuite is built for social teams running every network, with an inbox, listening and ads beside the calendar. Profaily is built for one thing: getting a short video onto TikTok, Reels and Shorts, checked against each before you schedule.",
+      "Hootsuite is built for social teams running every network, with an inbox, listening and ads beside the calendar. Profaily is the video-first scheduler, built for the teams that make short video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "If your week is mostly short videos, Profaily keeps each one to a single upload. Every platform is checked before it goes, a file TikTok or Instagram would refuse is fixed with one tap, and if one platform fails you retry just that one while the others stay posted.",
+    "For a team whose week is short video, captions can carry values that change per platform, and a set of images becomes a sliding video for YouTube. A file TikTok or Instagram would refuse is fixed with one tap, and if one platform fails you retry just that one.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Hootsuite's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Hootsuite's own help center.",
     them: [
       "Create a post for TikTok and Instagram, then customize each network's tab.",
       "TikTok's limits apply: 23 to 60 fps, 3 seconds to 10 minutes.",

@@ -12,18 +12,18 @@ export const plann: ChecklistComparison = {
   meta: {
     title: "Plann Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Plann: every Profaily feature side by side with Plann, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Plann for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 9, 2026",
   hero: {
     lede:
-      "Plann is a visual planner, now part of Linktree. It's strong on Instagram, with a grid preview and strategy templates, and its AI suggests post ideas and captions. Profaily does one job: it takes one short video to TikTok, Reels and Shorts, and checks it against each platform before you schedule.",
+      "Plann is a visual planner, now part of Linktree. It's strong on Instagram, with a grid preview and strategy templates, and its AI suggests post ideas and captions. Profaily is the video-first scheduler for video marketing teams. Set weekly slots once, and each new video takes the next free one, checked against TikTok, Reels and Shorts first.",
   },
   verdict:
-    "If your week is mostly short video, Profaily gives it a rhythm. Set your weekly slots once and each new video takes the next free one. Before anything goes, every platform is checked, and a file TikTok or Instagram would refuse is fixed with one tap. If a platform fails, you get an email with that platform's own reason.",
+    "Before anything goes, every platform is checked, and a file TikTok or Instagram would refuse is fixed with one tap. If a platform fails, you get an email with that platform's own reason. You can also plan a whole campaign from ChatGPT or Claude, and nothing is scheduled until you confirm.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Plann's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Plann's own help center.",
     them: [
       "Upload the video in one platform's create tab and add a cover image.",
       "Cross-post: tick TikTok and YouTube Shorts, then change each platform's caption if you want.",

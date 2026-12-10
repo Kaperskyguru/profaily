@@ -12,18 +12,18 @@ export const pallyy: ChecklistComparison = {
   meta: {
     title: "Pallyy Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Pallyy: every Profaily feature side by side with Pallyy, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Pallyy for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "November 25, 2026",
   hero: {
     lede:
-      "Pallyy is a scheduler for brands and agencies. Each client gets its own social set, and clients can approve posts from a shared calendar link. Profaily is built for short video: one upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
+      "Pallyy is a scheduler for brands and agencies. Each client gets its own social set, and clients can approve posts from a shared calendar link. Profaily is the video-first scheduler for video marketing teams: one upload to TikTok, Reels and Shorts, and a one-tap fix when TikTok or Instagram would refuse the file.",
   },
   verdict:
-    "If most of your week is short video, Profaily pulls the batch in from Drive, Dropbox, OneDrive or a CSV file and tells you which platforms are Ready before anything is booked. When TikTok or Instagram would refuse a file, one tap fixes it. If one platform fails, you retry that one and leave the rest alone.",
+    "For a video team, Profaily pulls the week's batch in from Drive, Dropbox, OneDrive or a CSV file, and each platform is checked before anything is booked. You can also plan a whole campaign from ChatGPT or Claude, and nothing is scheduled until you confirm.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Pallyy's own help pages and changelog.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Pallyy's own help pages and changelog.",
     them: [
       "Create a post, pick your TikTok, Instagram and YouTube accounts, and add the video.",
       "Tailor each network's version of the caption, and give the Short its own title.",

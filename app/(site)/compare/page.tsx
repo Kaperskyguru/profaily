@@ -9,8 +9,8 @@ import { comparisonList, featureCount } from "@/content/compare";
 import { ORIGIN, pageMetadata } from "@/lib/metadata";
 
 const meta = {
-  title: "Profaily vs Buffer, Later, Metricool and more | Profaily",
-  description: `Profaily compared with Buffer, Later, Metricool, Postiz and Repurpose.io for TikTok, Instagram Reels and YouTube Shorts: the same ${featureCount} features, checked against each tool's own help center.`,
+  title: "Profaily vs Buffer, Later and more for short-form video | Profaily",
+  description: `Profaily vs Buffer, Later, Hootsuite and more for short-form video teams: the same ${featureCount} features, checked against each tool's own help center.`,
   path: "/compare",
 };
 
@@ -37,8 +37,8 @@ export default function Page() {
         <PageHero
           solo
           crumbs={[{ label: "Compare" }]}
-          title="Profaily vs other schedulers"
-          lede={`The same ${featureCount} Profaily features, set against each tool's own website and help center. Pick the tool you use today.`}
+          title="Profaily vs other schedulers for short-form video"
+          lede={`Profaily is the video-first scheduler for short-form video teams. Here are the same ${featureCount} features set against each tool's own website and help center. Pick the tool you use today.`}
           secondary={{ href: "/pricing", label: "See pricing" }}
         />
         <section className="section tight" aria-label="Comparisons">

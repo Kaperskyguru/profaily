@@ -12,18 +12,18 @@ export const vistaSocial: ChecklistComparison = {
   meta: {
     title: "Vista Social Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Vista Social: every Profaily feature side by side with Vista Social, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Vista Social for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "November 21, 2026",
   hero: {
     lede:
-      "Vista Social is an all-in-one suite for teams and agencies, with publishing, an inbox, reviews, listening and reports, plus approvals and its own AI agent. Profaily does one job: it gets a short video onto TikTok, Reels and Shorts from one upload, and checks it against each platform before you schedule.",
+      "Vista Social is an all-in-one suite for teams and agencies, with publishing, an inbox, reviews, listening and reports, plus approvals and its own AI agent. Profaily is the video-first scheduler, built around short-form video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "If your week is mostly short videos, Profaily keeps the whole trip in one place. You upload once, write each caption, and see every platform marked Ready before it goes. A file TikTok or Instagram would refuse is fixed with one tap, and if one platform fails you retry just that one.",
+    "Profaily keeps a video team's work in one place, from upload to each platform's status. A file TikTok or Instagram would refuse is fixed with one tap. A set of images becomes a sliding video for YouTube. If one platform fails, you retry just that one.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Vista Social's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Vista Social's own help center.",
     them: [
       "Create a post, pick your TikTok, Instagram and YouTube profiles, and add the video.",
       "Edit each network's caption in its preview, or keep one for all.",

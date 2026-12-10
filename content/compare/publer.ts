@@ -12,18 +12,18 @@ export const publer: ChecklistComparison = {
   meta: {
     title: "Publer Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Publer: every Profaily feature side by side with Publer, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Publer for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "November 26, 2026",
   hero: {
     lede:
-      "Publer is a broad scheduler for over a dozen networks, with bulk tools, client approvals and AI built in. Profaily is built for short video: one upload to TikTok, Reels and Shorts, checked against each platform before you schedule.",
+      "Publer is a broad scheduler for over a dozen networks, with bulk tools, client approvals and AI built in. Profaily is the video-first scheduler for video marketing teams: one upload to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "If your week is mostly short videos, Profaily handles the parts that usually go wrong. Every platform is checked and marked Ready before you schedule. When TikTok or Instagram would refuse a file, one tap fixes it.",
+    "Profaily handles the parts of short video that usually go wrong. When TikTok or Instagram would refuse a file, one tap fixes it. If one platform fails, you retry just that one while the rest stay posted. And a set of images becomes a sliding video for YouTube, so it can go out with the rest.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Publer's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Publer's own help center.",
     them: [
       "Click Create, pick your TikTok, Instagram and YouTube accounts, and upload the video.",
       "Choose Reel for Instagram and Short for YouTube, and add a YouTube title.",

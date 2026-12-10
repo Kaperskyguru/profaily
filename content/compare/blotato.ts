@@ -12,18 +12,18 @@ export const blotato: ChecklistComparison = {
   meta: {
     title: "Blotato Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Blotato: every Profaily feature side by side with Blotato, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Blotato for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 10, 2026",
   hero: {
     lede:
-      "Blotato is built for AI agents. Claude, ChatGPT or n8n can make posts and schedule them across a dozen networks, and it handles Instagram and Facebook comments and DMs too. Profaily does one job: it takes one short video to TikTok, Reels and Shorts, and checks it against each platform before you schedule.",
+      "Blotato is built for AI agents. Claude, ChatGPT or n8n can make posts and schedule them across a dozen networks, and it handles Instagram and Facebook comments and DMs too. Profaily is the video-first scheduler for video marketing teams: one video to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "If your week is short video and more than one person touches it, Profaily keeps it in one place. Every platform is checked before you schedule, and a file TikTok or Instagram would refuse is fixed with one tap. An Editor's video waits for a Producer or Admin before it goes out. If a platform fails, you get an email with that platform's own reason.",
+    "On the Business plan, your team works in Profaily together, with Viewer, Editor, Producer and Admin roles. An Editor's video waits for a Producer or Admin before it goes out, and each person reaches only the brands you choose. If a platform fails, you get an email with that platform's own reason.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's what sending one video to all three looks like in each tool, going by Blotato's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Blotato's own help center.",
     them: [
       "Open a draft in the Post editor and upload the video.",
       "Write the caption. Accounts on one draft share it, so ask Chat to rewrite it for a platform.",

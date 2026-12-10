@@ -11,18 +11,18 @@ export const metricool: ChecklistComparison = {
   meta: {
     title: "Metricool Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Metricool: every Profaily feature side by side with Metricool, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Metricool for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 2, 2026",
   hero: {
     lede:
-      "Metricool is a broad social tool, strong on analytics and reports across many networks. Profaily is built for one job: getting each short video onto TikTok, Instagram Reels and YouTube the way each platform wants it, and telling you straight when one didn't make it.",
+      "Metricool is a broad social tool, strong on analytics and reports across many networks. Profaily is the video-first scheduler, built for short-form video and the teams that make it. Each video goes to TikTok, Reels and Shorts the way each platform wants it.",
   },
   verdict:
-    "If most of what you post is short video, Profaily checks each one for TikTok, Reels and Shorts before you schedule. If a platform would refuse the file, one tap fixes it. And if one platform fails, you retry just that one while the rest stay posted.",
+    "Your team uploads a video once, and every platform is checked before it's booked. If TikTok or Instagram would refuse the file, one tap fixes it. Captions can carry values that change per platform, and a set of images becomes a sliding video for YouTube in one tap.",
   workflow: {
     title: "One short video, three platforms",
-    lede: "Here's what posting the same video to TikTok, Reels and Shorts looks like in each tool, going by Metricool's own help center.",
+    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Metricool's own help center.",
     them: [
       "Create the post and edit it per network.",
       "Metricool checks format, size and ratio when you save. Codec and bitrate are left to each network.",

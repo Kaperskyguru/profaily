@@ -12,18 +12,18 @@ export const later: ChecklistComparison = {
   meta: {
     title: "Later Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Later: every Profaily feature side by side with Later, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
+      "Profaily vs Later for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
   checked: "December 10, 2026",
   hero: {
     lede:
-      "Later plans your feed on a visual calendar across many networks. Profaily does one job: it takes a short video to TikTok, Reels and Shorts, and checks it against each before you schedule.",
+      "Later plans your feed on a visual calendar across many networks. Profaily is the video-first scheduler for video marketing teams: one video to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "If most of what you post is short video, Profaily covers the whole trip from upload to a confirmed post on TikTok, Reels and Shorts: the checks and fixes before it goes out, a live status for each platform, and a retry for the one that failed.",
+    "A file TikTok or Instagram would refuse is fixed with one tap. You watch each platform's status live, and if one fails you retry just that one. Your team can also plan a whole campaign from ChatGPT or Claude, and nothing is scheduled until you confirm.",
   workflow: {
     title: "A short video, posted from your phone",
-    lede: "Here's what sending one video to TikTok, Reels and Shorts looks like in each tool, going by Later's own help center.",
+    lede: "Short videos often go out from a phone. Here's one video going to TikTok, Reels and Shorts in each tool, based on Later's own help center.",
     them: [
       "Pick the profiles, write the caption, then Customize each post.",
       "In Later's Android app, Shorts can't be scheduled; use desktop or iOS.",

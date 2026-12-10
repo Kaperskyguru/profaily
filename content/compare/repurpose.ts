@@ -11,18 +11,18 @@ export const repurpose: ChecklistComparison = {
   meta: {
     title: "Repurpose.io Alternative for TikTok, Reels and Shorts | Profaily",
     description:
-      "Profaily vs Repurpose.io: every Profaily feature side by side with Repurpose.io, from scheduling and captions to pre-post checks, retries and teams.",
+      "Profaily vs Repurpose.io for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries and teams.",
   },
   checked: "December 1, 2026",
   hero: {
     lede:
-      "Repurpose.io moves videos along workflows, one per platform. Profaily starts with the file on your phone or computer. You upload it once, write it up for each platform in one place, and schedule all three together.",
+      "Repurpose.io moves videos along workflows, one per platform. Profaily is the video-first scheduler for video marketing teams. You upload a video once from your phone or computer, write it up for each platform in one place, and schedule all three together.",
   },
   verdict:
-    "If you want to take a new video from your phone to TikTok, Reels and Shorts in one go, Profaily gives you one upload, one place to write each caption, one schedule, and a check for each platform before it goes out.",
+    "On the Business plan, the whole video team works in one place. An Editor's video waits for a Producer or Admin before it goes out, and each person reaches only the brands you choose. Every platform is checked and marked Ready before anything is booked. You can also draft, review and schedule from ChatGPT or Claude.",
   workflow: {
     title: "A new video, from your camera roll to three platforms",
-    lede: "Here's what getting a new video onto TikTok, Reels and Shorts looks like in each tool, going by Repurpose.io's own help center.",
+    lede: "Say the video is on your phone. Here's how it gets from the camera roll to TikTok, Reels and Shorts in each tool, based on Repurpose.io's own help center.",
     them: [
       "Put the video in a Drive or Dropbox folder, or post it on TikTok first. There's no upload from your device.",
       "Set up one workflow for each platform, or several at once.",
