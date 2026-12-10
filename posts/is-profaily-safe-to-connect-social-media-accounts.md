@@ -164,7 +164,7 @@ When someone leaves, remove them from the team. Because access is checked on eve
 - **Error reports never include** your captions, titles, videos or passwords.
 - **Deleting your account is immediate and complete.** Profaily revokes the keys for every connected account, deletes your uploaded videos from storage, and removes your account, posts and sessions.
 
-![The Delete your account dialog: connected accounts are disconnected, scheduled videos cancelled, uploads removed and sign-in removed](/assets/blog/is-profaily-safe-to-connect-social-media-accounts/delete-account.jpg)
+![The Delete your account dialog: connected accounts are disconnected, scheduled videos canceled, uploads removed and sign-in removed](/assets/blog/is-profaily-safe-to-connect-social-media-accounts/delete-account.jpg)
 
 You can also ask for deletion by emailing [privacy@useprofaily.com](mailto:privacy@useprofaily.com). The full detail is in the [Profaily Privacy Policy](https://app.useprofaily.com/privacy).
 

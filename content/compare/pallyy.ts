@@ -43,7 +43,7 @@ export const pallyy: ChecklistComparison = {
     calendar: { mark: "yes", text: "Month, week and list views" },
     scheduling: { mark: "yes", text: "Pick a time, or a queue slot" },
     queue: { mark: "yes", text: "Posting times for each weekday" },
-    drafts: { mark: "yes", text: "Drafts and coloured post labels" },
+    drafts: { mark: "yes", text: "Drafts and colored post labels" },
     import: { mark: "partial", text: "Media from Dropbox, OneDrive or Box" },
     // TikTok: pallyy.com/help/tiktok-integration (checked 2026-11-25)
     tiktok: { mark: "yes", text: "Auto-published, no phone step" },

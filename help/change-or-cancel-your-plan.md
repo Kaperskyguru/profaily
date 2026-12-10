@@ -40,7 +40,7 @@ Go to **Settings → Billing → Update payment method**.
 
 You keep everything until the end of the period you've paid for, or the end of your trial, and you won't be charged again. Changed your mind? Tap **Resume subscription** before then.
 
-Cancelling keeps your account. To remove your account and data too, [delete your account](/help/delete-your-account).
+Canceling keeps your account. To remove your account and data too, [delete your account](/help/delete-your-account).
 
 If something made Profaily not work for you, we'd really like to know. Email [support@useprofaily.com](mailto:support@useprofaily.com).
 

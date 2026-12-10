@@ -19,7 +19,7 @@ Deleting your account removes everything at once, and it **can't be undone**.
 ## What gets deleted {#what}
 
 - Every connected account is disconnected, and Profaily asks each platform to cancel its access.
-- Scheduled videos are cancelled.
+- Scheduled videos are canceled.
 - Your uploaded videos are deleted from storage.
 - Your account, posts and sign-in are removed.
 

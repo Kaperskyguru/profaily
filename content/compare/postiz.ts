@@ -58,7 +58,7 @@ export const postiz: ChecklistComparison = {
     approvals: { mark: "partial", text: "Drafts held for sign-off via a preview link" },
     team: { mark: "yes", text: "Team plan and up" },
     roles: { mark: "yes", text: "User, Admin and Super Admin" },
-    brandAccess: { mark: "partial", text: "Separate organisations per brand" },
+    brandAccess: { mark: "partial", text: "Separate organizations per brand" },
     mcp: { mark: "yes", text: "MCP server, CLI and API" },
     campaigns: { mark: "partial", text: "AI agents plan and schedule posts" },
   },

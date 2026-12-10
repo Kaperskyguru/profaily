@@ -163,7 +163,7 @@ It also limits each Page to 30 reels published through the API in 24 hours.
 
 So Facebook is the one place where a scheduling tool is stricter than the app. If a two-minute video posts fine when you upload it by hand but fails from a scheduler, this is almost certainly why.
 
-I couldn't confirm Facebook's caption limit or a file size limit for reels on an official page. Facebook's help centre wouldn't load for me, and the developer pages don't state either.
+I couldn't confirm Facebook's caption limit or a file size limit for reels on an official page. Facebook's help center wouldn't load for me, and the developer pages don't state either.
 
 ## How to check a limit yourself {#check-yourself}
 
