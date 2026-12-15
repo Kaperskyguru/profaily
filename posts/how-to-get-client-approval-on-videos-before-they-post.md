@@ -39,7 +39,7 @@ faq:
 coverImage: "/assets/blog-featured-how-to-get-client-approval-on-videos-before-they-post.jpg?v=e18fdcc8"
 ---
 
-Getting a client to sign off on a short video comes down to six things, and setting them up takes about an hour. After that it costs a few minutes per video. I run Profaily, a video publishing tool, so I have a stake in this topic. Everything below works in whatever tools you already use.
+Getting a client to sign off on a short video comes down to six things, and setting them up takes about an hour. After that it costs a few minutes per video. We make Profaily, a video publishing tool, so we have a stake in this topic. Everything below works in whatever tools you already use.
 
 The six are one named approver, an agreed turnaround, a link they can watch on their phone, a request for a decision rather than for feedback, a way to keep the approved cut and the posted cut identical, and a plan for when the answer does not come. None of them needs special software. A shared folder, an email thread and a spreadsheet will do.
 
@@ -115,13 +115,13 @@ It will happen. The client travels, the approver is out, and your Tuesday slot i
 
 HeyOrca's default is a good one: keep a small bank of evergreen posts the client approved in advance, and swap one in so the slot is still filled. The video that missed its slot moves to the next one, because posting it late is worse than posting it a week later, especially if it refers to anything timely.
 
-HeyOrca also offers the opposite rule, where no answer inside the window counts as approval. I would not use that one for video. It puts you on the hook for a cut nobody watched.
+HeyOrca also offers the opposite rule, where no answer inside the window counts as approval. We would not use that one for video. It puts you on the hook for a cut nobody watched.
 
 Write whichever rule you pick into the same document as the approver's name and the turnaround.
 
 ## How to do this in Profaily {#in-profaily}
 
-Everything above works in any tool. This section shows the same six steps in Profaily, which I built around the hand-off in step 5: the approved video and the posted video are the same file, because approving it is what schedules it.
+Everything above works in any tool. This section shows the same six steps in Profaily, which we built around the hand-off in step 5: the approved video and the posted video are the same file, because approving it is what schedules it.
 
 | Step | How Profaily handles it |
 | --- | --- |
