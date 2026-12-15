@@ -103,7 +103,7 @@ Four habits close most of that gap, whatever tools you use:
 3. **Publish from the approved file, not a copy of it.** Whoever schedules the post takes the file from the place it was approved, not from their downloads folder.
 4. **Write down every yes.** Who approved it, which version, and when. One row per video in a shared sheet is enough, as long as somebody fills it in every time.
 
-If the hand-off still bites after that, the structural fix is to review and publish in the same tool, so that approving the video is the act that schedules it. Several schedulers work this way, including Profaily. If your current setup has never sent out the wrong version, there is no reason to change it.
+If the hand-off still bites after that, the structural fix is to review and publish in the same tool, so that approving the video is the act that schedules it. Several schedulers work this way, including Profaily, which the next section walks through. If your current setup has never sent out the wrong version, there is no reason to change it.
 
 If you handle several clients, keep each one separate: its own workspace or folder, access only for the people who work on that client, and review links that open a single video rather than a whole folder.
 
@@ -118,6 +118,29 @@ HeyOrca's default is a good one: keep a small bank of evergreen posts the client
 HeyOrca also offers the opposite rule, where no answer inside the window counts as approval. I would not use that one for video. It puts you on the hook for a cut nobody watched.
 
 Write whichever rule you pick into the same document as the approver's name and the turnaround.
+
+## How to do this in Profaily {#in-profaily}
+
+Everything above works in any tool. This section shows the same six steps in Profaily, which I built around the hand-off in step 5: the approved video and the posted video are the same file, because approving it is what schedules it.
+
+| Step | How Profaily handles it |
+| --- | --- |
+| 1. One approver | Only a Producer or an Admin can approve. Give that role to whoever holds the final yes. Roles are set per brand, so a client's decision maker can be a Producer on their own brand and see nothing else. |
+| 2. Turnaround | Reviewers get a notification and an email the moment a video is sent for review, so the clock starts when you send it, not when someone remembers to look. |
+| 3. A link, not a file | Each video has its own review link. It opens that one video and nothing else, plays the way each platform will show it, and needs no account to watch. |
+| 4. A decision | A reviewer approves or requests changes. A request for changes sends the video back to the editor as a draft. |
+| 5. Same file | Approving runs the same scheduling path as scheduling by hand. There is no re-upload, and every decision is written to the team's audit log: who, which video, which brand, when. |
+| 6. No answer | A video waiting for review stays a draft. Silence never publishes anything. |
+
+The flow, start to finish:
+
+1. An Editor uploads the video, writes the caption for each channel, and clicks **Send for review**. Editors cannot schedule anything themselves.
+2. Turn on the review link for that video and send it to the client. They can watch it on their phone straight away. To leave a written comment they sign in to Profaily, which does not take a seat on your team.
+3. The client watches, comments or replies, and gives their answer.
+4. A Producer or Admin clicks **Approve**, and the video is scheduled for the time and channels already set. If the answer was changes, they click **Request changes** and the editor gets it back.
+5. When the post goes out, it is the file that was approved, with the caption that was approved.
+
+Two details worth knowing. Turning the review link off stops every copy of it working, and turning it back on creates a new link, so an old link sent to a contractor does not live forever. Approvals are part of the Business plan.
 
 ## What this will not fix {#limits}
 
