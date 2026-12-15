@@ -965,7 +965,7 @@
           "type": "string",
           "format": "uri",
           "maxLength": 2000,
-          "description": "Where the customer goes afterwards, with customer, brand and status added."
+          "description": "Where the customer goes afterwards, with customer, external_id (your own id for them), brand and status added as query parameters. status is connected, partial or cancelled."
          },
          "platforms": {
           "type": "array",

@@ -41,7 +41,7 @@ export const platformGroups: Group[] = [
     title: "Connecting channels",
     about: "The customer connects channels on a page Profaily hosts, with your name and logo. You send them to a single-use link, and they come back to your return_url when they are done.",
     endpoints: [
-      endpoint("post /customers/{id}/connect-links", "Create a connect link", "Valid for 30 minutes and for one visit. Ask for a new one each time the customer chooses Connect socials. The return_url gets customer, brand and status (connected, partial or cancelled) added.", {
+      endpoint("post /customers/{id}/connect-links", "Create a connect link", "Valid for 30 minutes and for one visit. Ask for a new one each time the customer chooses Connect socials. The customer comes back to your return_url with customer, external_id (your own id for them), brand and status (connected, partial or cancelled) added as query parameters.", {
         path: `/customers/${CUSTOMER}/connect-links`,
         body: { brand_id: BRAND, return_url: "https://app.northwind.example/connected", platforms: ["tiktok", "instagram", "youtube", "facebook"] },
       }),

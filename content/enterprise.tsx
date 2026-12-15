@@ -1,4 +1,5 @@
 import type { IconName } from "@/components/ui/Glyph";
+import type { Currency } from "@/content/plans";
 import { SUPPORT_EMAIL } from "@/content/contact";
 
 export const enterpriseMeta = {
@@ -52,30 +53,33 @@ export const enterpriseFeatures: Feature[] = [
 
 export type PlanCol = {
   name: string;
-  /** Monthly platform fee, per currency. */
-  fee: { ngn: string; usd: string };
+  /** Monthly platform fee. */
+  fee: Record<Currency, string>;
   included: string;
-  extra: string[];
-  setup: string;
+  /** The bands after the included accounts. */
+  extra: Record<Currency, string[]>;
+  setup: Record<Currency, string>;
   cta: string;
   featured?: boolean;
 };
 
+const same = <T,>(v: T): Record<Currency, T> => ({ ngn: v, usd: v });
+
 export const enterprisePlans: PlanCol[] = [
   {
     name: "Sandbox",
-    fee: { ngn: "Free", usd: "Free" },
+    fee: same("Free"),
     included: "2 test accounts",
-    extra: ["Posts are checked and shown as published, but never sent to a platform"],
-    setup: "None",
+    extra: same(["Posts are checked and shown as published, but never sent to a platform"]),
+    setup: same("None"),
     cta: "Ask for a Sandbox key",
   },
   {
     name: "Launch",
     fee: { ngn: "₦99,900", usd: "$199" },
     included: "20 accounts",
-    extra: ["Accounts 21 to 100: ₦3,000 or $6 each"],
-    setup: "₦250,000 or $499 once; covers the first month",
+    extra: { ngn: ["Accounts 21 to 100: ₦3,000 each"], usd: ["Accounts 21 to 100: $6 each"] },
+    setup: { ngn: "₦250,000 once; covers the first month", usd: "$499 once; covers the first month" },
     cta: "Talk to us",
     featured: true,
   },
@@ -83,16 +87,19 @@ export const enterprisePlans: PlanCol[] = [
     name: "Scale",
     fee: { ngn: "₦299,900", usd: "$599" },
     included: "100 accounts",
-    extra: ["Accounts 101 to 500: ₦2,000 or $4 each", "Accounts 501 to 2,000: ₦1,500 or $2.50 each"],
-    setup: "₦250,000 or $499 once; covers the first month",
+    extra: {
+      ngn: ["Accounts 101 to 500: ₦2,000 each", "Accounts 501 to 2,000: ₦1,500 each"],
+      usd: ["Accounts 101 to 500: $4 each", "Accounts 501 to 2,000: $2.50 each"],
+    },
+    setup: { ngn: "₦250,000 once; covers the first month", usd: "$499 once; covers the first month" },
     cta: "Talk to us",
   },
   {
     name: "Enterprise",
-    fee: { ngn: "Custom", usd: "Custom" },
+    fee: same("Custom"),
     included: "Agreed in the contract",
-    extra: ["Over 2,000 accounts, priced per account from ₦1,000", "Your own YouTube upload allowance"],
-    setup: "Agreed in the contract",
+    extra: { ngn: ["Over 2,000 accounts, priced per account from ₦1,000", "Your own YouTube upload allowance"], usd: ["Over 2,000 accounts, priced per account in the contract", "Your own YouTube upload allowance"] },
+    setup: same("Agreed in the contract"),
     cta: "Talk to us",
   },
 ];
