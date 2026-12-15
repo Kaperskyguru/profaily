@@ -120,7 +120,11 @@ export default function Page() {
                   const [method, path] = e.key.split(" ");
                   return (
                     <li key={e.key} data-find={`${g.title} ${e.title} ${e.key}`.toLowerCase()}>
-                      <a href={`#${anchor(e.key)}`}><span>{e.title}</span><Method name={method} /><span className="sr-only">{path}</span></a>
+                      {/* The path stays out of the link's text: a bare site-relative path as anchor text
+                          gets picked up as a URL to crawl, and these endpoints live on the API host, not
+                          here, so every one of them became a 404 in Search Console. */}
+                      <a href={`#${anchor(e.key)}`}><span>{e.title}</span><Method name={method} /></a>
+                      <code className="sr-only">{path}</code>
                     </li>
                   );
                 })}
