@@ -1,5 +1,7 @@
 "use client";
 import { useEffect } from "react";
+import { bindLandingAnalytics } from "@/lib/analytics-client";
+import { bindCampaignLinks } from "@/lib/campaign-links";
 
 /**
  * The header's state: `data-scrolled` on <html> once the page moves (the nav lifts), dropdowns that
@@ -7,6 +9,8 @@ import { useEffect } from "react";
  */
 export function NavBehavior() {
   useEffect(() => {
+    const stopCampaign = bindCampaignLinks();
+    const stopAnalytics = bindLandingAnalytics();
     const root = document.documentElement;
     const onScroll = () => {
       if (window.scrollY > 24) root.setAttribute("data-scrolled", "");
@@ -79,6 +83,8 @@ export function NavBehavior() {
     document.addEventListener("keydown", onKey);
 
     return () => {
+      stopCampaign();
+      stopAnalytics();
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("click", onDoc);
       document.removeEventListener("keydown", onKey);
