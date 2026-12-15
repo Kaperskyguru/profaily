@@ -1,5 +1,5 @@
 import type { CaptureResult } from "posthog-js";
-import { analyticsEnabled, createAnalyticsConfig, prepareAnalyticsEvent, sanitizeAnalyticsUrl } from "./analytics";
+import { analyticsEnabled, createAnalyticsConfig, prepareAnalyticsEvent, sanitizeAnalyticsUrl, shouldCaptureCta } from "./analytics";
 import { isAppLink, isOAuthStartLink, withCampaignParams } from "./links";
 
 type CaptureClient = {
@@ -18,7 +18,10 @@ export function bindLandingAnalytics(): () => void {
   let cancelled = false;
   startLandingAnalytics().then((client) => {
     if (cancelled || !client) return;
-    const onClick = (event: MouseEvent) => captureCtaClick(client, event);
+    const onClick = (event: MouseEvent) => {
+      if (!shouldCaptureCta(event)) return;
+      captureCtaClick(client, event);
+    };
     document.addEventListener("click", onClick, true);
     document.addEventListener("auxclick", onClick, true);
     remove = () => {

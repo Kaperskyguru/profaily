@@ -53,6 +53,15 @@ export function analyticsEnabled(key: string | undefined, host: string | undefin
   return Boolean(key?.trim() && host?.trim());
 }
 
+/**
+ * A primary click counts. auxclick counts only the middle button, so a right-click
+ * that opens the context menu is not a CTA.
+ */
+export function shouldCaptureCta(event: { type: string; button: number }): boolean {
+  if (event.type === "auxclick") return event.button === 1;
+  return event.type === "click";
+}
+
 /** Drops every query param that is not a whitelisted campaign key. Other strings pass through. */
 export function sanitizeAnalyticsUrl(value: string): string {
   if (!value.includes("://")) return value;
@@ -132,7 +141,7 @@ export type AnalyticsInitConfig = {
   internal_or_test_user_hostname: null;
   custom_campaign_params: ["ref"];
   request_batching: false;
-  save_campaign_params: true;
+  save_campaign_params: false;
   save_referrer: true;
   before_send: (event: AnalyticsEvent) => AnalyticsEvent | null;
 };
@@ -163,7 +172,9 @@ export function createAnalyticsConfig(readSearch: () => string): AnalyticsInitCo
     internal_or_test_user_hostname: null,
     custom_campaign_params: ["ref"],
     request_batching: false,
-    save_campaign_params: true,
+    // Off, matching the app. before_send copies the allowlist onto the event.
+    // Leaving this on would let the SDK build $initial_utm_* itself.
+    save_campaign_params: false,
     save_referrer: true,
     before_send: (event) => prepareAnalyticsEvent(event, readSearch()),
   };

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { analyticsEnabled, createAnalyticsConfig, prepareAnalyticsEvent, sanitizeAnalyticsUrl, type AnalyticsEvent } from "./analytics";
+import { analyticsEnabled, createAnalyticsConfig, prepareAnalyticsEvent, sanitizeAnalyticsUrl, shouldCaptureCta, type AnalyticsEvent } from "./analytics";
 
 function forbiddenKeys(value: unknown, path = ""): string[] {
   if (!value || typeof value !== "object") return [];
@@ -105,6 +105,7 @@ assert.equal(config.disable_session_recording, true);
 assert.equal(config.disable_external_dependency_loading, true);
 assert.equal(config.advanced_disable_feature_flags, true);
 assert.equal(config.internal_or_test_user_hostname, null);
+assert.equal(config.save_campaign_params, false);
 assert.deepEqual(config.custom_campaign_params, ["ref"]);
 assert.equal("api_host" in config, false);
 const viaConfig = config.before_send(pageview);
@@ -113,5 +114,11 @@ assert.deepEqual(forbiddenKeys(viaConfig), []);
 assert.equal(viaConfig.properties?.utm_source, "qa");
 assert.equal(viaConfig.properties?.ref, "newsletter");
 assert.equal(config.before_send({ event: "$identify", properties: { token: "t" }, $set_once: { $initial_utm_source: "qa" } }), null);
+
+assert.equal(shouldCaptureCta({ type: "click", button: 0 }), true);
+assert.equal(shouldCaptureCta({ type: "auxclick", button: 1 }), true);
+assert.equal(shouldCaptureCta({ type: "auxclick", button: 2 }), false);
+assert.equal(shouldCaptureCta({ type: "auxclick", button: 0 }), false);
+assert.equal(shouldCaptureCta({ type: "contextmenu", button: 2 }), false);
 
 console.log("analytics tests passed");
