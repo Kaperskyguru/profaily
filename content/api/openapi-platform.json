@@ -1,0 +1,1723 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Profaily Platform API",
+  "version": "1",
+  "description": "What a partner's key adds to the Profaily API: create customers, give them brands, send them to a hosted page to connect channels, and publish for them."
+ },
+ "servers": [
+  {
+   "url": "https://api.useprofaily.com/public/v1"
+  }
+ ],
+ "security": [
+  {
+   "apiKey": []
+  }
+ ],
+ "paths": {
+  "/customers": {
+   "post": {
+    "operationId": "post_customers",
+    "summary": "Create a customer",
+    "description": "Needs a partner key. Sending the same external_id again returns the same customer with 200.",
+    "parameters": [
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "external_id",
+         "name"
+        ],
+        "properties": {
+         "external_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+         },
+         "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+         },
+         "max_brands": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "description": "The most brands this customer may create. Leave out to use your default."
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "id",
+          "external_id",
+          "name",
+          "max_brands",
+          "brand_limit",
+          "brands_count",
+          "created_at"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "external_id": {
+           "type": "string",
+           "description": "Your own id for this customer."
+          },
+          "name": {
+           "type": "string"
+          },
+          "max_brands": {
+           "anyOf": [
+            {
+             "type": "integer"
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "The most brands this customer may have. null means your default."
+          },
+          "brand_limit": {
+           "type": "integer",
+           "description": "The limit in force now: max_brands, or your default, whichever applies."
+          },
+          "brands_count": {
+           "type": "integer"
+          },
+          "created_at": {
+           "type": "string",
+           "format": "date-time"
+          },
+          "brands": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "name",
+             "timezone",
+             "created_at",
+             "channels"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "name": {
+              "type": "string"
+             },
+             "timezone": {
+              "type": "string",
+              "description": "An IANA name such as Africa/Lagos."
+             },
+             "created_at": {
+              "type": "string",
+              "format": "date-time"
+             },
+             "channels": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "required": [
+                "id",
+                "platform",
+                "handle",
+                "display_name",
+                "status"
+               ],
+               "properties": {
+                "id": {
+                 "type": "string",
+                 "format": "uuid"
+                },
+                "platform": {
+                 "type": "string",
+                 "enum": [
+                  "tiktok",
+                  "instagram",
+                  "youtube",
+                  "facebook"
+                 ]
+                },
+                "handle": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "display_name": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "active",
+                  "needs_reconnect"
+                 ]
+                }
+               }
+              }
+             }
+            }
+           },
+           "description": "Only when retrieving one customer."
+          }
+         }
+        },
+        "example": {
+         "id": "7c1f0a52-3b8e-4f6d-9a21-5d0e8b4c1a37",
+         "external_id": "user_8231",
+         "name": "Northwind Coffee",
+         "max_brands": null,
+         "brand_limit": 30,
+         "brands_count": 0,
+         "created_at": "2027-01-12T09:28:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "operationId": "get_customers",
+    "summary": "List customers",
+    "description": "Needs a partner key. Oldest first.",
+    "parameters": [
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 100,
+       "default": 50
+      }
+     },
+     {
+      "name": "cursor",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "customers",
+          "next_cursor"
+         ],
+         "properties": {
+          "customers": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "external_id",
+             "name",
+             "max_brands",
+             "brand_limit",
+             "brands_count",
+             "created_at"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "external_id": {
+              "type": "string",
+              "description": "Your own id for this customer."
+             },
+             "name": {
+              "type": "string"
+             },
+             "max_brands": {
+              "anyOf": [
+               {
+                "type": "integer"
+               },
+               {
+                "type": "null"
+               }
+              ],
+              "description": "The most brands this customer may have. null means your default."
+             },
+             "brand_limit": {
+              "type": "integer",
+              "description": "The limit in force now: max_brands, or your default, whichever applies."
+             },
+             "brands_count": {
+              "type": "integer"
+             },
+             "created_at": {
+              "type": "string",
+              "format": "date-time"
+             },
+             "brands": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "required": [
+                "id",
+                "name",
+                "timezone",
+                "created_at",
+                "channels"
+               ],
+               "properties": {
+                "id": {
+                 "type": "string",
+                 "format": "uuid"
+                },
+                "name": {
+                 "type": "string"
+                },
+                "timezone": {
+                 "type": "string",
+                 "description": "An IANA name such as Africa/Lagos."
+                },
+                "created_at": {
+                 "type": "string",
+                 "format": "date-time"
+                },
+                "channels": {
+                 "type": "array",
+                 "items": {
+                  "type": "object",
+                  "required": [
+                   "id",
+                   "platform",
+                   "handle",
+                   "display_name",
+                   "status"
+                  ],
+                  "properties": {
+                   "id": {
+                    "type": "string",
+                    "format": "uuid"
+                   },
+                   "platform": {
+                    "type": "string",
+                    "enum": [
+                     "tiktok",
+                     "instagram",
+                     "youtube",
+                     "facebook"
+                    ]
+                   },
+                   "handle": {
+                    "anyOf": [
+                     {
+                      "type": "string"
+                     },
+                     {
+                      "type": "null"
+                     }
+                    ]
+                   },
+                   "display_name": {
+                    "anyOf": [
+                     {
+                      "type": "string"
+                     },
+                     {
+                      "type": "null"
+                     }
+                    ]
+                   },
+                   "status": {
+                    "type": "string",
+                    "enum": [
+                     "active",
+                     "needs_reconnect"
+                    ]
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "description": "Only when retrieving one customer."
+             }
+            }
+           }
+          },
+          "next_cursor": {
+           "anyOf": [
+            {
+             "type": "string"
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "Pass as cursor to get the next page. null on the last one."
+          }
+         }
+        },
+        "example": {
+         "customers": [
+          {
+           "id": "7c1f0a52-3b8e-4f6d-9a21-5d0e8b4c1a37",
+           "external_id": "user_8231",
+           "name": "Northwind Coffee",
+           "max_brands": null,
+           "brand_limit": 30,
+           "brands_count": 1,
+           "created_at": "2027-01-12T09:28:00.000Z"
+          }
+         ],
+         "next_cursor": null
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/customers/{id}": {
+   "get": {
+    "operationId": "get_customers_id",
+    "summary": "Retrieve a customer",
+    "description": "Needs a partner key. Includes the customer's brands and their channels.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "id",
+          "external_id",
+          "name",
+          "max_brands",
+          "brand_limit",
+          "brands_count",
+          "created_at"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "external_id": {
+           "type": "string",
+           "description": "Your own id for this customer."
+          },
+          "name": {
+           "type": "string"
+          },
+          "max_brands": {
+           "anyOf": [
+            {
+             "type": "integer"
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "The most brands this customer may have. null means your default."
+          },
+          "brand_limit": {
+           "type": "integer",
+           "description": "The limit in force now: max_brands, or your default, whichever applies."
+          },
+          "brands_count": {
+           "type": "integer"
+          },
+          "created_at": {
+           "type": "string",
+           "format": "date-time"
+          },
+          "brands": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "name",
+             "timezone",
+             "created_at",
+             "channels"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "name": {
+              "type": "string"
+             },
+             "timezone": {
+              "type": "string",
+              "description": "An IANA name such as Africa/Lagos."
+             },
+             "created_at": {
+              "type": "string",
+              "format": "date-time"
+             },
+             "channels": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "required": [
+                "id",
+                "platform",
+                "handle",
+                "display_name",
+                "status"
+               ],
+               "properties": {
+                "id": {
+                 "type": "string",
+                 "format": "uuid"
+                },
+                "platform": {
+                 "type": "string",
+                 "enum": [
+                  "tiktok",
+                  "instagram",
+                  "youtube",
+                  "facebook"
+                 ]
+                },
+                "handle": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "display_name": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "active",
+                  "needs_reconnect"
+                 ]
+                }
+               }
+              }
+             }
+            }
+           },
+           "description": "Only when retrieving one customer."
+          }
+         }
+        },
+        "example": {
+         "id": "7c1f0a52-3b8e-4f6d-9a21-5d0e8b4c1a37",
+         "external_id": "user_8231",
+         "name": "Northwind Coffee",
+         "max_brands": null,
+         "brand_limit": 30,
+         "brands_count": 1,
+         "created_at": "2027-01-12T09:28:00.000Z",
+         "brands": [
+          {
+           "id": "0b9e6d14-82a7-4c35-b1f0-3e7a5d9c2b68",
+           "name": "Northwind Coffee",
+           "timezone": "Africa/Lagos",
+           "created_at": "2027-01-12T09:30:00.000Z",
+           "channels": [
+            {
+             "id": "e4a2c7b9-1d36-4f58-8a0c-6b3d9e1f2a74",
+             "platform": "tiktok",
+             "handle": "@northwindcoffee",
+             "display_name": "Northwind Coffee",
+             "status": "active"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "patch": {
+    "operationId": "patch_customers_id",
+    "summary": "Update a customer",
+    "description": "Needs a partner key. Send only what changes. max_brands: null goes back to your default.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+         "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+         },
+         "max_brands": {
+          "anyOf": [
+           {
+            "type": "integer"
+           },
+           {
+            "type": "null"
+           }
+          ],
+          "minimum": 1,
+          "maximum": 1000
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "id",
+          "external_id",
+          "name",
+          "max_brands",
+          "brand_limit",
+          "brands_count",
+          "created_at"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "external_id": {
+           "type": "string",
+           "description": "Your own id for this customer."
+          },
+          "name": {
+           "type": "string"
+          },
+          "max_brands": {
+           "anyOf": [
+            {
+             "type": "integer"
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "The most brands this customer may have. null means your default."
+          },
+          "brand_limit": {
+           "type": "integer",
+           "description": "The limit in force now: max_brands, or your default, whichever applies."
+          },
+          "brands_count": {
+           "type": "integer"
+          },
+          "created_at": {
+           "type": "string",
+           "format": "date-time"
+          },
+          "brands": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "name",
+             "timezone",
+             "created_at",
+             "channels"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "name": {
+              "type": "string"
+             },
+             "timezone": {
+              "type": "string",
+              "description": "An IANA name such as Africa/Lagos."
+             },
+             "created_at": {
+              "type": "string",
+              "format": "date-time"
+             },
+             "channels": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "required": [
+                "id",
+                "platform",
+                "handle",
+                "display_name",
+                "status"
+               ],
+               "properties": {
+                "id": {
+                 "type": "string",
+                 "format": "uuid"
+                },
+                "platform": {
+                 "type": "string",
+                 "enum": [
+                  "tiktok",
+                  "instagram",
+                  "youtube",
+                  "facebook"
+                 ]
+                },
+                "handle": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "display_name": {
+                 "anyOf": [
+                  {
+                   "type": "string"
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "active",
+                  "needs_reconnect"
+                 ]
+                }
+               }
+              }
+             }
+            }
+           },
+           "description": "Only when retrieving one customer."
+          }
+         }
+        },
+        "example": {
+         "id": "7c1f0a52-3b8e-4f6d-9a21-5d0e8b4c1a37",
+         "external_id": "user_8231",
+         "name": "Northwind Roasters",
+         "max_brands": 5,
+         "brand_limit": 5,
+         "brands_count": 1,
+         "created_at": "2027-01-12T09:28:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "operationId": "delete_customers_id",
+    "summary": "Delete a customer",
+    "description": "Needs a partner key. Disconnects every channel and deletes the customer's brands, files and videos. It cannot be undone, and the external_id cannot be used again.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "deleted"
+         ],
+         "properties": {
+          "deleted": {
+           "type": "boolean"
+          }
+         }
+        },
+        "example": {
+         "deleted": true
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/customers/{id}/connect-links": {
+   "post": {
+    "operationId": "post_customers_id_connect_links",
+    "summary": "Create a connect link",
+    "description": "Needs a partner key. A single-use link to a page where the customer connects channels to one of its brands. It expires in 30 minutes. return_url must start with one of the addresses registered for your platform.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "brand_id",
+         "return_url"
+        ],
+        "properties": {
+         "brand_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "The brand the channels connect to, from POST /brands."
+         },
+         "return_url": {
+          "type": "string",
+          "format": "uri",
+          "maxLength": 2000,
+          "description": "Where the customer goes afterwards, with customer, brand and status added."
+         },
+         "platforms": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+           "type": "string",
+           "enum": [
+            "tiktok",
+            "instagram",
+            "youtube",
+            "facebook"
+           ]
+          },
+          "description": "Offer only these. Leave out for all four."
+         },
+         "reconnect_channel_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Open on this channel, which needs a new sign-in."
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "url",
+          "expires_at"
+         ],
+         "properties": {
+          "url": {
+           "type": "string",
+           "description": "Send the customer here."
+          },
+          "expires_at": {
+           "type": "string",
+           "format": "date-time"
+          }
+         }
+        },
+        "example": {
+         "url": "https://app.useprofaily.com/connect/pf_6mQ3vZ0kT9xYb2LwNd8RaE1cUjH4sPoG5iKf7VtX",
+         "expires_at": "2027-01-12T10:05:00.000Z"
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/usage": {
+   "get": {
+    "operationId": "get_usage",
+    "summary": "Retrieve usage",
+    "description": "Needs a partner key. The billable brands for a month, per customer: the same figures the invoice is made from. A brand counts once it has a connected channel in the month.",
+    "parameters": [
+     {
+      "name": "month",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+      },
+      "description": "YYYY-MM. Defaults to this month."
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "month",
+          "total",
+          "customers"
+         ],
+         "properties": {
+          "month": {
+           "type": "string",
+           "description": "YYYY-MM."
+          },
+          "total": {
+           "type": "integer",
+           "description": "Billable brands across all customers."
+          },
+          "customers": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "customer_id",
+             "external_id",
+             "name",
+             "brands"
+            ],
+            "properties": {
+             "customer_id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "external_id": {
+              "type": "string"
+             },
+             "name": {
+              "type": "string"
+             },
+             "brands": {
+              "type": "integer"
+             }
+            }
+           }
+          }
+         }
+        },
+        "example": {
+         "month": "2027-01",
+         "total": 3,
+         "customers": [
+          {
+           "customer_id": "7c1f0a52-3b8e-4f6d-9a21-5d0e8b4c1a37",
+           "external_id": "user_8231",
+           "name": "Northwind Coffee",
+           "brands": 3
+          }
+         ]
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/brands": {
+   "post": {
+    "operationId": "post_brands",
+    "summary": "Create a brand",
+    "description": "Acts for the customer in the Profaily-Customer header. Refused with LIMIT_REACHED once the customer's or your platform's brand limit is reached.",
+    "parameters": [
+     {
+      "name": "Profaily-Customer",
+      "in": "header",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "description": "The customer to act for: the id from POST /customers."
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "name"
+        ],
+        "properties": {
+         "name": {
+          "type": "string",
+          "minLength": 1
+         },
+         "timezone": {
+          "type": "string",
+          "description": "An IANA name such as Africa/Lagos. UTC if left out."
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "id",
+          "name",
+          "timezone",
+          "created_at",
+          "channels"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "name": {
+           "type": "string"
+          },
+          "timezone": {
+           "type": "string",
+           "description": "An IANA name such as Africa/Lagos."
+          },
+          "created_at": {
+           "type": "string",
+           "format": "date-time"
+          },
+          "channels": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "platform",
+             "handle",
+             "display_name",
+             "status"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "platform": {
+              "type": "string",
+              "enum": [
+               "tiktok",
+               "instagram",
+               "youtube",
+               "facebook"
+              ]
+             },
+             "handle": {
+              "anyOf": [
+               {
+                "type": "string"
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "display_name": {
+              "anyOf": [
+               {
+                "type": "string"
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "status": {
+              "type": "string",
+              "enum": [
+               "active",
+               "needs_reconnect"
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        "example": {
+         "id": "0b9e6d14-82a7-4c35-b1f0-3e7a5d9c2b68",
+         "name": "Northwind Coffee",
+         "timezone": "Africa/Lagos",
+         "created_at": "2027-01-12T09:30:00.000Z",
+         "channels": []
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/brands/{id}": {
+   "patch": {
+    "operationId": "patch_brands_id",
+    "summary": "Update a brand",
+    "description": "Acts for the customer in the Profaily-Customer header.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Profaily-Customer",
+      "in": "header",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "description": "The customer to act for: the id from POST /customers."
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+         "name": {
+          "type": "string",
+          "minLength": 1
+         },
+         "timezone": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "id",
+          "name",
+          "timezone",
+          "created_at",
+          "channels"
+         ],
+         "properties": {
+          "id": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "name": {
+           "type": "string"
+          },
+          "timezone": {
+           "type": "string",
+           "description": "An IANA name such as Africa/Lagos."
+          },
+          "created_at": {
+           "type": "string",
+           "format": "date-time"
+          },
+          "channels": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "required": [
+             "id",
+             "platform",
+             "handle",
+             "display_name",
+             "status"
+            ],
+            "properties": {
+             "id": {
+              "type": "string",
+              "format": "uuid"
+             },
+             "platform": {
+              "type": "string",
+              "enum": [
+               "tiktok",
+               "instagram",
+               "youtube",
+               "facebook"
+              ]
+             },
+             "handle": {
+              "anyOf": [
+               {
+                "type": "string"
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "display_name": {
+              "anyOf": [
+               {
+                "type": "string"
+               },
+               {
+                "type": "null"
+               }
+              ]
+             },
+             "status": {
+              "type": "string",
+              "enum": [
+               "active",
+               "needs_reconnect"
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        "example": {
+         "id": "0b9e6d14-82a7-4c35-b1f0-3e7a5d9c2b68",
+         "name": "Northwind Coffee",
+         "timezone": "Africa/Lagos",
+         "created_at": "2027-01-12T09:30:00.000Z",
+         "channels": [
+          {
+           "id": "e4a2c7b9-1d36-4f58-8a0c-6b3d9e1f2a74",
+           "platform": "tiktok",
+           "handle": "@northwindcoffee",
+           "display_name": "Northwind Coffee",
+           "status": "active"
+          }
+         ]
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "operationId": "delete_brands_id",
+    "summary": "Delete a brand",
+    "description": "Acts for the customer in the Profaily-Customer header. A brand with scheduled videos needs force=true, which cancels them.",
+    "parameters": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      }
+     },
+     {
+      "name": "Profaily-Customer",
+      "in": "header",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "description": "The customer to act for: the id from POST /customers."
+     },
+     {
+      "name": "Idempotency-Key",
+      "in": "header",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "description": "Send the same value to retry safely."
+     },
+     {
+      "name": "force",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean"
+      },
+      "description": "Go ahead although videos are scheduled."
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "deleted"
+         ],
+         "properties": {
+          "deleted": {
+           "type": "boolean"
+          }
+         }
+        },
+        "example": {
+         "deleted": true
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "An error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "webhooks": {
+  "channel.connected": {
+   "post": {
+    "summary": "Sent to your server: channel.connected",
+    "description": "A customer connected a channel, or connected it again. Signed like every webhook, and sent to your own endpoints with the customer named.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ChannelEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  },
+  "channel.needs_reconnect": {
+   "post": {
+    "summary": "Sent to your server: channel.needs_reconnect",
+    "description": "A channel's sign-in no longer works. Send the customer a connect link with reconnect_channel_id. Signed like every webhook, and sent to your own endpoints with the customer named.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ChannelEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  },
+  "channel.disconnected": {
+   "post": {
+    "summary": "Sent to your server: channel.disconnected",
+    "description": "A channel was removed. Signed like every webhook, and sent to your own endpoints with the customer named.",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ChannelEvent"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Any 2xx within 10 seconds counts as delivered."
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "apiKey": {
+    "type": "http",
+    "scheme": "bearer",
+    "description": "A partner key, created for you by Profaily."
+   }
+  },
+  "schemas": {
+   "Error": {
+    "type": "object",
+    "required": [
+     "error"
+    ],
+    "properties": {
+     "error": {
+      "type": "object",
+      "required": [
+       "code",
+       "message",
+       "request_id"
+      ],
+      "properties": {
+       "code": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       },
+       "details": {
+        "type": "object"
+       },
+       "request_id": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   },
+   "ChannelEvent": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time"
+     },
+     "data": {
+      "type": "object",
+      "properties": {
+       "channel_id": {
+        "type": "string",
+        "format": "uuid"
+       },
+       "social_set_id": {
+        "type": "string",
+        "format": "uuid"
+       },
+       "brand_id": {
+        "type": "string",
+        "format": "uuid",
+        "description": "The same as social_set_id."
+       },
+       "platform": {
+        "type": "string",
+        "enum": [
+         "tiktok",
+         "instagram",
+         "youtube",
+         "facebook"
+        ]
+       },
+       "handle": {
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "display_name": {
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "customer": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "format": "uuid"
+         },
+         "external_id": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -96,6 +96,7 @@ export default function Page() {
           </div>
           <p className="fine">
             Prices shown are monthly; yearly prices are in the plan cards above. Both plans come with a {TRIAL_DAYS}-day free trial.
+            Building publishing into your own product? See <a href="/pricing/enterprise">Profaily Enterprise</a>.
           </p>
         </section>
 
