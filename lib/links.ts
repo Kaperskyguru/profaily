@@ -31,6 +31,18 @@ export const CAMPAIGN_PARAMS = [
 ] as const;
 export type CampaignParam = (typeof CAMPAIGN_PARAMS)[number];
 
+/**
+ * The API's campaign-tag rule. Trim, lowercase, then keep the value only
+ * when it matches `^[a-z0-9._-]{1,100}$`. Anything else is dropped.
+ */
+const CAMPAIGN_VALUE = /^[a-z0-9._-]{1,100}$/;
+
+export function normalizeCampaignValue(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  const normalized = value.trim().toLowerCase();
+  return CAMPAIGN_VALUE.test(normalized) ? normalized : null;
+}
+
 const OAUTH_PROVIDER_IDS = new Set<string>(["google", "tiktok", "instagram", "facebook"]);
 
 function safeUrl(value: string): URL | null {

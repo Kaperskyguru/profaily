@@ -1,4 +1,4 @@
-import { CAMPAIGN_PARAMS, campaignParamsFrom, type CampaignParam } from "./links";
+import { CAMPAIGN_PARAMS, normalizeCampaignValue, type CampaignParam } from "./links";
 
 /**
  * Click ids PostHog copies off the URL by default. They are not campaign params,
@@ -62,7 +62,11 @@ export function shouldCaptureCta(event: { type: string; button: number }): boole
   return event.type === "click";
 }
 
-/** Drops every query param that is not a whitelisted campaign key. Other strings pass through. */
+/**
+ * Keeps the first value of each whitelisted campaign key, after
+ * `normalizeCampaignValue`, and drops every other query param. A key whose
+ * value fails that rule is removed. Other strings pass through.
+ */
 export function sanitizeAnalyticsUrl(value: string): string {
   if (!value.includes("://")) return value;
   let url: URL;
@@ -73,12 +77,23 @@ export function sanitizeAnalyticsUrl(value: string): string {
   }
   if (!url.search) return value;
   const keep = new URLSearchParams();
-  let dropped = false;
+  const seen = new Set<string>();
+  let changed = false;
   for (const [key, param] of url.searchParams) {
-    if ((CAMPAIGN_PARAMS as readonly string[]).includes(key) && param.trim() !== "") keep.append(key, param);
-    else dropped = true;
+    if (!(CAMPAIGN_PARAMS as readonly string[]).includes(key) || seen.has(key)) {
+      changed = true;
+      continue;
+    }
+    seen.add(key);
+    const normalized = normalizeCampaignValue(param);
+    if (normalized == null) {
+      changed = true;
+      continue;
+    }
+    if (normalized !== param) changed = true;
+    keep.append(key, normalized);
   }
-  if (!dropped) return value;
+  if (!changed) return value;
   url.search = keep.toString();
   return url.toString();
 }
@@ -108,7 +123,8 @@ function scrubValue(value: unknown): unknown {
 /**
  * Pageviews and CTA clicks only. Person writes are removed so a landing event
  * cannot set `$initial_utm_*` ahead of the server. Campaign values are copied
- * onto the event as properties, not as `$set` / `$set_once`.
+ * onto the event as properties, not as `$set` / `$set_once`. Each allowlisted
+ * value is trimmed, lowercased, and kept only when it matches the API charset.
  */
 export function prepareAnalyticsEvent(event: IncomingEvent, search: string): AnalyticsEvent | null {
   if (!ALLOWED_EVENTS.has(event.event)) return null;
@@ -117,7 +133,14 @@ export function prepareAnalyticsEvent(event: IncomingEvent, search: string): Ana
   for (const key of Object.keys(properties)) {
     if (isPersonWrite(key) || isStrippedCampaignKey(key)) delete properties[key];
   }
-  for (const [key, value] of campaignParamsFrom(search)) properties[key] = value;
+  const query = new URLSearchParams(search);
+  for (const key of CAMPAIGN_PARAMS) {
+    const raw = query.has(key) ? query.get(key) ?? "" : properties[key];
+    if (!query.has(key) && !Object.prototype.hasOwnProperty.call(properties, key)) continue;
+    const normalized = normalizeCampaignValue(raw);
+    if (normalized == null) delete properties[key];
+    else properties[key] = normalized;
+  }
   next.properties = properties;
   delete next.$set;
   delete next.$set_once;
