@@ -121,4 +121,140 @@ assert.equal(shouldCaptureCta({ type: "auxclick", button: 2 }), false);
 assert.equal(shouldCaptureCta({ type: "auxclick", button: 0 }), false);
 assert.equal(shouldCaptureCta({ type: "contextmenu", button: 2 }), false);
 
+function taggedPage(search: string, extra: Record<string, unknown> = {}): AnalyticsEvent {
+  return {
+    event: "$pageview",
+    properties: {
+      token: "t",
+      $current_url: `https://useprofaily.com/${search}`,
+      ...extra,
+    },
+  };
+}
+
+function param(event: AnalyticsEvent | null, key: string, field = "$current_url"): string | null {
+  return new URL(String(event?.properties?.[field])).searchParams.get(key);
+}
+
+const newsletterSearch = "?utm_campaign=NewsLetter&ref=NewsLetter&fbclid=drop&utm_id=nope";
+const newsletterEvent = taggedPage(newsletterSearch, { fbclid: "drop", utm_id: "nope", utm_campaign: "From-SDK" });
+const newsletter = prepareAnalyticsEvent(newsletterEvent, newsletterSearch);
+assert.ok(newsletter);
+assert.equal(newsletter.properties?.utm_campaign, "newsletter");
+assert.equal(newsletter.properties?.ref, "newsletter");
+assert.equal(param(newsletter, "utm_campaign"), "newsletter");
+assert.equal(param(newsletter, "ref"), "newsletter");
+assert.equal(newsletter.properties?.fbclid, undefined);
+assert.equal(newsletter.properties?.utm_id, undefined);
+assert.equal(String(newsletter.properties?.$current_url).includes("fbclid"), false);
+assert.equal(String(newsletter.properties?.$current_url).includes("utm_id"), false);
+const newsletterConfig = createAnalyticsConfig(() => newsletterSearch);
+const newsletterSent = newsletterConfig.before_send(newsletterEvent);
+assert.ok(newsletterSent);
+assert.equal(newsletterSent.properties?.utm_campaign, "newsletter");
+assert.equal(newsletterSent.properties?.ref, "newsletter");
+assert.equal(param(newsletterSent, "utm_campaign"), "newsletter");
+assert.equal(param(newsletterSent, "ref"), "newsletter");
+
+const spaced = new URLSearchParams();
+spaced.set("utm_source", "  NewsLetter  ");
+spaced.set("utm_medium", "   ");
+const spacedSearch = `?${spaced.toString()}`;
+const spacedEvent = prepareAnalyticsEvent(taggedPage(spacedSearch), spacedSearch);
+assert.ok(spacedEvent);
+assert.equal(spacedEvent.properties?.utm_source, "newsletter");
+assert.equal(param(spacedEvent, "utm_source"), "newsletter");
+assert.equal(spacedEvent.properties?.utm_medium, undefined);
+assert.equal(param(spacedEvent, "utm_medium"), null);
+
+const rejected = new URLSearchParams();
+rejected.set("utm_source", "bad value");
+rejected.set("utm_medium", "100%");
+rejected.set("utm_campaign", "a+b");
+rejected.set("utm_term", "a/b");
+rejected.set("utm_content", "a.b_c-d");
+rejected.set("ref", "ok");
+const rejectedSearch = `?${rejected.toString()}`;
+const rejectedEvent = prepareAnalyticsEvent(taggedPage(rejectedSearch, { gclid: "drop" }), rejectedSearch);
+assert.ok(rejectedEvent);
+assert.equal(rejectedEvent.properties?.utm_source, undefined);
+assert.equal(rejectedEvent.properties?.utm_medium, undefined);
+assert.equal(rejectedEvent.properties?.utm_campaign, undefined);
+assert.equal(rejectedEvent.properties?.utm_term, undefined);
+assert.equal(param(rejectedEvent, "utm_source"), null);
+assert.equal(param(rejectedEvent, "utm_medium"), null);
+assert.equal(param(rejectedEvent, "utm_campaign"), null);
+assert.equal(param(rejectedEvent, "utm_term"), null);
+assert.equal(rejectedEvent.properties?.utm_content, "a.b_c-d");
+assert.equal(param(rejectedEvent, "utm_content"), "a.b_c-d");
+assert.equal(rejectedEvent.properties?.ref, "ok");
+assert.equal(param(rejectedEvent, "ref"), "ok");
+assert.equal(rejectedEvent.properties?.gclid, undefined);
+
+const hundred = "a".repeat(100);
+const hundredOne = "b".repeat(101);
+const lengthSearch = `?utm_source=${hundred}&utm_medium=${hundredOne}`;
+const lengthEvent = prepareAnalyticsEvent(taggedPage(lengthSearch), lengthSearch);
+assert.ok(lengthEvent);
+assert.equal(lengthEvent.properties?.utm_source, hundred);
+assert.equal(param(lengthEvent, "utm_source"), hundred);
+assert.equal(lengthEvent.properties?.utm_medium, undefined);
+assert.equal(param(lengthEvent, "utm_medium"), null);
+
+const emptySearch = "?utm_campaign=&utm_term=kept";
+const emptyEvent = prepareAnalyticsEvent(taggedPage(emptySearch, { ref: "" }), emptySearch);
+assert.ok(emptyEvent);
+assert.equal(emptyEvent.properties?.utm_campaign, undefined);
+assert.equal(param(emptyEvent, "utm_campaign"), null);
+assert.equal(emptyEvent.properties?.ref, undefined);
+assert.equal(emptyEvent.properties?.utm_term, "kept");
+
+const firstBad = "?utm_source=bad%20value&utm_source=ok";
+const firstBadEvent = prepareAnalyticsEvent(taggedPage(firstBad), firstBad);
+assert.ok(firstBadEvent);
+assert.equal(firstBadEvent.properties?.utm_source, undefined);
+assert.equal(param(firstBadEvent, "utm_source"), null);
+
+const ctaQuery = new URLSearchParams();
+ctaQuery.set("utm_campaign", "NewsLetter");
+ctaQuery.set("utm_source", "bad value");
+const ctaSearch = `?${ctaQuery.toString()}`;
+const ctaDestination = new URL("https://api.useprofaily.com/api/v1/auth/google");
+ctaDestination.searchParams.set("utm_campaign", "NewsLetter");
+ctaDestination.searchParams.set("utm_source", "bad value");
+ctaDestination.searchParams.set("tz", "America/Los_Angeles");
+ctaDestination.searchParams.set("fbclid", "drop");
+const cta = prepareAnalyticsEvent(
+  {
+    event: "cta_clicked",
+    properties: {
+      token: "t",
+      destination: ctaDestination.toString(),
+      destination_kind: "oauth",
+      utm_campaign: "From-SDK",
+    },
+  } as AnalyticsEvent,
+  ctaSearch,
+);
+assert.ok(cta);
+assert.equal(cta.properties?.destination_kind, "oauth");
+assert.equal(cta.properties?.utm_campaign, "newsletter");
+assert.equal(cta.properties?.utm_source, undefined);
+assert.equal(param(cta, "utm_campaign", "destination"), "newsletter");
+assert.equal(param(cta, "utm_source", "destination"), null);
+assert.equal(param(cta, "tz", "destination"), null);
+assert.equal(param(cta, "fbclid", "destination"), null);
+const ctaSent = createAnalyticsConfig(() => ctaSearch).before_send({
+  event: "cta_clicked",
+  properties: {
+    token: "t",
+    destination: ctaDestination.toString(),
+    destination_kind: "oauth",
+  },
+});
+assert.ok(ctaSent);
+assert.equal(ctaSent.properties?.utm_campaign, "newsletter");
+assert.equal(param(ctaSent, "utm_campaign", "destination"), "newsletter");
+assert.equal(ctaSent.properties?.utm_source, undefined);
+
 console.log("analytics tests passed");
