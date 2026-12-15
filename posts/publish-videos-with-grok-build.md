@@ -1,6 +1,7 @@
 ---
 category: "AI & automation"
 title: "Post Videos to TikTok, Reels and Shorts with Grok Build"
+seoTitle: "Post Videos to TikTok, Reels and Shorts with Grok Build ({year})"
 description: "Connect Profaily's MCP server to Grok Build, then ask it to schedule one video to TikTok, Instagram Reels and YouTube Shorts. Every step, with screenshots."
 datePublished: "2026-12-09"
 author: "Solomon Eseme"

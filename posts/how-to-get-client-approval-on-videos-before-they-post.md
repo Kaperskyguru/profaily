@@ -1,6 +1,7 @@
 ---
 category: "Teams & agencies"
 title: "How to Get Client Approval on Videos Before They Post"
+seoTitle: "How to Get Client Approval on Videos Before They Post ({year})"
 description: "A six-step process for getting a client to sign off on a short video, plus a copy-paste approval agreement and how to stop the approved cut and the posted cut drifting apart."
 datePublished: "2026-12-15"
 author: "Solomon Eseme"
