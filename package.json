@@ -13,11 +13,13 @@
     "cover": "tsx scripts/cover.ts",
     "shot": "tsx scripts/shot.ts",
     "email-shots": "tsx scripts/email-shots.ts",
-    "clip": "tsx scripts/clip.ts"
+    "clip": "tsx scripts/clip.ts",
+    "analytics-check": "tsx scripts/analytics-check.ts"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
     "next": "15.5.26",
+    "posthog-js": "1.461.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-markdown": "^10.1.0",

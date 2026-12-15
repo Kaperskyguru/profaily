@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect } from "react";
+import { bindLandingAnalytics } from "@/lib/analytics-client";
+import { bindCampaignLinks } from "@/lib/campaign-links";
 
 const STORE = "profaily-docs-lang";
 
@@ -11,8 +13,13 @@ const STORE = "profaily-docs-lang";
  */
 export function DocsBehavior() {
   useEffect(() => {
+    const stopCampaign = bindCampaignLinks();
+    const stopAnalytics = bindLandingAnalytics();
     const root = document.querySelector<HTMLElement>(".docs");
-    if (!root) return;
+    if (!root) return () => {
+      stopCampaign();
+      stopAnalytics();
+    };
 
     const setLang = (lang: string) => {
       root.dataset.langChosen = lang;
@@ -127,6 +134,8 @@ export function DocsBehavior() {
     window.addEventListener("keydown", onKey);
     mark();
     return () => {
+      stopCampaign();
+      stopAnalytics();
       root.removeEventListener("click", onClick);
       for (const box of searches) box.removeEventListener("input", onSearch);
       window.removeEventListener("scroll", onScroll);
