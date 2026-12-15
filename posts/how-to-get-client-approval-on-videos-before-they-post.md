@@ -127,20 +127,38 @@ Everything above works in any tool. This section shows the same six steps in Pro
 | --- | --- |
 | 1. One approver | Only a Producer or an Admin can approve. Give that role to whoever holds the final yes. Roles are set per brand, so a client's decision maker can be a Producer on their own brand and see nothing else. |
 | 2. Turnaround | Reviewers get a notification and an email the moment a video is sent for review, so the clock starts when you send it, not when someone remembers to look. |
-| 3. A link, not a file | Each video has its own review link. It opens that one video and nothing else, plays the way each platform will show it, and needs no account to watch. |
-| 4. A decision | A reviewer approves or requests changes. A request for changes sends the video back to the editor as a draft. |
+| 3. A link, not a file | Each video has its own Public link, under Share & collaborate. It opens that one video and nothing else, plays the way each platform will show it, and needs no account to watch. |
+| 4. A decision | The approver gets two buttons: Request changes, and Approve and schedule. A request for changes sends the video back to the editor as a draft. |
 | 5. Same file | Approving runs the same scheduling path as scheduling by hand. There is no re-upload, and every decision is written to the team's audit log: who, which video, which brand, when. |
 | 6. No answer | A video waiting for review stays a draft. Silence never publishes anything. |
 
 The flow, start to finish:
 
-1. An Editor uploads the video, writes the caption for each channel, and clicks **Send for review**. Editors cannot schedule anything themselves.
-2. Turn on the review link for that video and send it to the client. They can watch it on their phone straight away. To leave a written comment they sign in to Profaily, which does not take a seat on your team.
-3. The client watches, comments or replies, and gives their answer.
-4. A Producer or Admin clicks **Approve**, and the video is scheduled for the time and channels already set. If the answer was changes, they click **Request changes** and the editor gets it back.
-5. When the post goes out, it is the file that was approved, with the caption that was approved.
+1. An Editor uploads the video, writes the caption for each channel, and clicks **Send for review**. They pick when it should go out and see each channel marked Ready. Editors cannot schedule anything themselves.
 
-Two details worth knowing. Turning the review link off stops every copy of it working, and turning it back on creates a new link, so an old link sent to a contractor does not live forever. Approvals are part of the Business plan.
+    ![The Send for review dialog in Profaily: the time typed as tomorrow at 12:30pm in New York time, and TikTok, Instagram, YouTube and Facebook each marked Ready](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/send-for-review.jpg)
+
+2. The video is now In review. The editor's only option is Withdraw, and nothing can post while it waits.
+
+    ![The composer header showing In review and a Withdraw button where Schedule would normally be](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/in-review.jpg)
+
+3. Open **Share & collaborate**, turn on the **Public link**, and send it to the client.
+
+    ![The Share and collaborate dialog with the Public link switched on, and View and Copy link buttons](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/public-link.jpg)
+
+4. The client opens the link on their phone without an account and watches the video as it will appear on each platform. To leave a written comment they sign in to Profaily, which does not take a seat on your team.
+
+    ![The public link open on a phone, signed out: the Profaily post with its caption, tabs for TikTok, Instagram, YouTube and Facebook, and a TikTok-style preview](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/client-view.jpg)
+
+5. A Producer or Admin opens the video and clicks **Approve and schedule**, or **Request changes** to send it back to the editor.
+
+    ![The approver's header: by James, a Request changes button, and an Approve and schedule button](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/approve-and-schedule.jpg)
+
+6. The video moves to the Queue at the time the editor picked. When it posts, it is the file that was approved, with the caption that was approved.
+
+    ![The Queue tab showing the video scheduled for tomorrow, Wednesday December 16, at 12:30, by James](/assets/blog/how-to-get-client-approval-on-videos-before-they-post/scheduled-in-queue.jpg)
+
+Two details worth knowing. Turning the Public link off stops every copy of it working, and turning it back on creates a new link, so an old link sent to a contractor does not live forever. Approvals are part of the Business plan.
 
 ## What this will not fix {#limits}
 
