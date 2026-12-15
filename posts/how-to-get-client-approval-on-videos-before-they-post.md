@@ -6,9 +6,6 @@ datePublished: "2026-12-15"
 author: "Solomon Eseme"
 sourcesChecked: "December 15, 2026"
 cover: "Getting a client to say yes [before the video goes out]"
-cta:
-  href: "/pricing"
-  label: "Start the 14-day trial"
 sources:
   - href: "https://skedsocial.com/blog/agency-social-media-content-approvals"
     label: "Sked Social: Agency social media content approvals"
@@ -22,7 +19,7 @@ sources:
     label: "HeyOrca: How to get your clients to approve content on time"
 related:
   - "post-to-tiktok-reels-shorts-at-the-same-time"
-  - "is-profaily-safe-to-connect-social-media-accounts"
+  - "tiktok-reels-shorts-facebook-video-limits"
   - "consistent-video-posting-schedule"
 faq:
   - q: "How do agencies get client approval for social media videos?"
@@ -32,19 +29,19 @@ faq:
   - q: "How many rounds of revisions should a video get?"
     a: "Swydo reports that brands average two to three rounds before final acceptance, citing Influencer Marketing Data for 2025. Put your own number in writing at the start, because a round count nobody agreed is a round count nobody respects."
   - q: "Does the client need an account to review a video?"
-    a: "It depends on the tool. In Profaily, anyone holding the review link can watch the video with no account at all. Leaving a written comment on it does need a Profaily sign-in, although not a paid seat on your team, so a client who will not sign in anywhere can reply wherever you sent the link instead."
-  - q: "Can I keep one client from seeing another client's videos?"
-    a: "In Profaily each client is a separate brand, and people are given access to named brands. Someone who has not been given access to a brand cannot see it, and the same person can be a Producer on one client and absent from another. A review link opens the single video it was made for and nothing else."
-  - q: "Is there a record of who approved a video?"
-    a: "In Profaily, every review decision writes a row to the audit log: who did it, which video, which brand, and when, across requested, approved, changes requested and withdrawn. It is written after the fact and is not guaranteed, so treat it as a working record rather than a legal one."
+    a: "It depends on the tool. Most let a client watch from a link without signing up, and some ask for an account before they can leave a comment. If your client will not create accounts anywhere, let them reply by email and record the decision yourself."
+  - q: "How do I keep one client from seeing another client's videos?"
+    a: "Keep each client in its own workspace, brand or folder, and give people access only to the clients they work on. Send review links that open one video, never a shared folder that holds other clients' work."
+  - q: "How do I keep a record of client approvals?"
+    a: "Write down who approved each video, which version and when, every time. Some publishing tools log this for you; otherwise one row per video in a shared spreadsheet works. That record is what answers the question of whether what went out was what the client signed off."
   - q: "What should I do when a client does not approve a video in time?"
     a: "Have a fallback agreed in advance. HeyOrca suggests swapping in an evergreen post the client approved earlier, so the slot is still filled. The video moves to the next slot rather than going out late and out of context."
 coverImage: "/assets/blog-featured-how-to-get-client-approval-on-videos-before-they-post.jpg?v=e18fdcc8"
 ---
 
-Getting a client to sign off on a short video comes down to six things, and setting them up takes about an hour. After that it costs a few minutes per video. I built Profaily, a video publishing tool with approvals in it, so weigh what follows accordingly.
+Getting a client to sign off on a short video comes down to six things, and setting them up takes about an hour. After that it costs a few minutes per video. I run Profaily, a video publishing tool, so I have a stake in this topic. Everything below works in whatever tools you already use.
 
-The six are one named approver, an agreed turnaround, a link they can watch on their phone, a request for a decision rather than for feedback, a way to keep the approved cut and the posted cut identical, and a plan for when the answer does not come. Five of the six are process and work in any tool, including a spreadsheet and a shared Drive folder.
+The six are one named approver, an agreed turnaround, a link they can watch on their phone, a request for a decision rather than for feedback, a way to keep the approved cut and the posted cut identical, and a plan for when the answer does not come. None of them needs special software. A shared folder, an email thread and a spreadsheet will do.
 
 This is for social media managers and small agencies posting short video for other people. If you post only for yourself, you do not need any of this.
 
@@ -99,19 +96,16 @@ This step closes the gap where the wrong version goes out.
 
 Most teams review in one place and publish in another. The video goes round in a review tool, comes back approved, and then somebody uploads it by hand into whatever schedules the post. That hand-off is where things go wrong. Somebody uploads v3 when v4 was approved. The caption gets retyped and loses a line. A month later the client asks whether what went out was what they signed off, and nobody can answer.
 
-The fix is to review and publish in the same place, so that approving the video is the act that schedules it. Here is how that works in Profaily.
+Four habits close most of that gap, whatever tools you use:
 
-An Editor cannot schedule anything. They prepare the video and send it for review, and while it sits in review, or after someone asks for changes, it stays a draft, so the publisher cannot pick it up by accident. A Producer or Admin then approves it, and approving it runs the same scheduling path as scheduling by hand. No second step and no re-upload, so the file that was approved is the file that posts.
+1. **One file per approval.** Name it with the client, the post date and a version number, such as `acme_0114_v4.mp4`, and never overwrite a file once it has been approved.
+2. **Approve the caption with the video.** Put the exact caption in the same message or link as the video, so the client signs off on both at once.
+3. **Publish from the approved file, not a copy of it.** Whoever schedules the post takes the file from the place it was approved, not from their downloads folder.
+4. **Write down every yes.** Who approved it, which version, and when. One row per video in a shared sheet is enough, as long as somebody fills it in every time.
 
-Every one of those decisions writes a row to the audit log: who, which video, which brand, when. So the question of whether what went out was what they signed off has an answer. That record is written after the fact rather than as part of the action, so treat it as a working record, not a legal one.
+If the hand-off still bites after that, the structural fix is to review and publish in the same tool, so that approving the video is the act that schedules it. Several schedulers work this way, including Profaily. If your current setup has never sent out the wrong version, there is no reason to change it.
 
-For the client, an Editor or above turns on a review link for that one video. It is a long random string that opens that video and nothing else. Anyone holding it can watch the video as each destination will show it, with no account. Turning the link off stops every copy of it working, and turning it back on creates a new one.
-
-Against the Fast.io standard, that clears watching and not commenting. A written comment needs a Profaily sign-in, which does not use a seat on your team but is still a step. A client who will not sign in anywhere can reply wherever you sent the link, and you record the decision yourself. Approvals are part of the Business plan.
-
-If you run several clients, each one is a separate brand, and people are given access to named brands. Someone without access to a brand cannot see it, and the same person can be a Producer on one client and absent from another.
-
-If your current review tool works and that hand-off has never bitten you, keep it. This is only worth changing where it has.
+If you handle several clients, keep each one separate: its own workspace or folder, access only for the people who work on that client, and review links that open a single video rather than a whole folder.
 
 ## Step 6: Decide now what happens when approval does not come {#step-6}
 
@@ -161,15 +155,15 @@ Swydo reports that brands average two to three rounds before final acceptance, c
 
 ### Does the client need an account to review a video?
 
-It depends on the tool. In Profaily, anyone holding the review link can watch the video with no account at all. Leaving a written comment on it does need a Profaily sign-in, although not a paid seat on your team, so a client who will not sign in anywhere can reply wherever you sent the link instead.
+It depends on the tool. Most let a client watch from a link without signing up, and some ask for an account before they can leave a comment. If your client will not create accounts anywhere, let them reply by email and record the decision yourself.
 
-### Can I keep one client from seeing another client's videos?
+### How do I keep one client from seeing another client's videos?
 
-In Profaily each client is a separate brand, and people are given access to named brands. Someone who has not been given access to a brand cannot see it, and the same person can be a Producer on one client and absent from another. A review link opens the single video it was made for and nothing else.
+Keep each client in its own workspace, brand or folder, and give people access only to the clients they work on. Send review links that open one video, never a shared folder that holds other clients' work.
 
-### Is there a record of who approved a video?
+### How do I keep a record of client approvals?
 
-In Profaily, every review decision writes a row to the audit log: who did it, which video, which brand, and when, across requested, approved, changes requested and withdrawn. It is written after the fact and is not guaranteed, so treat it as a working record rather than a legal one.
+Write down who approved each video, which version and when, every time. Some publishing tools log this for you; otherwise one row per video in a shared spreadsheet works. That record is what answers the question of whether what went out was what the client signed off.
 
 ### What should I do when a client does not approve a video in time?
 
@@ -178,7 +172,5 @@ Have a fallback agreed in advance. HeyOrca suggests swapping in an evergreen pos
 ## Related guides
 
 - [How to post one video to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
-- [Is it safe to connect your social media accounts to Profaily?](/blog/is-profaily-safe-to-connect-social-media-accounts)
 - [How to keep a consistent video posting schedule](/blog/consistent-video-posting-schedule)
-- [Approve videos before they post](/help/approve-videos-before-they-post)
-- [Invite your team and choose their roles](/help/invite-your-team)
+- [TikTok, Reels, Shorts and Facebook video limits for 2026](/blog/tiktok-reels-shorts-facebook-video-limits)
