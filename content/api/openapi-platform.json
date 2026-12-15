@@ -1037,7 +1037,7 @@
    "get": {
     "operationId": "get_usage",
     "summary": "Retrieve usage",
-    "description": "Needs a partner key. The billable brands for a month, per customer: the same figures the invoice is made from. A brand counts once it has a connected channel in the month.",
+    "description": "Needs a partner key. The billable brands for a month, per customer: the same figures the month-end charge for extra brands is made from. A brand counts once it has a connected channel in the month.",
     "parameters": [
      {
       "name": "month",

@@ -1,5 +1,5 @@
 "use client";
-import { enterpriseMail, enterprisePlans } from "@/content/enterprise";
+import { enterprisePlans } from "@/content/enterprise";
 import { useCurrency } from "@/lib/region";
 
 /** The plans in the visitor's currency (lib/region.ts): naira in Nigeria, dollars everywhere else. Blank until the API answers, so the page never flashes the wrong one. */
@@ -17,7 +17,7 @@ export function PlanTable() {
             {enterprisePlans.map((p) => (
               <th scope="col" className={`plan-col${p.featured ? " rec" : ""}`} key={p.name}>
                 {p.name}
-                <a className={`btn ${p.featured ? "btn-primary" : "btn-ghost"}`} href={enterpriseMail}>{p.cta}</a>
+                <a className={`btn ${p.featured ? "btn-primary" : "btn-ghost"}`} href={p.href}>{p.cta}</a>
               </th>
             ))}
           </tr>

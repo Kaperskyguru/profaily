@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { OgUrl } from "@/components/ui/OgUrl";
 import { faqJsonLd } from "@/content/comparisons";
 import {
-  enterpriseCounting, enterpriseFaq, enterpriseFeatures, enterpriseHero, enterpriseMail, enterpriseMeta, enterpriseSteps,
+  enterpriseCounting, enterpriseFaq, enterpriseFeatures, enterpriseHero, enterpriseMail, enterpriseMeta, enterpriseSignup, enterpriseSteps,
 } from "@/content/enterprise";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -27,7 +27,7 @@ export default function Page() {
           pill={enterpriseHero.pill}
           title={enterpriseHero.title}
           lede={enterpriseHero.lede}
-          primary={{ href: enterpriseMail, label: "Talk to us" }}
+          primary={{ href: enterpriseSignup, label: "Create your platform" }}
           secondary={{ href: "/developers", label: "Read the API docs" }}
         />
 
@@ -95,9 +95,9 @@ export default function Page() {
 
         <CtaBand
           heading="Offer video publishing to your users"
-          lede="Tell us who your users are and how many you expect. We will set you up with a Sandbox key and a plan."
-          primary={{ href: enterpriseMail, label: "Talk to us" }}
-          secondary={{ href: "/developers", label: "Read the API docs" }}
+          lede="Create your platform in a few minutes and get a Sandbox key at once. Pick a paid plan when you are ready, or talk to us about a contract."
+          primary={{ href: enterpriseSignup, label: "Create your platform" }}
+          secondary={{ href: enterpriseMail, label: "Talk to us" }}
         />
       </main>
     </PageShell>

@@ -1,6 +1,7 @@
 import type { IconName } from "@/components/ui/Glyph";
 import type { Currency } from "@/content/plans";
 import { SUPPORT_EMAIL } from "@/content/contact";
+import { platformSignup } from "@/lib/links";
 
 export const enterpriseMeta = {
   title: "Profaily Enterprise: video publishing for your product | Profaily",
@@ -23,6 +24,9 @@ export const enterpriseMail =
       "Billing country (Nigeria is billed in naira, everywhere else in US dollars):",
     ].join("\n"),
   )}`;
+
+/** The one place a visitor starts: the app's sign-up, on Sandbox unless a plan was chosen. */
+export const enterpriseSignup = platformSignup();
 
 export const enterpriseHero = {
   pill: "Profaily Enterprise",
@@ -60,6 +64,8 @@ export type PlanCol = {
   extra: Record<Currency, string[]>;
   setup: Record<Currency, string>;
   cta: string;
+  /** Where the button goes: the app's sign-up with this plan chosen, or an email for a contract. */
+  href: string;
   featured?: boolean;
 };
 
@@ -72,7 +78,8 @@ export const enterprisePlans: PlanCol[] = [
     included: "2 test accounts",
     extra: same(["Posts are checked and shown as published, but never sent to a platform"]),
     setup: same("None"),
-    cta: "Ask for a Sandbox key",
+    cta: "Start free",
+    href: platformSignup({ plan: "sandbox" }),
   },
   {
     name: "Launch",
@@ -80,7 +87,8 @@ export const enterprisePlans: PlanCol[] = [
     included: "20 accounts",
     extra: { ngn: ["Accounts 21 to 100: ₦3,000 each"], usd: ["Accounts 21 to 100: $6 each"] },
     setup: { ngn: "₦250,000 once; covers the first month", usd: "$499 once; covers the first month" },
-    cta: "Talk to us",
+    cta: "Start with Launch",
+    href: platformSignup({ plan: "launch" }),
     featured: true,
   },
   {
@@ -92,7 +100,8 @@ export const enterprisePlans: PlanCol[] = [
       usd: ["Accounts 101 to 500: $4 each", "Accounts 501 to 2,000: $2.50 each"],
     },
     setup: { ngn: "₦250,000 once; covers the first month", usd: "$499 once; covers the first month" },
-    cta: "Talk to us",
+    cta: "Start with Scale",
+    href: platformSignup({ plan: "scale" }),
   },
   {
     name: "Enterprise",
@@ -101,6 +110,7 @@ export const enterprisePlans: PlanCol[] = [
     extra: { ngn: ["Over 2,000 accounts, priced per account from ₦1,000", "Your own YouTube upload allowance"], usd: ["Over 2,000 accounts, priced per account in the contract", "Your own YouTube upload allowance"] },
     setup: same("Agreed in the contract"),
     cta: "Talk to us",
+    href: enterpriseMail,
   },
 ];
 
@@ -108,7 +118,7 @@ export const enterpriseCounting = [
   { heading: "One brand is one account", body: "A customer with three brands is three accounts. Channels are not counted, and posting is unlimited within each platform's own limits." },
   { heading: "Charged on the month's highest count", body: "Each account is billed for the most brands it had that month, then the accounts are added up. Deleting one stops the charge from the next month." },
   { heading: "Only accounts in use", body: "An account with no connected channel in the month costs nothing, so people who sign up and never connect are free." },
-  { heading: "Invoiced to you", body: "You pay Profaily and charge your users whatever you like. Profaily never bills your users. Prices exclude VAT." },
+  { heading: "You pay, they don't", body: "You pay Profaily by card and charge your users whatever you like. Profaily never bills your users. The plan renews on its own, and extra accounts are charged on the first of the next month. Prices exclude VAT." },
 ];
 
 export const enterpriseFaq = [
@@ -130,7 +140,7 @@ export const enterpriseFaq = [
   },
   {
     q: "Which currency do we pay in?",
-    a: "Companies billed in Nigeria pay in naira through Paystack. Everyone else pays in US dollars. We invoice by hand each month from the usage report.",
+    a: "Companies billed in Nigeria pay in naira through Paystack. Everyone else pays in US dollars. The plan renews on its own, and any accounts beyond the included ones are charged to the same card on the first of the next month, matching the usage report.",
   },
   {
     q: "What happens when one of my users leaves?",

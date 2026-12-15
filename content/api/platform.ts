@@ -66,7 +66,7 @@ export const platformGroups: Group[] = [
     title: "Usage",
     about: "What you are billed for. Read it any time in the month.",
     endpoints: [
-      endpoint("get /usage", "Retrieve usage", "Brands with a connected channel in the month, per customer. The monthly invoice is made from these figures.", { path: "/usage", query: { month: "2027-01" } }),
+      endpoint("get /usage", "Retrieve usage", "Brands with a connected channel in the month, per customer. The month-end charge for extra accounts is made from these figures.", { path: "/usage", query: { month: "2027-01" } }),
     ],
   },
 ];
