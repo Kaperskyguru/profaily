@@ -106,3 +106,26 @@ The pricing page and the plan cards show naira or dollars the way the app's plan
 and picks the currency; the amounts themselves live in `content/plans.ts` and must match `backend/src/modules/billing/catalog.ts`.
 Set `NEXT_PUBLIC_API_URL` (default `https://api.useprofaily.com`). The API's `CORS_ORIGINS` must include the site's origin when it
 is not `https://useprofaily.com`. If the API cannot be reached the page falls back to dollars.
+
+## Screenshots and recordings on Cloudflare R2
+
+The files in `public/assets` (about 26 MB: app screenshots, help and blog images, recordings, email screenshots) can be served from a Cloudflare R2 bucket instead of the site's own server.
+
+**One-time setup (Cloudflare dashboard)**
+1. R2 → create a bucket for marketing assets (separate from the user-media bucket), e.g. `profaily-assets`.
+2. In the bucket's Settings → Custom Domains, add `assets.useprofaily.com`. Cloudflare creates the DNS record and caches through its CDN. Do not use the `r2.dev` address; it is rate-limited.
+3. Create an R2 API token with Object Read & Write on that bucket only.
+
+**Upload (from a machine with the token)**
+```bash
+export R2_ACCOUNT_ID=… R2_ACCESS_KEY_ID=… R2_SECRET_ACCESS_KEY=… ASSETS_BUCKET=profaily-assets
+yarn assets:upload --dry-run      # what would go
+yarn assets:upload                # upload; files already there with the same hash are skipped
+yarn assets:upload blog           # only one subfolder
+```
+The bucket holds the contents of `public/assets` at its root: `public/assets/blog/x.jpg` is `https://assets.useprofaily.com/blog/x.jpg`. Run it again after `yarn shot`, `yarn clip` or `yarn email-shots` make new files.
+
+**Switch on**
+Set `ASSET_BASE=https://assets.useprofaily.com` as a build variable in Coolify and redeploy. Every `/assets/...` link (pages, markdown, structured data, emails already sent) then redirects to the bucket. Unset it to go back to serving from `public`. Check a few pages and a video first; the redirect is a 307 so browsers do not remember it.
+
+For the backend's onboarding emails, set `EMAIL_IMAGE_BASE=https://assets.useprofaily.com/email/onboarding` so mail clients load the images with no redirect.

@@ -15,9 +15,19 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
 ];
 
+/**
+ * Where the screenshots and recordings are served from once they live on Cloudflare R2
+ * (e.g. https://assets.useprofaily.com). Unset, they are served from /public as before.
+ * The bucket holds the contents of public/assets at its root, so /assets/blog/x.jpg is
+ * ASSET_BASE/blog/x.jpg. Every existing /assets/... link, in pages, markdown, structured
+ * data and sent emails, keeps working because it is redirected.
+ */
+const ASSET_BASE = (process.env.ASSET_BASE || "").replace(/\/$/, "");
+
 const nextConfig = {
   async redirects() {
     return [
+      ...(ASSET_BASE ? [{ source: "/assets/:path*", destination: `${ASSET_BASE}/:path*`, permanent: false }] : []),
       // The pre-launch page is gone; old links to it go home.
       { source: "/waitlist", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
