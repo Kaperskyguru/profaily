@@ -15,7 +15,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Hootsuite | hootsuite-alternative | live | November 25, 2026 |
 | Publer | publer-alternative | live | November 26, 2026 |
 | Vista Social | vista-social-alternative | live | November 21, 2026 |
-| Pallyy | pallyy-alternative | live | November 25, 2026 |
+| Pallyy | pallyy-alternative | live | December 16, 2026 |
 | Sked Social | sked-social-alternative | live | November 26, 2026 |
 | Planoly | planoly-alternative | live | December 2, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |

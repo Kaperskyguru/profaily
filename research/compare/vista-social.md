@@ -82,3 +82,6 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 - Browser notifications: "Get alerts for when your posts fail". Bulk Publishing: CSV, RSS, Import media; sources include Dropbox, Google Drive, OneDrive. Both reached at last. (/hc/en-us/articles/5801097675035; /hc/en-us/articles/4411200242203)
 - New MCP help article: sets "the same network-specific options you'd set in the Publish window"; not a pre-post check. (/hc/en-us/articles/50115412758683)
 - Republish is still "Duplicate post"; video processing still Twitter, Instagram and Facebook only; no failed-post email type named. (/hc/en-us/articles/14548254932891; 10208587806363; 28101273363227)
+
+## Re-check attempt, December 16, 2026 (not done: checked date left at November 21)
+- The scheduled run was refused permission to open the pricing, new-feature and help pages, and the changelog at suggestions.vistasocial.com only renders with JavaScript. Nothing was re-read, so nothing on the page changed. Vista Social stays first in line for the next audit.

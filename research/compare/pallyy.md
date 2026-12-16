@@ -89,3 +89,17 @@ AI apps
 - brandAccess: yes — Per social set — /help/teams
 - mcp: yes — Pallyy MCP, on every plan — /docs/api/mcp/tools
 - campaigns: none
+
+## Re-check, December 16, 2026 (full: checked date moved to December 16)
+- Every cell, step, the lede, the verdict and the price entry re-read. No mark, text or price changed.
+- No new changelog entry since "Team member roles" (Oct 28, 2026). The changelog has no CSV or bulk post import, caption variables, image-to-video, video conversion, manual retry or AI campaign planning. Google Drive import is listed as removed. (/changelog)
+- Email on failure: alerts "in-app and by email, when a post fails to publish". (/changelog, May 20, 2026)
+- Prices: Pro $25 a month for 1 social set and 1 user, more sets cost extra; Agency $99 (10 sets, 3 users); Scale $199 (30 sets, 10 users); unlimited posts; 14-day trial asks for a card. The table shows 11 accounts per set. (/pricing)
+- Yearly: Pro $20, Agency $79, Scale $165 a month. (/ai-info, Sep 23, 2026)
+- Roles are still Editor, Collaborator and Viewer per social set, on Agency and Scale. (/help/teams, Oct 28, 2026)
+- Media library sources: computer, Canva, Unsplash, Dropbox, Box, OneDrive, a URL, webcam. Still no Google Drive. (/help/media-library, Nov 5, 2026)
+- YouTube page still covers Shorts only, each with its own title and description. (/help/youtube-integration, Sep 5, 2026)
+- Auto-publishes to TikTok, Instagram, Facebook Pages and YouTube "without reminder notifications or manual steps". (/ai-info, Sep 23, 2026) Facebook types include REEL, STORY and CAROUSEL. (/docs/api/post-sets, Dec 9, 2026)
+- Scheduling still "validates every post against its network's rules"; failed results carry a reason code. No retry endpoint; the publish page says to fix the issue and reschedule. (/docs/api/post-sets, Dec 9, 2026; /features/publish)
+- MCP has 17 tools, none for retry or campaigns. (/docs/api/mcp/tools, Dec 1, 2026) "Available on every plan". (/ai-info)
+- Price `basis` reworded from "per social set" to "1 social set, $10 per extra set": the pricing page lists "+$10/mo per extra set" on Pro. The price itself didn't move. (/pricing)

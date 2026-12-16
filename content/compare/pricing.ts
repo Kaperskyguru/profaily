@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1389.96;
-export const RATE_DATE = "8 December 2026";
+export const NGN_PER_USD = 1398.68;
+export const RATE_DATE = "15 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -86,8 +86,8 @@ export const rivalPricing: Record<string, RivalPricing> = {
     team: { name: "Professional", usd: 99, brands: "Not stated", channels: "15 profiles", people: "2", posts: "Unlimited", approvals: "Single-step", trial: "14 days" },
   },
   "pallyy-alternative": {
-    solo: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited" },
-    team: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited", approvals: "Clients approve by link", trial: "14 days" },
+    solo: { name: "Pro", usd: 25, basis: "1 social set, $10 per extra set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited" },
+    team: { name: "Pro", usd: 25, basis: "1 social set, $10 per extra set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited", approvals: "Clients approve by link", trial: "14 days" },
   },
   "sked-social-alternative": {
     solo: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited" },
