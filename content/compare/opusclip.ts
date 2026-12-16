@@ -41,7 +41,7 @@ export const opusclip: ChecklistComparison = {
   },
   cells: {
     calendar: { mark: "yes", text: "Month calendar; drag posts between days and times" },
-    scheduling: { mark: "yes", text: "Post now or pick a time, on Pro" },
+    scheduling: { mark: "yes", text: "Post now on Starter, or pick a time on Pro" },
     queue: { mark: "partial", text: "Bulk Scheduler spaces clips out, YouTube only" },
     drafts: { mark: "partial", text: "Drafted posts show in the calendar" },
     import: { mark: "partial", text: "Videos from Google Drive or Dropbox, to clip" },

@@ -27,6 +27,10 @@ Help articles (help.opus.pro) show no updated date. Several pages came back as s
 - Trial: Starter and Pro say "Start your free trial. No credit card required"; no length on the page. Post limits and approvals: not stated.
 - Table pick: Starter is the cheapest paid plan that posts to the three networks; Pro is the cheapest with team seats.
 
+## Conflicts on OpusClip's own pages
+- Scheduling plan: opus.pro/tools/free-social-media-scheduler (copy of Dec 8, 2026) says "You can start scheduling on OpusClip's free plan." The pricing page and two help articles put the scheduler on Pro; the page follows those.
+- Brand kits on Pro: the plan card says 2, the comparison table says "Up to 4 templates". The entry follows the card.
+
 ## Do NOT say
 - OpusClip only makes clips, or can't schedule a finished video: it takes your own MP4 from the calendar.
 - It has no scheduler. It's on Pro.
