@@ -61,7 +61,7 @@ export function HelpSearch({ items }: { items: Item[] }) {
               </li>
             ))
           ) : (
-            <li className="hp-search-none">Nothing matches yet. Try another word, or email support@useprofaily.com.</li>
+            <li className="hp-search-none">Nothing matches yet. Try another word, or email hi@useprofaily.com.</li>
           )}
         </ul>
       )}

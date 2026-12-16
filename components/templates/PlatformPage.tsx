@@ -84,7 +84,7 @@ export function PlatformPage({ content: c }: { content: PlatformContent }) {
           </dl>
         </section>
 
-        <Faq heading={`${c.name} questions`} items={c.faq} lede={<>Something else? Email <a href="mailto:support@useprofaily.com">support@useprofaily.com</a>.</>} />
+        <Faq heading={`${c.name} questions`} items={c.faq} lede={<>Something else? Email <a href="mailto:hi@useprofaily.com">hi@useprofaily.com</a>.</>} />
 
         <nav className="wrap chp-also" aria-label="Other channels">
           <span>Also publish to</span>

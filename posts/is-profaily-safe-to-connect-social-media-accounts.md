@@ -209,7 +209,7 @@ Being careful with your accounts is the right instinct. Whatever tool you're loo
 
 For Profaily, the answers are: the platform's own page, publishing and basic account details only, yes, and yes, at any time.
 
-If you have a question this article doesn't answer, email [privacy@useprofaily.com](mailto:privacy@useprofaily.com) about security or your data, or [support@useprofaily.com](mailto:support@useprofaily.com) for anything else.
+If you have a question this article doesn't answer, email [privacy@useprofaily.com](mailto:privacy@useprofaily.com) about security or your data, or [hi@useprofaily.com](mailto:hi@useprofaily.com) for anything else.
 
 *Solomon Eseme is a backend engineer and the founder of Profaily and MasteringBackend.*
 

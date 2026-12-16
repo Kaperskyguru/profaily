@@ -64,7 +64,7 @@ export function AudiencePage({ content: c }: { content: AudienceContent }) {
           ))}
         </section>
 
-        <Faq heading="Questions people ask first" items={c.faq} lede={<>Something else? Email <a href="mailto:support@useprofaily.com">support@useprofaily.com</a>.</>} />
+        <Faq heading="Questions people ask first" items={c.faq} lede={<>Something else? Email <a href="mailto:hi@useprofaily.com">hi@useprofaily.com</a>.</>} />
 
         <nav className="wrap chp-also" aria-label="Other audiences">
           <span>Profaily is also made for</span>

@@ -3,6 +3,7 @@
  * lists from the schemas, and the same request written in three languages.
  */
 import spec from "@/content/api/openapi.json";
+import platformSpec from "@/content/api/openapi-platform.json";
 import responses from "@/content/api/responses.json";
 
 export const API_BASE = "https://api.useprofaily.com/public/v1";
@@ -132,20 +133,20 @@ const fieldOf = (name: string, s: Schema, required: boolean): Field => {
 
 const fieldsOf = (s: Schema): Field[] => Object.entries(s.properties ?? {}).map(([name, child]) => fieldOf(name, child, (s.required ?? []).includes(name)));
 
-const operationOf = (method: string, path: string): Operation => {
-  const op = (spec.paths as unknown as Record<string, Record<string, Operation>>)[path]?.[method];
+const operationOf = (method: string, path: string, platform = false): Operation => {
+  const op = ((platform ? platformSpec : spec).paths as unknown as Record<string, Record<string, Operation>>)[path]?.[method];
   if (!op) throw new Error(`The OpenAPI file has no ${method} ${path}`);
   return op;
 };
 
-export const describeOperation = (method: string, path: string) => {
-  const op = operationOf(method, path);
+export const describeOperation = (method: string, path: string, platform = false) => {
+  const op = operationOf(method, path, platform);
   const param = (where: string) =>
     (op.parameters ?? []).filter((p) => p.in === where).map((p) => ({ ...fieldOf(p.name, p.schema, Boolean(p.required)), help: p.description ?? HELP[p.name] }));
   const body = op.requestBody?.content["application/json"].schema;
   const ok = Object.entries(op.responses).find(([code]) => code !== "default");
   return {
-    permission: op.description.match(/Needs the (\w+) permission/)?.[1] ?? "read",
+    permission: op.description.match(/Needs the (\w+) permission/)?.[1] ?? (platform ? (op.description.startsWith("Needs a partner key") ? "partner" : "write") : "read"),
     path: param("path"),
     query: param("query"),
     body: body ? fieldsOf(body) : [],
@@ -160,7 +161,16 @@ export const exampleResponse = (key: string): string => {
   return JSON.stringify(found.body, null, 2);
 };
 
-export type Request = { method: string; path: string; query?: Record<string, string>; body?: unknown };
+/** What the platform file says a call answers; the backend checks each example against the live API. */
+export const platformExample = (key: string): string => {
+  const [method, path] = key.split(" ");
+  const op = operationOf(method, path, true) as unknown as { responses: Record<string, { content?: { "application/json": { example: unknown } } }> };
+  const ok = Object.entries(op.responses).find(([code]) => code !== "default")?.[1].content?.["application/json"];
+  if (!ok) throw new Error(`No example for ${key}`);
+  return JSON.stringify(ok.example, null, 2);
+};
+
+export type Request = { method: string; path: string; query?: Record<string, string>; body?: unknown; headers?: Record<string, string> };
 
 const urlOf = ({ path, query }: Request) => {
   const search = Object.entries(query ?? {}).map(([k, v]) => `${k}=${v}`).join("&");
@@ -185,6 +195,7 @@ export const samples = (r: Request): Record<(typeof LANGUAGES)[number]["id"], st
   const curl = [
     `curl ${method === "GET" ? "" : `-X ${method} `}"${url}"`,
     `  -H "Authorization: Bearer $PROFAILY_KEY"`,
+    ...Object.entries(r.headers ?? {}).map(([k, v]) => `  -H "${k}: ${v}"`),
     ...(r.body ? [`  -H "Content-Type: application/json"`, `  -d '${indent(JSON.stringify(r.body, null, 2), "  ")}'`] : []),
   ].join(" \\\n");
 
@@ -193,6 +204,7 @@ export const samples = (r: Request): Record<(typeof LANGUAGES)[number]["id"], st
     ...(method === "GET" ? [] : [`  method: "${method}",`]),
     `  headers: {`,
     `    Authorization: \`Bearer \${process.env.PROFAILY_KEY}\`,`,
+    ...Object.entries(r.headers ?? {}).map(([k, v]) => `    "${k}": "${v}",`),
     ...(r.body ? [`    "Content-Type": "application/json",`] : []),
     `  },`,
     ...(r.body ? [`  body: JSON.stringify(${indent(JSON.stringify(r.body, null, 2), "  ")}),`] : []),
@@ -205,7 +217,7 @@ export const samples = (r: Request): Record<(typeof LANGUAGES)[number]["id"], st
     ``,
     `response = requests.${method.toLowerCase()}(`,
     `    "${url}",`,
-    `    headers={"Authorization": f"Bearer {os.environ['PROFAILY_KEY']}"},`,
+    `    headers={"Authorization": f"Bearer {os.environ['PROFAILY_KEY']}"${Object.entries(r.headers ?? {}).map(([k, v]) => `, "${k}": "${v}"`).join("")}},`,
     ...(r.body ? [`    json=${indent(python(r.body), "    ")},`] : []),
     `)`,
     `data = response.json()`,
