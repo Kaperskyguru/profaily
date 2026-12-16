@@ -105,7 +105,7 @@ export default function Page() {
         <Faq
           id="pricing-faq"
           heading="Pricing questions"
-          lede={<>Something else? Email <a href="mailto:support@useprofaily.com">support@useprofaily.com</a> or see <a href="/contact">contact</a>.</>}
+          lede={<>Something else? Email <a href="mailto:hi@useprofaily.com">hi@useprofaily.com</a> or see <a href="/contact">contact</a>.</>}
           items={pricingFaq}
         />
 
