@@ -20,10 +20,10 @@ export const quso: ChecklistComparison = {
       "quso.ai cuts long videos into short clips with AI and captions them. It can schedule those clips, or your own videos, to a long list of networks. Profaily is the video-first scheduler, built around getting a finished video out. Upload it once for TikTok, Reels and Shorts, and see what each platform needs fixed before you schedule.",
   },
   verdict:
-    "Say you manage social media for three local gyms, and each one sends you finished class videos. On the Business plan, every gym gets its own brand, and you choose who on your team can reach it. Each video goes into that gym's queue and takes the next free slot. If TikTok refuses one, you get an email with the reason, and you retry TikTok alone.",
+    "Say you manage social media for three local gyms, and each one sends you finished class videos. On the Business plan, every gym gets its own brand, and you choose who on your team can reach it. Each video goes into that gym's queue and takes the next free slot. If TikTok refuses one, you get an email with the reason, and you retry just TikTok.",
   workflow: {
     title: "One finished class video, to TikTok, Reels and Shorts",
-    lede: "Say you're the social media manager for a local gym, and this week's class video is edited and ready. Here's that job in each tool, based on quso.ai's own help center.",
+    lede: "You're the social media manager for a local gym, and this week's class video is edited and ready. Here's that job in each tool, based on quso.ai's own help center.",
     them: [
       "On the Essential or Growth plan, open the Planner and create a new post.",
       "Add your own video, or a clip you made in quso.ai.",
@@ -60,7 +60,7 @@ export const quso: ChecklistComparison = {
     status: { mark: "partial", text: "Calendar shows scheduled, published and failed posts" },
     team: { mark: "yes", text: "Extra members as a paid add-on" },
     roles: { mark: "yes", text: "Owner and Member" },
-    approvals: { mark: "yes", text: "The approver approves or rejects from an email link" },
+    approvals: { mark: "yes", text: "By email link, once you add a paid team seat" },
     mcp: { mark: "yes", text: "Claude, ChatGPT and others" },
     campaigns: { mark: "partial", text: "An AI app books a run of clips you approve" },
   },

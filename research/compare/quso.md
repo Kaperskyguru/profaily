@@ -16,7 +16,7 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - Team: "Owner" and "Member"; seats are "a paid add-on bought by the owner", up to 4 members by default. Members share the workspace. (/help/add-team-members)
 - MCP: Claude, ChatGPT, Gemini, Cursor and others; posts and schedules; "You approve every post"; "One clip a day at 6 pm" books a run. Any plan can connect; scheduling needs Essential or Growth. (quso.ai/mcp)
 - Post settings per network include YouTube titles (100 characters), Pinterest boards and TikTok privacy. Free and Lite publish only quso.ai clips, to TikTok. (/help/publish-external-content, read by the reviewer)
-- "Send Posts for Approval": the approver gets an email link to approve or reject before publishing. Read only in the help index (stored copy Dec 11), not the article, so the plan, who can approve and what follows a rejection are unknown. (helpdesk.quso.ai/llms.txt)
+- "Send Posts for Approval": the approver gets an email link to approve or reject before publishing. "Approvals need a team workspace, which means at least one team member seat." The approver can be any email address but must sign up or log in with it (a free account is enough); you can't approve your own post; statuses are In review, Approved, Rejected and Expired. What follows a rejection wasn't found. (helpdesk.quso.ai/llms-full.txt, read by the second reviewer)
 - "Save Video as Draft": saves editing progress to reopen later, on paid plans. An editor draft; no post drafts or tags found. (helpdesk.quso.ai/llms.txt)
 - Instagram carousels up to 10 images; TikTok photo posts up to 10 photos. (helpdesk.quso.ai/llms.txt)
 - First comment per network, on Essential and Growth. (/tools/instagram-post-scheduler)
@@ -27,14 +27,15 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - Lite: $29 a month, $348 a year, 25 posts a month, TikTok only.
 - Essential: $39 a month, $468 a year, 300 credits, 50 social posts a month, scheduling to all networks, content planner.
 - Growth: $49 a month, $588 a year, 600 credits, 100 social posts a month, brand kit, analytics. "The Growth plan is built for teams and heavier workloads."
-- 1 social set on paid plans. Seats are a paid add-on; the price isn't stated. Approvals exist; the pricing pages don't say on which plan. No trial found; there is a free plan with no card.
+- 1 social set on paid plans. Seats are a paid add-on; the price isn't stated. Approvals need at least one paid member seat. No trial found; there is a free plan with no card.
 - Table pick: Essential is the cheapest plan that posts to TikTok, Instagram and YouTube; Growth is the one sold to teams.
 
 ## Conflicts on quso.ai's own pages
 - Networks: 12 (plans help page), 11 (MCP page), 7 (pricing page), 6 (product page FAQ). The page doesn't give a number.
 
 ## Not read
-- /help/send-post-for-approval, /help/team-workspace-faq, /help/save-video-as-draft and /help/tiktok-auto-post could not be opened in this run. The first should settle the approval plan; the second could change the brandAccess cross, the least certain one.
+- About 128,000 characters in the middle of helpdesk.quso.ai/llms-full.txt, where a retry or failure-email note could still be. The save-video-as-draft article was seen only as an index entry.
+- The second reviewer found nothing in the team articles about limiting a member to certain accounts, so the brandAccess cross holds.
 
 ## Do NOT say
 - quso.ai can't schedule a finished video: Essential and Growth can.

@@ -111,7 +111,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
-    team: { name: "Growth", usd: 49, basis: "extra seats cost more", brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Paid per extra seat", posts: "100 a month", approvals: "By email link; plan not stated", trial: "Free plan instead" },
+    team: { name: "Growth", usd: 49, basis: "extra seats cost more", brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Paid per extra seat", posts: "100 a month", approvals: "Yes, with a paid team seat", trial: "Free plan instead" },
   },
 };
 
