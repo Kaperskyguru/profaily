@@ -51,7 +51,7 @@ export const vistaSocial: ChecklistComparison = {
     instagram: { mark: "yes", text: "Reels published directly" },
     // YouTube: support.vistasocial.com/hc/en-us/articles/4475062292763 (checked 2026-12-17)
     youtube: { mark: "yes", text: "Videos and Shorts" },
-    // Facebook: support.vistasocial.com/hc/en-us/articles/49453905957915 (checked 2026-12-17)
+    // Facebook: support.vistasocial.com/hc/en-us/articles/4430269950619 (checked 2026-12-17)
     facebook: { mark: "yes", text: "Reels and videos to Pages" },
     captions: { mark: "yes", text: "Edit each network's caption in the preview" },
     ytTitle: { mark: "yes", text: "A video title field" },
@@ -60,7 +60,7 @@ export const vistaSocial: ChecklistComparison = {
     ready: { mark: "partial", text: "Checks drafts made through its MCP" },
     fix: { mark: "partial", text: "Automatic video processing for Instagram and Facebook" },
     status: { mark: "yes", text: "Failed in the calendar, with the platform's error" },
-    email: { mark: "partial", text: "Post failure notification, by email if set" },
+    email: { mark: "partial", text: "Post failure notification you can turn on" },
     retry: { mark: "partial", text: "Duplicate the failed post and schedule again" },
     team: { mark: "yes", text: "Users on every plan" },
     roles: { mark: "yes", text: "Admin, Profile Group Admin and Restricted user" },

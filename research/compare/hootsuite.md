@@ -61,4 +61,5 @@ Help pages read on help.hootsuite.com; some came back as stored copies, dates no
 - Drafts unlimited. (/s/article/drafts, updated Nov 24)
 - Approvals: Advanced, Business, Enterprise; permission levels at organization, team and social account. (Approve content before it goes live, updated Nov 24)
 - Perch MCP: "can't publish or schedule posts"; "one draft per instruction". (/s/article/perch-mcp-connector, updated Dec 7)
+- MCP cell moved from yes to partial: the connector saves drafts and can't schedule. Still a tick.
 - whats-new since Nov 25: nothing new. (hootsuite.com/whats-new, stored copy Dec 17)

@@ -18,7 +18,7 @@ export const hootsuite: ChecklistComparison = {
   checked: "December 17, 2026",
   hero: {
     lede:
-      "Hootsuite is built for social teams running every network, with an inbox, listening and ads beside the calendar. Profaily is the video-first scheduler, built for the teams that make short video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
+      "Hootsuite is built for running many networks from one place, with an inbox, listening and ads beside the calendar. Profaily is the video-first scheduler, built for the teams that make short video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
     "For a team whose week is short video, captions can carry values that change per platform, and a set of images becomes a sliding video for YouTube. A file TikTok or Instagram would refuse is fixed with one tap, and if one platform fails you retry just that one.",
@@ -40,7 +40,7 @@ export const hootsuite: ChecklistComparison = {
     ],
   },
   cells: {
-    calendar: { mark: "yes", text: "Week and month calendar; reschedule from it" },
+    calendar: { mark: "yes", text: "List, week and month views; reschedule from it" },
     scheduling: { mark: "yes", text: "Pick a time, or a recommended time" },
     queue: { mark: "partial", text: "Recommended times shown as slots in the calendar" },
     drafts: { mark: "yes", text: "Unlimited drafts, plus tags on higher plans" },
@@ -62,7 +62,7 @@ export const hootsuite: ChecklistComparison = {
     roles: { mark: "yes", text: "Organization, team and social account permissions" },
     approvals: { mark: "yes", text: "On Advanced and Enterprise plans" },
     brandAccess: { mark: "yes", text: "Per social account" },
-    mcp: { mark: "yes", text: "Perch MCP server" },
+    mcp: { mark: "partial", text: "Perch MCP saves drafts to publish in Hootsuite" },
     campaigns: { mark: "partial", text: "Perch MCP drafts one post per instruction" },
   },
 };
