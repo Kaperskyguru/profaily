@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Pallyy, checklist layout. Pallyy cells come from Pallyy's own help center, feature pages, docs,
- * changelog and pricing page (research notes in research/compare/pallyy.md, checked 25 Nov 2026). A feature
+ * changelog and pricing page (research notes in research/compare/pallyy.md, checked 16 Dec 2026). A feature
  * its docs don't show is left out and renders as a cross.
  */
 export const pallyy: ChecklistComparison = {
@@ -14,7 +14,7 @@ export const pallyy: ChecklistComparison = {
     description:
       "Profaily vs Pallyy for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "November 25, 2026",
+  checked: "December 16, 2026",
   hero: {
     lede:
       "Pallyy is a scheduler for brands and agencies. Each client gets its own social set, and clients can approve posts from a shared calendar link. Profaily is the video-first scheduler for video marketing teams: one upload to TikTok, Reels and Shorts, and a one-tap fix when TikTok or Instagram would refuse the file.",
@@ -45,13 +45,13 @@ export const pallyy: ChecklistComparison = {
     queue: { mark: "yes", text: "Posting times for each weekday" },
     drafts: { mark: "yes", text: "Drafts and colored post labels" },
     import: { mark: "partial", text: "Media from Dropbox, OneDrive or Box" },
-    // TikTok: pallyy.com/help/tiktok-integration (checked 2026-11-25)
+    // TikTok: pallyy.com/ai-info (checked 2026-12-16)
     tiktok: { mark: "yes", text: "Auto-published, no phone step" },
-    // Instagram: pallyy.com/help/instagram-integration (checked 2026-11-25)
+    // Instagram: pallyy.com/ai-info, pallyy.com/features/publish (checked 2026-12-16)
     instagram: { mark: "yes", text: "Reels auto-published" },
-    // YouTube: pallyy.com/help/youtube-integration (checked 2026-11-25)
+    // YouTube: pallyy.com/help/youtube-integration (checked 2026-12-16)
     youtube: { mark: "yes", text: "Shorts" },
-    // Facebook: pallyy.com/help/facebook-integration (checked 2026-11-25)
+    // Facebook: pallyy.com/ai-info, pallyy.com/docs/api/post-sets (checked 2026-12-16)
     facebook: { mark: "yes", text: "Pages: Reels, Stories and carousels" },
     captions: { mark: "yes", text: "Tailor each network's version" },
     ytTitle: { mark: "yes", text: "Each Short gets its own title" },
