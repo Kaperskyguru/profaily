@@ -6,7 +6,7 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - Content planner: "a weekly calendar of your scheduled and published posts", on Essential and Growth. Social Media, Planner, Create a new post; media is "a quso.ai clip or your own images and videos"; "Choose your accounts and write a caption for each"; then pick a date and time. (/help/content-planner)
 - "The planner warns you if a caption is over a network's character limit." (/help/content-planner)
 - "Auto-fill your calendar" "uses your files to create posts for the empty slots in that week." (/help/content-planner)
-- "Change the caption, media or time of a scheduled post." The calendar shows posts that are "scheduled, published, sent for approval or that failed". No approval steps, failure reasons, retry or email are described there. (/help/content-planner)
+- "Change the caption, media or time of a scheduled post." The calendar shows posts that are "scheduled, published, sent for approval or that failed". No failure reasons, retry or failure email are described there. (/help/content-planner)
 - Instagram: Business or Creator accounts linked to a Facebook Page; "publish and schedule Reels, posts and carousels". (/help/connect-instagram-account)
 - YouTube: "Schedule YouTube Shorts and videos". (/tools/youtube-post-scheduler). Facebook: a Page. (/help/add-social-media-accounts)
 - TikTok: posts "straight away"; auto-post on the Free plan. (/help/ai-apps-tools-and-limits; /help/subscription-plans)
@@ -15,6 +15,10 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - Social set: "Each social set holds one account on each network"; "All paid plans come with 1 set of accounts"; extra sets are an add-on. (/help/add-social-media-accounts; /help/subscription-plans)
 - Team: "Owner" and "Member"; seats are "a paid add-on bought by the owner", up to 4 members by default. Members share the workspace. (/help/add-team-members)
 - MCP: Claude, ChatGPT, Gemini, Cursor and others; posts and schedules; "You approve every post"; "One clip a day at 6 pm" books a run. Any plan can connect; scheduling needs Essential or Growth. (quso.ai/mcp)
+- Post settings per network include YouTube titles (100 characters), Pinterest boards and TikTok privacy. Free and Lite publish only quso.ai clips, to TikTok. (/help/publish-external-content, read by the reviewer)
+- "Send Posts for Approval": the approver gets an email link to approve or reject before publishing. Read only in the help index (stored copy Dec 11), not the article, so the plan, who can approve and what follows a rejection are unknown. (helpdesk.quso.ai/llms.txt)
+- "Save Video as Draft": saves editing progress to reopen later, on paid plans. An editor draft; no post drafts or tags found. (helpdesk.quso.ai/llms.txt)
+- Instagram carousels up to 10 images; TikTok photo posts up to 10 photos. (helpdesk.quso.ai/llms.txt)
 - First comment per network, on Essential and Growth. (/tools/instagram-post-scheduler)
 
 ## Prices (quso.ai/pricing and /help/subscription-plans, checked December 17, 2026)
@@ -23,21 +27,21 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - Lite: $29 a month, $348 a year, 25 posts a month, TikTok only.
 - Essential: $39 a month, $468 a year, 300 credits, 50 social posts a month, scheduling to all networks, content planner.
 - Growth: $49 a month, $588 a year, 600 credits, 100 social posts a month, brand kit, analytics. "The Growth plan is built for teams and heavier workloads."
-- 1 social set on paid plans. Seats are a paid add-on; the price isn't stated. Approvals: not stated. No trial found; there is a free plan with no card.
+- 1 social set on paid plans. Seats are a paid add-on; the price isn't stated. Approvals exist; the pricing pages don't say on which plan. No trial found; there is a free plan with no card.
 - Table pick: Essential is the cheapest plan that posts to TikTok, Instagram and YouTube; Growth is the one sold to teams.
 
 ## Conflicts on quso.ai's own pages
 - Networks: 12 (plans help page), 11 (MCP page), 7 (pricing page), 6 (product page FAQ). The page doesn't give a number.
 
 ## Not read
-- /help/publish-external-content, /help/what-is-a-social-set, /help/tiktok-auto-post and the help index could not be opened in this run, and most of the full help text was cut off.
+- /help/send-post-for-approval, /help/team-workspace-faq, /help/save-video-as-draft and /help/tiktok-auto-post could not be opened in this run. The first should settle the approval plan; the second could change the brandAccess cross, the least certain one.
 
 ## Do NOT say
 - quso.ai can't schedule a finished video: Essential and Growth can.
-- It has no approvals: the planner shows a "sent for approval" status.
+- It has no approvals: posts can be sent for approval.
 - Failures go unreported, or any claim that it "lacks" something.
 - A network count, or a trial length.
 
 ## Row verdicts
-- cross: drafts, ytTitle, variables, ytImages, fix, email, retry, brandAccess (nothing found on the pages read).
-- partial: queue, import, ready, status, approvals, campaigns. The rest: yes.
+- cross: variables, ytImages, fix, email, retry, brandAccess (nothing found on the pages read).
+- partial: queue, drafts, import, ready, status, campaigns. The rest: yes.

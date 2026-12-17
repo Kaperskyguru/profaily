@@ -17,7 +17,7 @@ export const quso: ChecklistComparison = {
   checked: "December 17, 2026",
   hero: {
     lede:
-      "quso.ai cuts long videos into short clips with AI, adds captions, and can schedule them to a long list of networks. Profaily is the video-first scheduler for teams that already have the finished video. Upload it once for TikTok, Reels and Shorts, and see what each platform needs fixed before you schedule.",
+      "quso.ai cuts long videos into short clips with AI and captions them. It can schedule those clips, or your own videos, to a long list of networks. Profaily is the video-first scheduler, built around getting a finished video out. Upload it once for TikTok, Reels and Shorts, and see what each platform needs fixed before you schedule.",
   },
   verdict:
     "Say you manage social media for three local gyms, and each one sends you finished class videos. On the Business plan, every gym gets its own brand, and you choose who on your team can reach it. Each video goes into that gym's queue and takes the next free slot. If TikTok refuses one, you get an email with the reason, and you retry TikTok alone.",
@@ -27,7 +27,7 @@ export const quso: ChecklistComparison = {
     them: [
       "On the Essential or Growth plan, open the Planner and create a new post.",
       "Add your own video, or a clip you made in quso.ai.",
-      "Choose your TikTok, Instagram and YouTube accounts, and write a caption for each. You get a warning if one is too long.",
+      "Choose your TikTok, Instagram and YouTube accounts, then write a caption for each and a title for YouTube. You get a warning if a caption is too long.",
       "Pick the date and time, and schedule it.",
       "Follow it on the weekly calendar. You can change the caption, video or time until it goes out.",
     ],
@@ -43,9 +43,10 @@ export const quso: ChecklistComparison = {
     calendar: { mark: "yes", text: "Weekly calendar of scheduled and published posts" },
     scheduling: { mark: "yes", text: "Pick a date and time, on Essential and Growth" },
     queue: { mark: "partial", text: "Auto-fill makes posts for a week's empty slots" },
+    drafts: { mark: "partial", text: "Save a video edit as a draft, on paid plans" },
     import: { mark: "partial", text: "Bulk upload, and videos from Google Drive or Box" },
     // TikTok: helpdesk.quso.ai/help/subscription-plans (checked 2026-12-17)
-    tiktok: { mark: "yes", text: "Posted straight to TikTok, on every plan" },
+    tiktok: { mark: "yes", text: "Straight to TikTok; your own videos from Essential up" },
     // Instagram: helpdesk.quso.ai/help/connect-instagram-account (checked 2026-12-17)
     instagram: { mark: "yes", text: "Reels, from Business and Creator accounts" },
     // YouTube: quso.ai/tools/youtube-post-scheduler (checked 2026-12-17)
@@ -53,12 +54,13 @@ export const quso: ChecklistComparison = {
     // Facebook: helpdesk.quso.ai/help/add-social-media-accounts (checked 2026-12-17)
     facebook: { mark: "yes", text: "To a Facebook Page" },
     captions: { mark: "yes", text: "Write a caption for each account" },
-    images: { mark: "yes", text: "Images, and carousels on Instagram" },
+    ytTitle: { mark: "yes", text: "A YouTube title for each post" },
+    images: { mark: "yes", text: "Instagram carousels and TikTok photo posts" },
     ready: { mark: "partial", text: "Warns when a caption is over the limit" },
     status: { mark: "partial", text: "Calendar shows scheduled, published and failed posts" },
     team: { mark: "yes", text: "Extra members as a paid add-on" },
     roles: { mark: "yes", text: "Owner and Member" },
-    approvals: { mark: "partial", text: "Calendar shows posts sent for approval" },
+    approvals: { mark: "yes", text: "The approver approves or rejects from an email link" },
     mcp: { mark: "yes", text: "Claude, ChatGPT and others" },
     campaigns: { mark: "partial", text: "An AI app books a run of clips you approve" },
   },
