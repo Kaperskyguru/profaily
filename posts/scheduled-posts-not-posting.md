@@ -1,11 +1,11 @@
 ---
 category: "Publishing"
-title: "Scheduled TikTok or Reel Didn't Post? Fix It Without Posting Twice"
-description: "Your scheduled TikTok, Reel or Short didn't go out. Check if it's really missing, read the error, then retry, wait or post by hand without a duplicate."
+title: "Scheduled Posts Not Posting? How to Fix TikTok, Reels and Shorts"
+description: "Scheduled posts not posting on TikTok, Instagram, YouTube or Facebook? Find the video, match the error to a fix, and retry without posting it twice."
 datePublished: "2026-12-17"
 author: "Solomon Eseme"
 sourcesChecked: "December 17, 2026"
-cover: "Scheduled video didn't post? [Check before you repost]"
+cover: "Scheduled posts not posting? [Here's how to fix it]"
 coverShot: "partially-published.jpg"
 sources:
   - href: "https://developers.tiktok.com/doc/content-posting-api-reference-get-video-status"
@@ -37,9 +37,9 @@ related:
   - "tiktok-reels-shorts-facebook-video-limits"
   - "consistent-video-posting-schedule"
 faq:
-  - q: "Why didn't my scheduled TikTok post?"
+  - q: "Why are my scheduled TikTok posts not posting?"
     a: "Common causes are a lost connection between TikTok and your scheduling tool, a file or caption TikTok refused, or a daily posting cap. It may also be waiting for you: some tools send the video to your TikTok inbox, and you have to finish the post in the app. Check your inbox, drafts and private videos before you upload it again."
-  - q: "Why didn't my scheduled Reel post?"
+  - q: "Why are my scheduled Instagram Reels not posting?"
     a: "Common causes are a lost connection between Instagram and your tool, or a file or caption Instagram refused. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is."
   - q: "Why does my post still say Scheduled after the time has passed?"
     a: "The tool either hasn't sent it yet or never heard back from the platform. Wait 15 minutes, look on the platform itself, then refresh the tool. If the video isn't there, cancel the stuck copy before you post by hand, because a stuck post can still go out later."
@@ -51,10 +51,10 @@ faq:
     a: "Give Instagram, Facebook and YouTube about 15 minutes. Give TikTok an hour if your tool says the video was sent, because it can still be in TikTok's review. If it's still missing after that, ask the tool's support before you upload it again. If the message names a daily limit, wait 24 hours."
   - q: "Should I delete a failed scheduled post and start over?"
     a: "Not until you've copied the error message and checked the platform. Then retry the same post if your tool allows it, since that keeps the caption and settings. Start over only when the file itself has to change."
-coverImage: "/assets/blog-featured-scheduled-tiktok-or-reel-did-not-post.jpg?v=238de438"
+coverImage: "/assets/blog-featured-scheduled-posts-not-posting.jpg?v=fae0c265"
 ---
 
-When a scheduled TikTok, Reel or Short doesn't post, look for it on the platform before you touch anything. Then read the error message, fix that one cause, and retry only the platform that's missing. The check takes a few minutes, and so do most fixes. A daily limit means waiting 24 hours.
+If your scheduled posts are not posting to TikTok, Instagram, YouTube or Facebook, look for the video on the platform before you touch anything. Then read the error message, fix that one cause, and retry only the platform that's missing. The check takes a few minutes, and so do most fixes. A daily limit means waiting 24 hours.
 
 We make Profaily, a video publishing tool, so we have a stake in this topic. The steps below work with any scheduler, including the platforms' own.
 
@@ -62,7 +62,7 @@ The order matters because a video marked "failed" can still be live, and uploadi
 
 This guide is for business owners, social media managers and agencies who schedule videos to more than one app. It doesn't cover videos that went out and got few views.
 
-[Download the free failed post log (CSV)](/assets/blog/scheduled-tiktok-or-reel-did-not-post/failed-post-log.csv)
+[Download the free failed post log (CSV)](/assets/blog/scheduled-posts-not-posting/failed-post-log.csv)
 
 ## Step 1: Check whether the video is already live {#step-1}
 
@@ -193,7 +193,7 @@ In Profaily, you see all four platforms for a video in one window, and you retry
 
 If the platform refused the file itself, add the new export as a new video and switch on only that platform.
 
-![Profaily's Partially published window for a demo video: Facebook, Instagram and TikTok are Published, YouTube is Not published because the channel hit its daily upload limit, with Try again, Edit video and Disable buttons](/assets/blog/scheduled-tiktok-or-reel-did-not-post/partially-published.jpg)
+![Profaily's Partially published window for a demo video: Facebook, Instagram and TikTok are Published, YouTube is Not published because the channel hit its daily upload limit, with Try again, Edit video and Disable buttons](/assets/blog/scheduled-posts-not-posting/partially-published.jpg)
 
 The screenshot is a demo account. YouTube hit its daily upload limit here, so you'd come back after 24 hours and then tap **Try again**. Smart Repost is for sharing a video again months later, so leave it alone here.
 
@@ -209,17 +209,17 @@ We couldn't open Facebook's own help pages for this guide, so the Facebook detai
 
 ## The free failed post log {#log}
 
-[Download the failed post log (CSV)](/assets/blog/scheduled-tiktok-or-reel-did-not-post/failed-post-log.csv). It opens in Google Sheets, Excel or Numbers.
+[Download the failed post log (CSV)](/assets/blog/scheduled-posts-not-posting/failed-post-log.csv). It opens in Google Sheets, Excel or Numbers.
 
 It has a column for each thing you check above: where you looked, the exact message, the cause, what you did, whether you canceled the stuck copy, and how to stop it next time. The four filled rows are examples, so replace them with your own.
 
 ## Frequently asked questions {#faq}
 
-### Why didn't my scheduled TikTok post?
+### Why are my scheduled TikTok posts not posting?
 
 Common causes are a lost connection between TikTok and your scheduling tool, a file or caption TikTok refused, or a daily posting cap. It may also be waiting for you: some tools send the video to your TikTok inbox, and you have to finish the post in the app. Check your inbox, drafts and private videos before you upload it again.
 
-### Why didn't my scheduled Reel post?
+### Why are my scheduled Instagram Reels not posting?
 
 Common causes are a lost connection between Instagram and your tool, or a file or caption Instagram refused. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is.
 
