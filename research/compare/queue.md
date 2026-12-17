@@ -20,6 +20,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Planoly | planoly-alternative | live | December 2, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |
 | Blotato | blotato-alternative | live | December 10, 2026 |
+| OpusClip | opusclip-alternative | pr-open #86 | December 16, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -40,7 +41,7 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 5. Planoly: live (2 Dec 2026). Facts: `planoly.md`. Prices re-read after the 1 Dec rise.
 6. Plann (plannthat.com, owned by Linktree, still sold on its own): live (9 Dec 2026). Facts: `plann.md`.
 7. Blotato: live (merged 10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
-8. OpusClip: queued. Sells a scheduler for TikTok, Reels and Shorts next to clipping (opus.pro/tools/tiktok-scheduler, /calendar). Check plans and publishing on its own pages first.
+8. OpusClip: pr-open #86 (16 Dec 2026). Facts: `opusclip.md`. Starter posts but can't schedule, so the price table's Starter row says so; Pro is the team column.
 9. quso.ai (formerly vidyo.ai): queued. Has a social media scheduler product (quso.ai/products/social-media-scheduler). Check it publishes to TikTok, Instagram and YouTube.
 10. Submagic: queued. Has a social media scheduler page (submagic.co/social-media-scheduler). Check it publishes, not only exports.
 11. ShortSync (shortsync.app): candidate. Seen running a "Planable alternative" page; check it is real, current and publishes before queueing.

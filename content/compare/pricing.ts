@@ -105,6 +105,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time" },
     team: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time", approvals: "No", trial: "7 days" },
   },
+  "opusclip-alternative": {
+    solo: { name: "Starter", usd: 15, basis: "posts only, scheduling is on Pro", brands: "1 brand kit", channels: "1 each on TikTok, Instagram and YouTube", people: "Just you", posts: "Not stated" },
+    team: { name: "Pro", usd: 29, brands: "2 brand kits", channels: "6, or 12 with an add-on", people: "2, up to 4 with a second pack", posts: "Not stated", approvals: "Not stated", trial: "Yes, length not stated" },
+  },
 };
 
 /** "$18" or "$18.50". */
