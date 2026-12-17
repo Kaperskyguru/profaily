@@ -1,7 +1,7 @@
 ---
 category: "Publishing"
-title: "Scheduled Posts Not Posting? How to Fix TikTok, Reels and Shorts"
-description: "Scheduled posts not posting on TikTok, Instagram, YouTube or Facebook? Find the video, match the error to a fix, and retry without posting it twice."
+title: "Scheduled Posts Not Posting on Instagram or TikTok? How to Fix It"
+description: "Scheduled posts not posting on Instagram, TikTok or Facebook? Check where the post went, match the error to a fix, and stop it from happening again."
 datePublished: "2026-12-17"
 author: "Solomon Eseme"
 sourcesChecked: "December 17, 2026"
@@ -24,6 +24,8 @@ sources:
     label: "YouTube Help: Community Guidelines strike basics"
   - href: "https://support.google.com/youtube/answer/10383400?hl=en"
     label: "YouTube Help: Common uploading errors"
+  - href: "https://support.buffer.com/article/659-why-arent-my-instagram-posts-sending-automatically"
+    label: "Buffer Help Center: Why aren't my Instagram posts sending automatically? (updated November 12, 2026)"
   - href: "https://support.vistasocial.com/hc/en-us/articles/11328353486619-Facebook-Publishing-Errors"
     label: "Vista Social: Troubleshooting Facebook failed post errors"
   - href: "https://help.metricool.com/tiktok-publishing-and-upload-troubleshooting-guide-3ywdt"
@@ -37,24 +39,24 @@ related:
   - "tiktok-reels-shorts-facebook-video-limits"
   - "consistent-video-posting-schedule"
 faq:
-  - q: "Why are my scheduled TikTok posts not posting?"
+  - q: "Why are my scheduled posts not posting on Instagram?"
+    a: "Common causes are a lost connection between Instagram and your scheduling tool, a file or caption Instagram refused, and an account that isn't Business or Creator. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is."
+  - q: "Why is my scheduled TikTok post not posting?"
     a: "Common causes are a lost connection between TikTok and your scheduling tool, a file or caption TikTok refused, or a daily posting cap. It may also be waiting for you: some tools send the video to your TikTok inbox, and you have to finish the post in the app. Check your inbox, drafts and private videos before you upload it again."
-  - q: "Why are my scheduled Instagram Reels not posting?"
-    a: "Common causes are a lost connection between Instagram and your tool, or a file or caption Instagram refused. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is."
+  - q: "Why are my scheduled posts not posting on Facebook?"
+    a: "Two common causes are a tool that lost its permission to post to the Page, and Facebook asking the Page owner to confirm their identity. Reconnect the Page with full control and accept every permission, and check the account status in Facebook. Look at the Page first, because Facebook sometimes publishes a video even when the tool shows an error."
+  - q: "Why are my scheduled posts not posting with music?"
+    a: "Scheduling tools can't add songs from Instagram's own library, so the post either goes out without the song or comes to your phone as a reminder to finish by hand. Put music you have the rights to in the video file before you schedule it. If you need the in-app song, post that one from the app."
+  - q: "Why did my scheduled post disappear?"
+    a: "Check your profile first, because a post leaves the scheduled list once it's published. If it isn't there, look in your drafts, and look in the same app or tool you scheduled it from, signed in to the same account. If you still can't find it, ask whether someone on your team moved or deleted it before you schedule it again."
   - q: "Why does my post still say Scheduled after the time has passed?"
     a: "The tool either hasn't sent it yet or never heard back from the platform. Wait 15 minutes, look on the platform itself, then refresh the tool. If the video isn't there, cancel the stuck copy before you post by hand, because a stuck post can still go out later."
-  - q: "Why is my scheduled YouTube Short still private?"
-    a: "A scheduled YouTube video stays private until its publish time, so check the time and time zone first. If the channel has a Community Guidelines strike, YouTube keeps scheduled videos private for the penalty period, and you have to schedule them again when it ends."
   - q: "Will my video post twice if I retry it?"
     a: "It can. A tool can show an error even though the platform accepted the video, for example when the platform's reply gets lost. Look on the platform first, and retry only the platform where the video is missing."
-  - q: "How long should I wait before I repost a failed video?"
-    a: "Give Instagram, Facebook and YouTube about 15 minutes. Give TikTok an hour if your tool says the video was sent, because it can still be in TikTok's review. If it's still missing after that, ask the tool's support before you upload it again. If the message names a daily limit, wait 24 hours."
-  - q: "Should I delete a failed scheduled post and start over?"
-    a: "Not until you've copied the error message and checked the platform. Then retry the same post if your tool allows it, since that keeps the caption and settings. Start over only when the file itself has to change."
 coverImage: "/assets/blog-featured-scheduled-posts-not-posting.jpg?v=fae0c265"
 ---
 
-If your scheduled posts are not posting to TikTok, Instagram, YouTube or Facebook, look for the video on the platform before you touch anything. Then read the error message, fix that one cause, and retry only the platform that's missing. The check takes a few minutes, and so do most fixes. A daily limit means waiting 24 hours.
+If your scheduled posts are not posting on Instagram, TikTok, Facebook or YouTube, look for the video on the platform before you touch anything. Then read the error message, fix that one cause, and retry only the platform that's missing. The check takes a few minutes, and so do most fixes. A daily limit means waiting 24 hours.
 
 We make Profaily, a video publishing tool, so we have a stake in this topic. The steps below work with any scheduler, including the platforms' own.
 
@@ -101,7 +103,7 @@ Reconnecting solved it for [one person whose videos stayed on "scheduled"](https
 
 ## Step 3: Match the message to a fix {#step-3}
 
-Nearly every message falls into one of seven groups, and the group tells you whether a retry will help. The wording changes from tool to tool, so look for the closest match.
+Nearly every message falls into one of eight groups, and the group tells you whether a retry will help. The wording changes from tool to tool, so look for the closest match.
 
 | What the message says | What happened | What to do |
 |---|---|---|
@@ -111,12 +113,14 @@ Nearly every message falls into one of seven groups, and the group tells you whe
 | Server error, timeout, try again later | A temporary problem | Check the platform again, wait a few minutes, then retry once |
 | Daily limit, too many posts | The account or your tool hit a cap | Wait 24 hours. On TikTok, you can also post from the app |
 | Can only post to private accounts | TikTok hasn't approved your tool for public posts | Post from the TikTok app, and ask the tool's support |
+| Reminder sent, finish in the app, music not supported | The tool can't publish this one by itself, often because of music or tags | Open the notification on your phone and post it there, or take the music off and schedule it again |
 | Spam, restricted, banned, confirm your identity | The platform stopped the account or the video | Don't retry. Open the app and follow what it asks |
 
 A few of these have details worth knowing. We read the platforms' pages on December 17, 2026.
 
 - **TikTok spam messages.** TikTok's docs tell tools [not to retry](https://developers.tiktok.com/doc/content-posting-api-reference-get-video-status) a video it judged risky. If the message is about too many posts through a tool in 24 hours, they suggest posting from the TikTok app.
 - **Instagram captions.** The [limits for tools](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/error-codes) are 2,200 characters, 30 hashtags and 20 @mentions.
+- **Instagram music and account type.** Buffer's help page says Instagram doesn't let tools [publish posts or Stories with its music automatically](https://support.buffer.com/article/659-why-arent-my-instagram-posts-sending-automatically), and that automatic posting needs a Business or Creator account. Those posts come to your phone as a reminder instead.
 - **Instagram restrictions.** Sign in to the Instagram app and complete the action it asks for. Nothing you change in the scheduler will help until that's done.
 - **YouTube strikes.** A first strike blocks uploads for a week, and [scheduled videos go private](https://support.google.com/youtube/answer/2802032?hl=en) for that time. You have to schedule them again yourself.
 - **YouTube's daily limit.** It [counts uploads from every device and tool](https://support.google.com/youtube/answer/10383400?hl=en) together. You can upload again after 24 hours.
@@ -215,33 +219,33 @@ It has a column for each thing you check above: where you looked, the exact mess
 
 ## Frequently asked questions {#faq}
 
-### Why are my scheduled TikTok posts not posting?
+### Why are my scheduled posts not posting on Instagram?
+
+Common causes are a lost connection between Instagram and your scheduling tool, a file or caption Instagram refused, and an account that isn't Business or Creator. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is.
+
+### Why is my scheduled TikTok post not posting?
 
 Common causes are a lost connection between TikTok and your scheduling tool, a file or caption TikTok refused, or a daily posting cap. It may also be waiting for you: some tools send the video to your TikTok inbox, and you have to finish the post in the app. Check your inbox, drafts and private videos before you upload it again.
 
-### Why are my scheduled Instagram Reels not posting?
+### Why are my scheduled posts not posting on Facebook?
 
-Common causes are a lost connection between Instagram and your tool, or a file or caption Instagram refused. Instagram also stops posts from a restricted account until you open the app and finish what it asks for. The exact message in your scheduler tells you which one it is.
+Two common causes are a tool that lost its permission to post to the Page, and Facebook asking the Page owner to confirm their identity. Reconnect the Page with full control and accept every permission, and check the account status in Facebook. Look at the Page first, because Facebook sometimes publishes a video even when the tool shows an error.
+
+### Why are my scheduled posts not posting with music?
+
+Scheduling tools can't add songs from Instagram's own library, so the post either goes out without the song or comes to your phone as a reminder to finish by hand. Put music you have the rights to in the video file before you schedule it. If you need the in-app song, post that one from the app.
+
+### Why did my scheduled post disappear?
+
+Check your profile first, because a post leaves the scheduled list once it's published. If it isn't there, look in your drafts, and look in the same app or tool you scheduled it from, signed in to the same account. If you still can't find it, ask whether someone on your team moved or deleted it before you schedule it again.
 
 ### Why does my post still say Scheduled after the time has passed?
 
 The tool either hasn't sent it yet or never heard back from the platform. Wait 15 minutes, look on the platform itself, then refresh the tool. If the video isn't there, cancel the stuck copy before you post by hand, because a stuck post can still go out later.
 
-### Why is my scheduled YouTube Short still private?
-
-A scheduled YouTube video stays private until its publish time, so check the time and time zone first. If the channel has a Community Guidelines strike, YouTube keeps scheduled videos private for the penalty period, and you have to schedule them again when it ends.
-
 ### Will my video post twice if I retry it?
 
 It can. A tool can show an error even though the platform accepted the video, for example when the platform's reply gets lost. Look on the platform first, and retry only the platform where the video is missing.
-
-### How long should I wait before I repost a failed video?
-
-Give Instagram, Facebook and YouTube about 15 minutes. Give TikTok an hour if your tool says the video was sent, because it can still be in TikTok's review. If it's still missing after that, ask the tool's support before you upload it again. If the message names a daily limit, wait 24 hours.
-
-### Should I delete a failed scheduled post and start over?
-
-Not until you've copied the error message and checked the platform. Then retry the same post if your tool allows it, since that keeps the caption and settings. Start over only when the file itself has to change.
 
 ## Related guides
 
