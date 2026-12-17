@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Hootsuite, checklist layout. Hootsuite facts were checked on help.hootsuite.com and
- * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov and 17 Dec 2026 (Social OS / Perch, calendar, recommended times, AutoSchedule, drafts,
+ * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov and 17 Dec 2026 (Social OS / Perch, calendar, recommended times, drafts,
  * Bulk Composer, TikTok, Instagram, YouTube, video requirements, post failures, approvals, permissions, MCP).
  * Rows Hootsuite's docs don't cover stay empty and render as a cross.
  */

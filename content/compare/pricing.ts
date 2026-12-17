@@ -74,7 +74,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
     team: { name: "Pro", usd: 79, brands: "Not stated", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Free plan, 10 posts" },
   },
   "hootsuite-alternative": {
-    solo: { name: "Essentials", usd: 69, basis: "per user, billed yearly", brands: "Not stated", channels: "5", people: "Just you", posts: "Unlimited" },
+    solo: { name: "Essentials", usd: 69, basis: "billed yearly", brands: "Not stated", channels: "5", people: "Just you", posts: "Unlimited" },
     team: { name: "Advanced", usd: 399, basis: "per user, billed yearly", brands: "Not stated", channels: "Unlimited", people: "Paid per seat", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
   },
   "publer-alternative": {

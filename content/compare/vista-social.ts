@@ -60,7 +60,7 @@ export const vistaSocial: ChecklistComparison = {
     ready: { mark: "partial", text: "Checks drafts made through its MCP" },
     fix: { mark: "partial", text: "Automatic video processing for Instagram and Facebook" },
     status: { mark: "yes", text: "Failed in the calendar, with the platform's error" },
-    email: { mark: "partial", text: "Post failure notification you can turn on" },
+    email: { mark: "partial", text: "Post failure notification" },
     retry: { mark: "partial", text: "Duplicate the failed post and schedule again" },
     team: { mark: "yes", text: "Users on every plan" },
     roles: { mark: "yes", text: "Admin, Profile Group Admin and Restricted user" },
