@@ -17,6 +17,7 @@ export const ROUTES: { route: string; file: string }[] = [
   ["/compare/plann-alternative", "compare/plann-alternative/index.html"],
   ["/compare/planoly-alternative", "compare/planoly-alternative/index.html"],
   ["/compare/publer-alternative", "compare/publer-alternative/index.html"],
+  ["/compare/quso-ai-alternative", "compare/quso-ai-alternative/index.html"],
   ["/compare/sked-social-alternative", "compare/sked-social-alternative/index.html"],
   ["/compare/vista-social-alternative", "compare/vista-social-alternative/index.html"],
   ["/contact", "contact.html"],
