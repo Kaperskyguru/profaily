@@ -85,3 +85,21 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 
 ## Re-check attempt, December 16, 2026 (not done: checked date left at November 21)
 - The scheduled run was refused permission to open the pricing, new-feature and help pages, and the changelog at suggestions.vistasocial.com only renders with JavaScript. Nothing was re-read, so nothing on the page changed. Vista Social stays first in line for the next audit.
+
+## Re-check, December 17, 2026 (full)
+Pages were read live or as stored copies from Dec 14 to 17 unless noted.
+- TikTok: auto-post or "reminder notification"; up to 5 comments, duet and stitch toggles. (/hc/en-us/articles/4419165964827)
+- YouTube: "Video title" field; Shorts vertical and under 180 seconds; single video posts; no images or carousels, so the ytImages cross holds. (/hc/en-us/articles/4475062292763)
+- Instagram: "Reels (direct publishing, no notifications, no workarounds, no hacks)"; carousels. Image limits conflict (20 vs 10); don't quote one. (/hc/en-us/articles/4430358197275)
+- Facebook: reels, videos, images; carousels on Pages. (/hc/en-us/articles/4430269950619)
+- Captions edited per network; each profile on the same network gets a tab. (/hc/en-us/articles/13931658357531)
+- Custom fields: "Add the variable once, and each profile publishes its own value." (/hc/en-us/articles/14439524021531)
+- Queues: "a weekly set of time slots for a social profile"; "Queue available" takes the next open slot. (/hc/en-us/articles/4411057807643)
+- Bulk: CSV up to 100 posts; import media from computer, Dropbox, Google Drive or OneDrive; "Each file becomes a post." (/hc/en-us/articles/4411200242203)
+- Calendar filters: status, users, tags, content, queue and more; statuses include Draft and Failed. Labels are now called tags. Month, week and day views come only from a 2022 post, so the cell no longer names them. (/hc/en-us/articles/5053579225243)
+- Failed posts: "The error TikTok sent back shows on the post"; recovery is still "Duplicate post". (/hc/en-us/articles/39618661768987; 14548254932891)
+- "Post failure notification" can be turned on or off; no page read today says it is emailed. Their blog says video processing is on by default for X, Instagram and Facebook. (/hc/en-us/articles/36197454821403; /insights/scheduled-social-media-posts-fail-to-publish/, Aug 14)
+- Roles: Admin, Profile Group Admin, Restricted user, plus Contributor on publishing. (/hc/en-us/articles/4409604728219)
+- Approvals: single-step on Professional, multi-step on Advanced and up. (/hc/en-us/articles/46431598676251; /insights/vista-social-vs-hootsuite/, Oct 2026)
+- MCP: "available on all Vista Social plans"; "checks character limits, missing media, and formatting issues before anything publishes". (/hc/en-us/articles/40393513382043)
+- Prices: Professional $99, 15 profiles, 2 users; Advanced $199, 30 / 3; Scale $449, 70 / 4; "unlimited scheduling"; 14 days, no card. (/insights/vista-social-vs-later, updated Sep 7; profile and user counts also in /hc/en-us/articles/16791787436059, stored copy Dec 16)

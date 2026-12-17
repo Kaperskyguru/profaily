@@ -43,3 +43,23 @@
 - A specific YouTube Shorts length (Hootsuite's own pages disagree: 1 minute vs 3 minutes).
 - Perch MCP publishes posts, or that Vigil checks media against platform rules.
 - Hootsuite cannot post images to YouTube (YouTube posts take 1 to 10 images since 16 Nov 2026); only say it has no images-to-video option.
+
+## Re-check, December 17, 2026 (full)
+Help pages read on help.hootsuite.com; some came back as stored copies, dates noted.
+- New plan: Essentials, "$69 per month" billed yearly ("From US$69/month, billed annually"); 5 social accounts; 1 user seat; unlimited posts; Bulk Composer up to 350 posts; no approval workflows; MCP connectors included. (hootsuite.com/plans, stored copy Dec 17; hootsuite.com/plans/essentials, stored copy Dec 16)
+- Standard $99, Professional $199, Advanced $399, all per user a month billed yearly, unchanged. Approvals still start at Advanced. MCP connectors are listed on every plan. Monthly-billing prices still aren't published. 14-day trial. (hootsuite.com/plans)
+- Price table: Essentials is now the solo column (was Standard); Advanced stays the team column, the cheapest with approvals. Standard is the cheapest with extra seats ("Purchase as many user seats as you need").
+- Calendar: list, week and month views; "reschedule, edit, or delete scheduled content". Drag isn't stated on the pages read, so the cell no longer says it. (/s/article/manage-content-calendar, updated Jul 31, stored copy Oct 9)
+- Recommended times show as slots in the calendar, "up to three time slots per week". AutoSchedule isn't mentioned on the page, so the cell no longer names it. (/s/article/recommended-times, updated Jun 20, stored copy Oct 7)
+- Failed posts: "a red bar" in Planner, "the publishing error and recommendations", an email, then Edit and "either reschedule or publish". No option to resend only the failed account. The retry cell now says this (it leaned on a 2020 post). (Troubleshoot a post failure, updated Dec 3)
+- YouTube video is still a separate form with a title field; YouTube posts take 1 to 10 images; no images-to-video. Shorts length still conflicts between pages (1 minute vs under 3). (/s/article/publish-yt, updated Nov 26; Video file requirements, updated Aug 28)
+- "Hootsuite takes care of file size compression, video width, height, and bit rate for you in video processing." TikTok 23 to 60 fps, 3 sec to 10 min. (Video file requirements)
+- Per-network tabs, no caption variables. (Create and publish posts, updated Nov 24)
+- Instagram: "Publish directly" for Business profiles only; up to 10 images; a single video publishes as a reel. (Create an Instagram post, story, or reel, updated Nov 24)
+- Bulk Composer: 350 posts; X, Facebook Pages, LinkedIn, TikTok, Instagram Business; YouTube not mentioned. (/s/article/bulk-schedule, updated Nov 24)
+- Facebook: posts, stories, reels; "You'll be alerted if there are any issues". (/s/article/create-fb, updated Nov 24)
+- Drafts unlimited. (/s/article/drafts, updated Nov 24)
+- Approvals: Advanced, Business, Enterprise; permission levels at organization, team and social account. (Approve content before it goes live, updated Nov 24)
+- Perch MCP: "can't publish or schedule posts"; "one draft per instruction". (/s/article/perch-mcp-connector, updated Dec 7)
+- MCP cell moved from yes to partial: the connector saves drafts and can't schedule. Still a tick.
+- whats-new since Nov 25: nothing new. (hootsuite.com/whats-new, stored copy Dec 17)
