@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Hootsuite, checklist layout. Hootsuite facts were checked on help.hootsuite.com and
- * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov 2026 (Social OS / Perch, calendar, recommended times, AutoSchedule, drafts,
+ * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov and 17 Dec 2026 (Social OS / Perch, calendar, recommended times, AutoSchedule, drafts,
  * Bulk Composer, TikTok, Instagram, YouTube, video requirements, post failures, approvals, permissions, MCP).
  * Rows Hootsuite's docs don't cover stay empty and render as a cross.
  */
@@ -15,7 +15,7 @@ export const hootsuite: ChecklistComparison = {
     description:
       "Profaily vs Hootsuite for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "November 25, 2026",
+  checked: "December 17, 2026",
   hero: {
     lede:
       "Hootsuite is built for social teams running every network, with an inbox, listening and ads beside the calendar. Profaily is the video-first scheduler, built for the teams that make short video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
@@ -40,25 +40,25 @@ export const hootsuite: ChecklistComparison = {
     ],
   },
   cells: {
-    calendar: { mark: "yes", text: "Content calendar, drag to reschedule" },
+    calendar: { mark: "yes", text: "Week and month calendar; reschedule from it" },
     scheduling: { mark: "yes", text: "Pick a time, or a recommended time" },
-    queue: { mark: "partial", text: "AutoSchedule on mobile; recommended times on web" },
+    queue: { mark: "partial", text: "Recommended times shown as slots in the calendar" },
     drafts: { mark: "yes", text: "Unlimited drafts, plus tags on higher plans" },
     import: { mark: "yes", text: "Bulk Composer: a CSV of up to 350 posts, media added per post" },
     tiktok: { mark: "yes", text: "Direct, or a mobile notification" },
     instagram: { mark: "yes", text: "Direct for Business profiles, or a mobile notification" },
     youtube: { mark: "yes", text: "Shorts and longer videos, from a separate YouTube video form" },
-    // Facebook: help.hootsuite.com/s/article/create-fb (checked 2026-11-20)
+    // Facebook: help.hootsuite.com/s/article/create-fb (checked 2026-12-17)
     facebook: { mark: "yes", text: "Posts, stories and reels" },
     captions: { mark: "yes", text: "A tab per network to customize" },
     ytTitle: { mark: "yes", text: "A title field" },
     images: { mark: "yes", text: "Up to 10 images in an Instagram post" },
     ready: { mark: "partial", text: "Composer flags media that breaks a network's rules" },
     fix: { mark: "partial", text: "Adjusts file size, dimensions and bit rate for you" },
-    status: { mark: "yes", text: "Failed posts marked red, with the error" },
+    status: { mark: "yes", text: "Failed posts marked in the calendar, with the error" },
     email: { mark: "yes", text: "Email when a scheduled post fails" },
-    retry: { mark: "partial", text: "Shows which accounts failed, to fix and resend" },
-    team: { mark: "yes", text: "Seats on every plan" },
+    retry: { mark: "partial", text: "Edit the failed post, then reschedule or publish" },
+    team: { mark: "yes", text: "Extra seats from the Standard plan up" },
     roles: { mark: "yes", text: "Organization, team and social account permissions" },
     approvals: { mark: "yes", text: "On Advanced and Enterprise plans" },
     brandAccess: { mark: "yes", text: "Per social account" },
