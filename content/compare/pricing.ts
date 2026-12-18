@@ -91,7 +91,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "sked-social-alternative": {
     solo: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited" },
-    team: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited", approvals: "Post statuses; approvals add-on", trial: "14 days" },
+    team: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited", approvals: "2 fixed post statuses; approvals on Accelerate", trial: "14 days" },
   },
   "planoly-alternative": {
     solo: { name: "Starter", usd: 29, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
