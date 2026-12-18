@@ -11,6 +11,8 @@ export type PostContent = {
   href: string;
   category: string;
   title: string;
+  /** Search and share title (<title>, og:title), with {year} filled in. Falls back to `title`. */
+  seoTitle?: string;
   description: string;
   readTime: string;
   datePublished: string;

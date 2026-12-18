@@ -16,7 +16,7 @@ import { channels } from "@/content/channels";
 /** A comparison page lives under /compare, every other article under /blog. */
 export const isComparison = (post: PostContent) => post.href.startsWith("/compare/");
 
-export const articleTitle = (post: PostContent) => `${post.title} | ${isComparison(post) ? "Profaily" : "Profaily Blog"}`;
+export const articleTitle = (post: PostContent) => `${post.seoTitle ?? post.title} | ${isComparison(post) ? "Profaily" : "Profaily Blog"}`;
 
 /** The post's cover, made by `yarn cover <slug>` (see scripts/cover.ts). */
 export const postCover = (post: PostContent) => post.coverImage;

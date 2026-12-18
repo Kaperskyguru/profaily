@@ -1,6 +1,7 @@
 ---
 category: "Publishing"
 title: "How to Post Images to YouTube: Posts, Shorts and the API"
+seoTitle: "How to Post Images to YouTube in {year}: Posts, Shorts and the API"
 description: "YouTube's API for image posts is still a pilot. Post images to YouTube today as a post in YouTube or as a video made from them."
 datePublished: "2026-11-24"
 author: "Solomon Eseme"

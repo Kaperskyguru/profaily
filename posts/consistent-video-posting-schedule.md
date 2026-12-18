@@ -1,6 +1,7 @@
 ---
 category: "Publishing"
 title: "How to Build a Consistent Video Posting Schedule"
+seoTitle: "How to Build a Consistent Video Posting Schedule in {year}"
 description: "A consistent video posting schedule you can keep: pick a pace, plan four weeks, batch your filming and schedule TikTok, Reels, Shorts and Facebook ahead."
 datePublished: "2026-12-03"
 author: "Solomon Eseme"

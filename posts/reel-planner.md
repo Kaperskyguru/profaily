@@ -1,6 +1,7 @@
 ---
 category: "Publishing"
 title: "Reel Planner: How to Plan a Month of Instagram Reels (Free Template)"
+seoTitle: "Reel Planner {year}: How to Plan a Month of Instagram Reels (Free Template)"
 description: "A free Reel planner template and a six-step way to plan a month of Instagram Reels for a business, from ideas and hooks to filming, approval and posting."
 datePublished: "2026-12-15"
 author: "Solomon Eseme"

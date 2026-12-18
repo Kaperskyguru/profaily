@@ -2,6 +2,7 @@
 slug: "post-to-tiktok-reels-shorts-at-the-same-time"
 category: "Publishing"
 title: "How to Post to TikTok, Reels and Shorts at the Same Time"
+seoTitle: "How to Post to TikTok, Reels and Shorts at the Same Time ({year})"
 description: "Can you post one video to TikTok, Reels and Shorts at the same time without losing reach? The platforms' own rules, data from 3.3M videos, and a workflow."
 readTime: "12 min read"
 datePublished: "2026-11-06"

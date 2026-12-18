@@ -12,6 +12,9 @@ import type { PostContent } from "./types";
  *
  * You write only what a person has to write. Frontmatter:
  *   title          required. Article h1 (<title> appends " | Profaily Blog"); also the index card heading
+ *   seoTitle       optional. Used only for search and sharing (<title>, og:title); the page keeps `title`.
+ *                  "{year}" in it becomes the year the site is built in, so evergreen guides show the current
+ *                  year in search results every January without anyone editing them.
  *   description    required. Lede, meta description, og:description and index card blurb
  *   category       required. One of the topics in ./categories.ts, written exactly. Breadcrumb, meta row, card
  *                  badge; its lower-case form is the blog filter value
@@ -62,6 +65,9 @@ export class PostError extends Error {
     this.name = "PostError";
   }
 }
+
+/** "{year}" in a title is replaced with the year the site is built in. Every deploy rebuilds, so it rolls over on its own. */
+export const withYear = (s: string): string => s.replace(/\{year\}/g, String(new Date().getFullYear()));
 
 const text = (file: string, data: Record<string, unknown>, key: string): string => {
   const v = data[key];
@@ -159,6 +165,7 @@ export function loadPost(slug: string): PostContent {
     href: hrefOf(file, slug, data.url),
     category,
     title: text(file, data, "title"),
+    seoTitle: data.seoTitle === undefined ? undefined : withYear(text(file, data, "seoTitle")),
     description: text(file, data, "description"),
     readTime: readTime(body),
     datePublished,
