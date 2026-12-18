@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Sked Social, checklist layout. Sked cells come from Sked's own help center, feature and integration
- * pages, blog and pricing page (research notes in research/compare/sked-social.md, checked 26 Nov 2026). A feature
+ * pages, blog and pricing page (research notes in research/compare/sked-social.md, checked 26 Nov 2026, re-checked 18 Dec 2026). A feature
  * its docs don't show is left out and renders as a cross.
  */
 export const skedSocial: ChecklistComparison = {
@@ -14,7 +14,7 @@ export const skedSocial: ChecklistComparison = {
     description:
       "Profaily vs Sked Social for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "November 26, 2026",
+  checked: "December 18, 2026",
   hero: {
     lede:
       "Sked Social is a social workspace for agencies and brands with many accounts. It has client approvals, an inbox and reports next to auto-publishing on nine networks. Profaily is the video-first scheduler for video marketing teams. Each video is uploaded once and marked Ready for TikTok, Reels and Shorts, or told what to fix, before you schedule.",
@@ -44,14 +44,14 @@ export const skedSocial: ChecklistComparison = {
     scheduling: { mark: "yes", text: "Pick a time, or Queue post to the next slot" },
     queue: { mark: "yes", text: "Weekly time slots for each account" },
     drafts: { mark: "yes", text: "Drafts and labels" },
-    import: { mark: "partial", text: "Bulk create; Drive and Dropbox sync on Accelerate" },
-    // TikTok: skedsocial.com/integrations/tiktok-scheduler (checked 2026-11-26)
+    import: { mark: "partial", text: "Bulk create; Drive and Dropbox folder sync" },
+    // TikTok: skedsocial.com/integrations/tiktok-scheduler (checked 2026-12-18)
     tiktok: { mark: "yes", text: "Auto-published, no phone reminder" },
-    // Instagram: skedsocial.com/integrations/instagram-scheduler (checked 2026-11-26)
+    // Instagram: skedsocial.com/integrations/instagram-scheduler (checked 2026-12-18)
     instagram: { mark: "yes", text: "Reels auto-published" },
-    // YouTube: skedsocial.com/integrations/youtube (checked 2026-11-26)
+    // YouTube: skedsocial.com/integrations/youtube (checked 2026-12-18)
     youtube: { mark: "yes", text: "Shorts and longer videos" },
-    // Facebook: skedsocial.com/integrations/facebook-scheduler (checked 2026-11-26)
+    // Facebook: skedsocial.com/integrations/facebook-scheduler (checked 2026-12-18)
     facebook: { mark: "yes", text: "Pages: Reels, videos and Stories" },
     captions: { mark: "yes", text: "Customize the post for each platform" },
     ytTitle: { mark: "yes", text: "Title, category, description and tags" },
@@ -64,7 +64,7 @@ export const skedSocial: ChecklistComparison = {
     retry: { mark: "partial", text: "Post again on just the failed post" },
     team: { mark: "yes", text: "Users on every plan" },
     roles: { mark: "yes", text: "Role-based access, on Accelerate" },
-    approvals: { mark: "yes", text: "Internal and client approvals by link" },
+    approvals: { mark: "yes", text: "Internal and client approvals, on Accelerate" },
     brandAccess: { mark: "yes", text: "Per social profile" },
     mcp: { mark: "yes", text: "Sked Social MCP; scheduling needs an add-on" },
     campaigns: { mark: "partial", text: "Its MCP drafts and schedules posts" },

@@ -52,3 +52,11 @@
   .pg-pricing .compare thead th.plan-col .btn { padding: 8px 10px; font-size: 13px; white-space: normal; }
   .pg-pricing .faq { padding-block: 72px; }
 }
+
+/* Enterprise: plan cells carry one or two short lines, and the four-step row reads as a sequence. */
+.pg-pricing .compare td .ent-line { display: block; font-size: 14.5px; line-height: 1.45; }
+.pg-pricing .compare td .ent-line + .ent-line { margin-top: 6px; }
+@media (min-width: 1021px) { .pg-pricing ol.steps.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pg-pricing .grid-4 { margin-top: 40px; }
+.pg-pricing .compare table.ent-table { min-width: 860px; }
+.pg-pricing .compare table.ent-table tbody th { width: 17%; }

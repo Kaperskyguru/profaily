@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1389.96;
-export const RATE_DATE = "8 December 2026";
+export const NGN_PER_USD = 1398.68;
+export const RATE_DATE = "15 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -74,7 +74,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
     team: { name: "Pro", usd: 79, brands: "Not stated", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Free plan, 10 posts" },
   },
   "hootsuite-alternative": {
-    solo: { name: "Standard", usd: 99, basis: "per user, billed yearly", brands: "Not stated", channels: "10", people: "Paid per seat", posts: "Unlimited" },
+    solo: { name: "Essentials", usd: 69, basis: "billed yearly", brands: "Not stated", channels: "5", people: "Just you", posts: "Unlimited" },
     team: { name: "Advanced", usd: 399, basis: "per user, billed yearly", brands: "Not stated", channels: "Unlimited", people: "Paid per seat", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
   },
   "publer-alternative": {
@@ -86,12 +86,12 @@ export const rivalPricing: Record<string, RivalPricing> = {
     team: { name: "Professional", usd: 99, brands: "Not stated", channels: "15 profiles", people: "2", posts: "Unlimited", approvals: "Single-step", trial: "14 days" },
   },
   "pallyy-alternative": {
-    solo: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited" },
-    team: { name: "Pro", usd: 25, basis: "per social set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited", approvals: "Clients approve by link", trial: "14 days" },
+    solo: { name: "Pro", usd: 25, basis: "1 social set, $10 per extra set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited" },
+    team: { name: "Pro", usd: 25, basis: "1 social set, $10 per extra set", brands: "1 social set", channels: "11 accounts", people: "Just you", posts: "Unlimited", approvals: "Clients approve by link", trial: "14 days" },
   },
   "sked-social-alternative": {
     solo: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited" },
-    team: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited", approvals: "Post statuses; approvals add-on", trial: "14 days" },
+    team: { name: "Grow", usd: 69, basis: "6 profiles included", brands: "Not stated", channels: "6 profiles", people: "3", posts: "Unlimited", approvals: "2 fixed post statuses; approvals on Accelerate", trial: "14 days" },
   },
   "planoly-alternative": {
     solo: { name: "Starter", usd: 29, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
@@ -104,6 +104,14 @@ export const rivalPricing: Record<string, RivalPricing> = {
   "blotato-alternative": {
     solo: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time" },
     team: { name: "Solo", usd: 29, brands: "Not stated", channels: "5 accounts", people: "Just you", posts: "200 scheduled at a time", approvals: "No", trial: "7 days" },
+  },
+  "opusclip-alternative": {
+    solo: { name: "Starter", usd: 15, basis: "posts only, scheduling is on Pro", brands: "1 brand kit", channels: "1 each on TikTok, Instagram and YouTube", people: "Just you", posts: "Not stated" },
+    team: { name: "Pro", usd: 29, brands: "2 brand kits", channels: "6, or 12 with an add-on", people: "2, up to 4 with a second pack", posts: "Not stated", approvals: "Not stated", trial: "Yes, length not stated" },
+  },
+  "quso-ai-alternative": {
+    solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
+    team: { name: "Growth", usd: 49, basis: "extra seats cost more", brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Paid per extra seat", posts: "100 a month", approvals: "Yes, with a paid team seat", trial: "Free plan instead" },
   },
 };
 

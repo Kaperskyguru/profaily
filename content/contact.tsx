@@ -8,7 +8,7 @@ export const contactMeta = {
 };
 
 /** The real inboxes (the app's Help menu and the privacy/terms pages use these). */
-export const SUPPORT_EMAIL = "support@useprofaily.com";
+export const SUPPORT_EMAIL = "hi@useprofaily.com";
 export const PRIVACY_EMAIL = "privacy@useprofaily.com";
 
 export const contactHero = {

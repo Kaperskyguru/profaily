@@ -12,7 +12,7 @@ import { HELP_SECTIONS, helpList, helpPages, type HelpPage } from "@/content/hel
 import { ORIGIN } from "@/lib/metadata";
 
 export const helpTitle = (page: HelpPage) => `${page.title} | Profaily Help`;
-export const SUPPORT_EMAIL = "support@useprofaily.com";
+export const SUPPORT_EMAIL = "hi@useprofaily.com";
 
 /** The "still stuck" card: one way to reach a person. */
 export function HelpContact({ subject }: { subject?: string }) {

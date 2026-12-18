@@ -1,0 +1,6 @@
+platform,account,owner_name,owner_email,recovery_phone_held_by,two_step_on,person_with_access,their_job,access_route,access_level,invite_sent,test_video_posted,review_date,access_removed_on
+Instagram,@yourbusiness,Emma (owner),owner@example.com,Emma,Yes,James (freelancer),Posts Reels,Meta business portfolio,Partial access: Content,2027-01-04,2027-01-05,2027-04-01,
+Facebook,Your Business Page,Emma (owner),owner@example.com,Emma,Yes,James (freelancer),Posts Reels,Page access,Task access: Content,2027-01-04,2027-01-05,2027-04-01,
+TikTok,@yourbusiness,Emma (owner),owner@example.com,Emma,Yes,James (freelancer),Posts videos,TikTok Business Center,Standard member + publish to profile,2027-01-04,2027-01-05,2027-04-01,
+YouTube,Your Business channel,Emma (owner),owner@example.com,Emma,Yes,James (freelancer),Uploads Shorts,Channel permissions,Editor (Limited),2027-01-04,2027-01-05,2027-04-01,
+Scheduling tool,Your workspace,Emma (owner),owner@example.com,Emma,Yes,Sofia (assistant),Prepares videos and captions,Tool's team invite,Can't publish without approval,2027-01-04,2027-01-05,2027-04-01,

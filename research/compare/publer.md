@@ -115,3 +115,15 @@
 - team column: Professional includes "Team collaboration with additional members" and is cheaper; Business is the cheapest plan with roles and approval workflows. The Pallyy rule picked the cheaper of the two.
 - fix, ytImages: re-searched, crosses stand. variables: second-pass reviewer found mention shortcodes; now partial.
 - Prices: the help center's "starts at" figures match; the 3-account totals come from the /plans script's built-in rates, not a rendered page.
+
+## Partial re-check (December 18, 2026)
+Not a full re-check: the Instagram Reels, YouTube Shorts and Instagram carousel help articles and /roadmap returned permission errors, and /plans renders prices by script, so the 3-account totals could not be re-read. `checked` stays at November 26, 2026. Nothing re-read contradicts a cell or the price entry.
+- Plans (help 15h4yqh and 1sge3f7, both updated 15/09/2026): Professional "starts at $5/month", Business "starts at $10/month", 1 account each; Professional 7-day trial, Business 14-day trial; Professional has "Team collaboration with additional members"; approval workflows listed under Business. Yearly: "20% discount" (help) vs "2 months free" (/plans).
+- Failed posts (1fp2zfb, 28/09/2026): only the failed account's post is marked Failed, reason on hover; recovery by Reuse. Reschedule or Auto Reschedule works on "failed and scheduled posts" (mypcso, 28/09/2026). Grouped posts (rit3sp, 29/09/2026): "If one post fails, it does not prevent the posts for the other social accounts from being published"; select one account's post to manage it alone. No Retry button. retry stays partial.
+- Failure emails (acjw20, 29/06/2026): every failure, at most hourly, daily digest, or none; creator only.
+- MCP (14orlq0, 15/10/2026): Business and Enterprise; list accounts and workspaces, drafts, create drafts, schedule posts. Blog /blog/publer-mcp/ (modified 2026-12-10) still says "Plan campaigns" and "available to all Business plan users".
+- Roles (ior42l, 27/09/2026): Owner, Admin, Editor, Client. Approvals (b7q7ae, 29/07/2026) unchanged. Assigned accounts only (14o8w8h, 26/09/2026).
+- Calendar (1rvu00u, 29/09/2026), scheduling methods (15atdj7, 02/11/2026), AutoSchedule (jj58si), drafts with labels (1h1g1o0, 21/12/2025), CSV up to 500 posts with video URLs (18qhxcq, 22/09/2025), Customize Post and issue notices (1cgw0wg), mention shortcodes per network (85fi6t): all unchanged.
+- Post types (1687rte): TikTok account limits still synced "before allowing" scheduling; YouTube up to 12 hours, Shorts up to 3 minutes; Facebook Reels and videos. Encoding (1el9mxm): re-encodes only for API compatibility. TikTok (1gloujj): direct posting or reminders, settings chosen per video, no defaults.
+- /plans integrations: 13 networks; YouTube "long-form videos and shorts"; Instagram "feeds, reels, and stories"; import media from Google Drive, Dropbox, OneDrive. Banner: "Schedule IG Reels With Trending Audio" (blog, Dec 8, 2026; not opened).
+- No new feature found for compression or conversion, per-platform checks, caption variables, images-to-video or retry.

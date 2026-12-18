@@ -3,11 +3,13 @@ import { buffer } from "./buffer";
 import { hootsuite } from "./hootsuite";
 import { later } from "./later";
 import { metricool } from "./metricool";
+import { opusclip } from "./opusclip";
 import { pallyy } from "./pallyy";
 import { plann } from "./plann";
 import { planoly } from "./planoly";
 import { postiz } from "./postiz";
 import { publer } from "./publer";
+import { quso } from "./quso";
 import { repurpose } from "./repurpose";
 import { skedSocial } from "./sked-social";
 import { vistaSocial } from "./vista-social";
@@ -18,7 +20,7 @@ export type { AnyComparison, Cell, ChecklistComparison, Mark } from "./types";
 export { featureCount, featureGroups } from "./checklist";
 
 /** Every comparison page, in the order the /compare hub lists them. Add a rival: write its file, add it here. */
-export const comparisonList: AnyComparison[] = [metricool, buffer, postiz, repurpose, later, hootsuite, publer, vistaSocial, pallyy, skedSocial, planoly, plann, blotato];
+export const comparisonList: AnyComparison[] = [metricool, buffer, postiz, repurpose, later, hootsuite, publer, vistaSocial, pallyy, skedSocial, planoly, plann, blotato, opusclip, quso];
 
 export const comparisonsBySlug: Record<string, AnyComparison> = Object.fromEntries(comparisonList.map((c) => [c.slug, c]));
 

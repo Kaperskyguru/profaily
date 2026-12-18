@@ -4,9 +4,10 @@ import { Code, RequestSample } from "@/components/docs/Code";
 import { DocsBehavior } from "@/components/docs/DocsBehavior";
 import { Fields } from "@/components/docs/Fields";
 import { OgUrl } from "@/components/ui/OgUrl";
+import { platformEventPayload, platformEvents, platformFlow, platformGroups } from "@/content/api/platform";
 import { groups, type Endpoint } from "@/content/api/reference";
 import { developersPage as c } from "@/content/developers";
-import { API_BASE, OPENAPI_URL, describeOperation, exampleResponse } from "@/lib/api-docs";
+import { API_BASE, OPENAPI_URL, describeOperation, exampleResponse, platformExample } from "@/lib/api-docs";
 import { links } from "@/lib/links";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -22,6 +23,7 @@ const guides = [
   { id: "limits", title: "Rate limits" },
   { id: "idempotency", title: "Safe retries" },
   { id: "webhooks", title: "Webhooks" },
+  { id: "platform", title: "Platform API" },
 ];
 
 function Method({ name }: { name: string }) {
@@ -38,9 +40,9 @@ function Row({ id, children, code }: { id: string; children: ReactNode; code?: R
   );
 }
 
-function EndpointRow({ endpoint }: { endpoint: Endpoint }) {
+function EndpointRow({ endpoint, platform = false }: { endpoint: Endpoint; platform?: boolean }) {
   const [method, path] = endpoint.key.split(" ");
-  const op = describeOperation(method, path);
+  const op = describeOperation(method, path, platform);
   const id = anchor(endpoint.key);
   return (
     <Row
@@ -48,7 +50,7 @@ function EndpointRow({ endpoint }: { endpoint: Endpoint }) {
       code={
         <>
           <RequestSample request={endpoint.request} title={endpoint.title} />
-          <Code title={<>Response <span className="d-status">{op.status}</span></>} code={exampleResponse(endpoint.key)} json />
+          <Code title={<>Response <span className="d-status">{op.status}</span></>} code={platform ? platformExample(endpoint.key) : exampleResponse(endpoint.key)} json />
         </>
       }
     >
@@ -123,6 +125,22 @@ export default function Page() {
                       {/* The path stays out of the link's text: a bare site-relative path as anchor text
                           gets picked up as a URL to crawl, and these endpoints live on the API host, not
                           here, so every one of them became a 404 in Search Console. */}
+                      <a href={`#${anchor(e.key)}`}><span>{e.title}</span><Method name={method} /></a>
+                      <code className="sr-only">{path}</code>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+          {platformGroups.map((g) => (
+            <div key={g.id} data-group>
+              <p className="d-side-title"><a href={`#${g.id}`}>Platform: {g.title}</a></p>
+              <ul>
+                {g.endpoints.map((e) => {
+                  const [method, path] = e.key.split(" ");
+                  return (
+                    <li key={e.key} data-find={`platform ${g.title} ${e.title} ${e.key}`.toLowerCase()}>
                       <a href={`#${anchor(e.key)}`}><span>{e.title}</span><Method name={method} /></a>
                       <code className="sr-only">{path}</code>
                     </li>
@@ -229,6 +247,33 @@ export default function Page() {
                 <p>{g.about}</p>
               </Row>
               {g.endpoints.map((e) => <EndpointRow key={e.key} endpoint={e} />)}
+            </div>
+          ))}
+
+          <Row id="platform" code={<><Code title="From sign-up to publishing" code={platformFlow} /><Code title="channel.needs_reconnect" code={platformEventPayload} json /></>}>
+            <h2 id="platform-h">Platform API</h2>
+            <p>For companies that offer publishing inside their own product. A partner key, which Profaily creates for you, manages <em>customers</em>: your users, each with their own brands and channels. Customers never sign in to Profaily.</p>
+            <ol className="d-steps">
+              <li><b>Create a customer</b><span>One call when your user signs up. The same external_id returns the same customer.</span></li>
+              <li><b>Give them a brand</b><span>Add the Profaily-Customer header to act for one customer.</span></li>
+              <li><b>Send them to a connect link</b><span>They connect each channel on a page that carries your name and logo, then return to your site.</span></li>
+              <li><b>Publish for them</b><span>Every call in this reference accepts the header, and reaches only that customer&rsquo;s brands.</span></li>
+            </ol>
+            <p>Partner calls count against your key&rsquo;s rate limits like any other. The Platform file is <a href="/developers/openapi-platform.json">separate</a> from the public one, because only partner keys have these routes.</p>
+            <h4>Webhooks</h4>
+            <p>Your customers&rsquo; video and channel events arrive at your own endpoints, with <code>customer</code> and <code>brand_id</code> added to each payload.</p>
+            <dl className="d-pairs">
+              {[...c.webhookEvents, ...platformEvents].map((e) => <div key={e.name}><dt><code>{e.name}</code></dt><dd>{e.when}</dd></div>)}
+            </dl>
+          </Row>
+
+          {platformGroups.map((g) => (
+            <div key={g.id}>
+              <Row id={g.id}>
+                <h2 id={`${g.id}-h`}>{g.title}</h2>
+                <p>{g.about}</p>
+              </Row>
+              {g.endpoints.map((e) => <EndpointRow key={e.key} endpoint={e} platform />)}
             </div>
           ))}
 
