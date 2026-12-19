@@ -45,7 +45,7 @@ export default function Page() {
           title="Short-form video guides for business"
           lede={empty ? "New guides are on the way. Until then, see how Profaily works." : "Practical guidance for planning short-form video, publishing across channels, handling audience interest, and learning what to make next."}
           primary={null}
-          secondary={empty ? { href: "/features", label: "Explore features" } : { href: "#articles", label: "Browse the guides" }}
+          secondary={empty ? { href: "/features", label: "Explore features" } : undefined}
         />
 
         {!empty && (<>
