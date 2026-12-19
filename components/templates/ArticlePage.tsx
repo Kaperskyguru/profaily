@@ -13,6 +13,13 @@ import { ORIGIN } from "@/lib/metadata";
 import { links } from "@/lib/links";
 import { channels } from "@/content/channels";
 
+const NEXT_CUSTOMERS = [
+  { name: "FastApply", src: "/assets/customer-logos/fastapply-mark.png", cls: "flat" },
+  { name: "ApplyScout", src: "/assets/customer-logos/applyscout.svg", cls: undefined },
+  { name: "Mastering Backend", src: "/assets/customer-logos/mastering-backend.png", cls: "fill" },
+  { name: "Droomwork", src: "/assets/customer-logos/droomwork-mark.svg", cls: undefined },
+];
+
 /** A comparison page lives under /compare, every other article under /blog. */
 export const isComparison = (post: PostContent) => post.href.startsWith("/compare/");
 
@@ -107,9 +114,17 @@ export function ArticlePage({ post }: { post: PostContent }) {
             </div>
 
             <section className="ar-next" aria-labelledby="ar-next-title">
-              <h2 id="ar-next-title">{compare ? "Try it with your own videos" : "Put the workflow to work"}</h2>
-              <p>Upload one video, give each platform its own text, and see each one marked Ready before it posts.</p>
-              <a className="more-link" href={post.cta.href}>{post.cta.label} <Arrow /></a>
+              <span className="ar-next-logo"><img src="/icon-on-dark.svg" alt="Profaily" width="38" height="38" /></span>
+              <h2 id="ar-next-title">Upload, schedule, publish your next videos with Profaily, or let your AI agent do it.</h2>
+              <a className="btn btn-mint" href={links.register}>Try Profaily free <Arrow /></a>
+              <div className="ar-next-proof">
+                <span>Join other businesses</span>
+                <ul aria-label="Businesses using Profaily">
+                  {NEXT_CUSTOMERS.map((c) => (
+                    <li key={c.name} title={c.name}><img src={c.src} alt="" className={c.cls} loading="lazy" /></li>
+                  ))}
+                </ul>
+              </div>
             </section>
 
             {post.sources.length > 0 && (
@@ -137,8 +152,7 @@ export function ArticlePage({ post }: { post: PostContent }) {
               <img src="/assets/profaily-mark-white.svg" alt="" width={32} height={32} className="ar-trial-mark" />
               <h2 id="ar-trial-title">Try Profaily free for 14 days</h2>
               <p>Plan and publish one video across {channels}, then follow each platform's status from one workspace.</p>
-              <a className="btn btn-primary btn-block" href={links.register}>Start 14-day free trial <Arrow /></a>
-              <a className="more-link" href="/features">Explore features <Arrow /></a>
+              <a className="btn btn-mint btn-block" href={links.register}>Start 14-day free trial <Arrow /></a>
               </div>
             </aside>
           </div>
@@ -160,8 +174,7 @@ export function ArticlePage({ post }: { post: PostContent }) {
 
         <CtaBand
           heading="Run video marketing from one place"
-          lede={`Plan and publish across ${channels}. Keep each channel’s details in view, then follow each platform’s status from one workspace.`}
-          secondary={{ href: "/features", label: "Explore features" }}
+          lede={`Join other businesses growing on ${channels}. Plan your videos with AI, publish consistently and grow faster.`}
         />
       </main>
     </PageShell>
