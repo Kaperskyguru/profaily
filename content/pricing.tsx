@@ -1,6 +1,6 @@
 import type { Integration } from "@/components/ui/Glyph";
 import { TRIAL_DAYS, YEARLY_SAVING } from "@/content/plans";
-import { isSoon, SOON } from "@/content/channels";
+import { isSoon, LINKEDIN_LIVE, SOON } from "@/content/channels";
 
 export const pricingMeta = {
   title: "Pricing | Profaily",
@@ -38,6 +38,7 @@ export const compareSections: CompareSection[] = [
       { ...both("Instagram", "instagram", "Distribute your videos to Instagram."), ...(isSoon("instagram") ? { note: SOON } : {}) },
       both("YouTube", "youtube", "Distribute your videos to YouTube."),
       { ...both("Facebook", "facebook", "Distribute your videos to Facebook."), ...(isSoon("facebook") ? { note: SOON } : {}) },
+      ...(LINKEDIN_LIVE ? [both("LinkedIn", "linkedin", "Distribute your videos and images to your LinkedIn profile or a Page.")] : []),
     ],
   },
   {

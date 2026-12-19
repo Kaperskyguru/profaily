@@ -7,6 +7,7 @@ export const INTEGRATION_LABEL: Record<Integration, string> = {
   instagram: "Instagram",
   youtube: "YouTube",
   facebook: "Facebook",
+  linkedin: "LinkedIn",
   google: "Google",
   claude: "Claude",
   chatgpt: "ChatGPT",
@@ -15,7 +16,7 @@ export const INTEGRATION_LABEL: Record<Integration, string> = {
   onedrive: "OneDrive",
 };
 
-const PLATFORMS: readonly string[] = ["tiktok", "instagram", "youtube", "facebook"];
+const PLATFORMS: readonly string[] = ["tiktok", "instagram", "youtube", "facebook", "linkedin"];
 
 /** Brand marks for the channels Profaily posts to and the services it connects to. Decorative: the caller labels them. */
 export function Glyph({ name, className = "glyph", id }: { name: Integration; className?: string; id?: string }) {

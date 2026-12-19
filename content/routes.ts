@@ -1,3 +1,5 @@
+import { LINKEDIN_LIVE } from "@/content/channels";
+
 export const routes: { path: string; lastModified: string }[] = [
   { path: "/", lastModified: "2026-09-29" },
   { path: "/blog", lastModified: "2026-11-06" },
@@ -13,6 +15,7 @@ export const routes: { path: string; lastModified: string }[] = [
   { path: "/feature-revenue-workflows", lastModified: "2026-09-29" },
   { path: "/features", lastModified: "2026-09-29" },
   { path: "/instagram", lastModified: "2026-09-29" },
+  ...(LINKEDIN_LIVE ? [{ path: "/linkedin", lastModified: "2026-12-20" }] : []),
   { path: "/made-for/creators", lastModified: "2026-10-30" },
   { path: "/made-for/businesses", lastModified: "2026-10-30" },
   { path: "/made-for/agencies", lastModified: "2026-10-30" },

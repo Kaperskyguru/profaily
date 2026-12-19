@@ -12,6 +12,7 @@ export function HomeHero() {
         <p className="sub">
           {liveCopy({
             both: "The AI-powered, collaborative short-form video scheduling platform for Instagram, TikTok, YouTube, and Facebook.",
+            all: "The AI-powered, collaborative short-form video scheduling platform for Instagram, TikTok, YouTube, Facebook, and LinkedIn.",
             instagram: "The AI-powered, collaborative short-form video scheduling platform for Instagram, TikTok, and YouTube.",
             none: "The AI-powered, collaborative short-form video scheduling platform for TikTok and YouTube.",
           })}

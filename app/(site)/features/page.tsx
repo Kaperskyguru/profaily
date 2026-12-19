@@ -61,7 +61,7 @@ export default function Page() {
         <ChannelStrip
           id="channels"
           idPrefix="hub"
-          heading={liveCopy({ both: "Built for TikTok, Instagram, YouTube, and Facebook", instagram: "Built for TikTok, Instagram, and YouTube", none: "Built for TikTok and YouTube" })}
+          heading={liveCopy({ both: "Built for TikTok, Instagram, YouTube, and Facebook", all: "Built for TikTok, Instagram, YouTube, Facebook, and LinkedIn", instagram: "Built for TikTok, Instagram, and YouTube", none: "Built for TikTok and YouTube" })}
           lede="See what the connected workflow delivers for each channel and where channel requirements shape available actions."
         />
 

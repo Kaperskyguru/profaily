@@ -14,7 +14,9 @@
  *  specs     the limits the app checks for this channel (backend/src/extensions/platforms/limits.ts)
  *  faq       plain text; the FAQPage JSON-LD is derived from it
  */
-export type PlatformKey = "tiktok" | "instagram" | "youtube" | "facebook";
+import { LINKEDIN_LIVE } from "@/content/channels";
+
+export type PlatformKey = "tiktok" | "instagram" | "youtube" | "facebook" | "linkedin";
 
 export type StepImage = "composer" | "dialog" | "review" | "calendar";
 
@@ -231,6 +233,55 @@ export const platforms = {
       assistantFaq("Facebook"),
     ],
   },
+  linkedin: {
+    key: "linkedin",
+    name: "LinkedIn",
+    meta: {
+      title: "Schedule LinkedIn videos and images | Profaily",
+      description: "Schedule and publish videos and images to your LinkedIn profile or a Page you manage, from one calendar. Preview the post, get approval, and follow every result.",
+      path: "/linkedin",
+    },
+    hero: {
+      title: "Schedule videos to LinkedIn",
+      lede: "Prepare videos and images for your profile or a Page you manage, preview them in the LinkedIn feed, and schedule with the rest of your channels. Get a yes from your team before anything goes out.",
+    },
+    shots: {
+      composer: { src: "/assets/app/ch-linkedin-composer.webp", alt: "Profaily composer showing a video and its caption in a LinkedIn feed preview" },
+      dialog: { src: "/assets/app/ch-linkedin-dialog.webp", alt: "Profaily scheduling dialog with only LinkedIn switched on and marked Ready" },
+    },
+    steps: [
+      { verb: "Preview", title: "See the post the way LinkedIn shows it", lead: "Upload the video or images and write the caption. Profaily shows them in a LinkedIn feed preview before anything is scheduled.", points: ["A LinkedIn caption of its own, checked against LinkedIn’s limit", "Import from Google Drive, Dropbox, OneDrive or a CSV"], image: "composer" },
+      { verb: "Schedule", title: "Pick the profile or Page, and the time", lead: "Choose whether the post goes to your profile or a Page you manage, and pick a time or the next open slot.", points: ["On your profile, choose Anyone or Connections only", "Profaily checks the post against your connection first"], image: "dialog" },
+      { ...REVIEW, lead: "Send the video to a producer for review. They can comment, ask for changes or approve it, and nothing is scheduled until they do.", points: ["Comments and changes stay on the video", "Share a review link with a client"] },
+      { ...CALENDAR, title: "Follow every LinkedIn post on one calendar", lead: "See what is scheduled, in review and posted, next to your other channels. Move a video by dragging it to a new day.", points: ["Status for every post, updated as it changes", "A link to the live post once it publishes"] },
+    ],
+    benefits: [
+      { title: "Your profile and your Pages", body: "Connect your LinkedIn profile and each Page you administer in one step, then choose where each post goes." },
+      { title: "The same video on more channels", body: "Send one upload to LinkedIn and your other connected channels, with a caption written for each." },
+      { title: "A queue you do not have to babysit", body: "Set your posting times once. New videos drop into the next open slot, and you can ask for a time in plain words, like “next Tuesday 6pm”." },
+      assistant("LinkedIn"),
+    ],
+    specs: [
+      ["Post text", "Up to 3,000 characters"],
+      ["Video length", "Up to 15 minutes"],
+      ["File size", "Up to 5 GB"],
+      ["Images", "One image, or 2 to 20 as a carousel"],
+      ["Destination", "Your profile, or a Page you administer"],
+      ["Preview", "LinkedIn feed, in the composer"],
+      ["Review", "Send for approval before it is scheduled"],
+    ],
+    specsNote: "Limits come from LinkedIn and are checked in Profaily before a post is sent. Posting as a Page needs the Administrator or Content administrator role on that Page.",
+    faq: [
+      { q: "How do I schedule a LinkedIn video with Profaily?", a: "Connect your LinkedIn profile and Pages, upload a video, write the caption, then pick a time or the next open slot and press Schedule." },
+      { q: "Can Profaily post to a LinkedIn Page as well as my profile?", a: "Yes. Connecting LinkedIn offers your profile and each Page where you are an Administrator or Content administrator. Each one is a separate channel with its own schedule." },
+      { q: "Who can see a post on my profile?", a: "You choose Anyone or Connections only for each post on your profile. Posts on a Page are visible to everyone, as LinkedIn defines for Pages." },
+      { q: "Can I post documents or PDF carousels?", a: "Not yet. Profaily publishes videos and images to LinkedIn, including a carousel of 2 to 20 images." },
+      { q: "Why does LinkedIn ask me to reconnect?", a: "LinkedIn gives an app a sign-in that lasts a limited time, about 60 days. Profaily warns you before it ends, and you reconnect in one step from Settings." },
+      approvalFaq("LinkedIn"),
+      assistantFaq("LinkedIn"),
+    ],
+  },
 } satisfies Record<PlatformKey, PlatformContent>;
 
-export const platformOrder: PlatformKey[] = ["tiktok", "instagram", "youtube", "facebook"];
+/** Every channel with a page. LinkedIn joins on launch day (`NEXT_PUBLIC_LINKEDIN_LIVE`), not before. */
+export const platformOrder: PlatformKey[] = ["tiktok", "instagram", "youtube", "facebook", ...(LINKEDIN_LIVE ? (["linkedin"] as const) : [])];

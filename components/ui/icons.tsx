@@ -1,4 +1,4 @@
-export type Platform = "tiktok" | "instagram" | "youtube" | "facebook";
+export type Platform = "tiktok" | "instagram" | "youtube" | "facebook" | "linkedin";
 
 const TIKTOK = "M12.53 2h3.17c.18 1.63.95 3.13 2.2 4.2 1.07.9 2.4 1.45 3.79 1.57v3.32a10.48 10.48 0 0 1-5.98-1.88v6.9a6.27 6.27 0 1 1-6.26-6.27c.39 0 .77.04 1.14.1v3.49a2.82 2.82 0 1 0 1.94 2.68V2z";
 
@@ -32,6 +32,13 @@ export function PlatformIcon({ platform, gradientId = "ig-mark-2-instagram" }: {
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <rect x="2" y="4.5" width="20" height="15" rx="4.4" fill="#FF0033" />
           <path d="m10 8 6 4-6 4V8Z" fill="#fff" />
+        </svg>
+      );
+    case "linkedin":
+      return (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="#0A66C2" />
+          <path fill="#fff" d="M6.1 9.75h2.45v7.9H6.1v-7.9Zm1.22-3.9a1.42 1.42 0 1 1 0 2.84 1.42 1.42 0 0 1 0-2.84ZM10.1 9.75h2.35v1.08h.03c.33-.62 1.13-1.28 2.33-1.28 2.49 0 2.95 1.64 2.95 3.77v4.33h-2.45v-3.84c0-.92-.02-2.1-1.28-2.1-1.28 0-1.48 1-1.48 2.03v3.91H10.1v-7.9Z" />
         </svg>
       );
     case "facebook":

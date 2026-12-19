@@ -1,6 +1,6 @@
 import type { IconName, Integration } from "@/components/ui/Glyph";
 import { links } from "@/lib/links";
-import { channels, isSoon, SOON } from "@/content/channels";
+import { channels, isSoon, LINKEDIN_LIVE, SOON } from "@/content/channels";
 
 /** A dropdown link: a title, one line under it, and an optional brand glyph (channels). */
 export type NavLink = { href: string; title: string; text: string; glyph?: Integration; icon?: IconName };
@@ -36,6 +36,7 @@ export const channelLinks: NavLink[] = [
   { href: "/instagram", title: "Instagram", text: isSoon("instagram") ? SOON : "Reels from one upload", glyph: "instagram" },
   { href: "/youtube", title: "YouTube", text: "Shorts and longer videos", glyph: "youtube" },
   { href: "/facebook", title: "Facebook", text: isSoon("facebook") ? SOON : "Videos to your Facebook Page", glyph: "facebook" },
+  ...(LINKEDIN_LIVE ? [{ href: "/linkedin", title: "LinkedIn", text: "Videos to your profile or Page", glyph: "linkedin" } as const] : []),
 ];
 
 export const madeForLinks: NavLink[] = [

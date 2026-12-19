@@ -11,6 +11,7 @@ export const homeMeta = {
 export const homeFaq: FaqItem[] = [
   { q: "Which channels can Profaily post to?", a: liveCopy({
     both: "TikTok, Instagram Reels, YouTube (Shorts and longer videos) and Facebook. We go deep on these instead of shallow on twenty.",
+    all: "TikTok, Instagram Reels, YouTube (Shorts and longer videos), Facebook and LinkedIn. We go deep on these instead of shallow on twenty.",
     instagram: "TikTok, Instagram Reels and YouTube. We go deep on these instead of shallow on twenty.",
     none: "TikTok and YouTube. We go deep on these instead of shallow on twenty.",
   }) },

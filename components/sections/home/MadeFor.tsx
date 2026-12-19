@@ -9,6 +9,7 @@ const TABS = [
     h: "Post every weekday without hiring a social team",
     p: liveCopy({
       both: "Film a batch on Monday, schedule the week, and let each video reach TikTok, Reels, Shorts and Facebook while you run the business.",
+      all: "Film a batch on Monday, schedule the week, and let each video reach TikTok, Reels, Shorts, Facebook and LinkedIn while you run the business.",
       instagram: "Film a batch on Monday, schedule the week, and let each video reach TikTok, Reels and Shorts while you run the business.",
       none: "Film a batch on Monday, schedule the week, and let each video reach TikTok and YouTube Shorts while you run the business.",
     }),
