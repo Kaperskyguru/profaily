@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1398.68;
-export const RATE_DATE = "15 December 2026";
+export const NGN_PER_USD = 1396.99;
+export const RATE_DATE = "18 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -71,14 +71,14 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "repurpose-io-alternative": {
     solo: { name: "Starter", usd: 35, brands: "Not stated", channels: "3 per network", people: "Not stated", posts: "1,000 posts a month" },
-    team: { name: "Pro", usd: 79, brands: "Not stated", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Free plan, 10 posts" },
+    team: { name: "Pro", usd: 79, brands: "Up to 10", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Yes, length not stated" },
   },
   "hootsuite-alternative": {
     solo: { name: "Essentials", usd: 69, basis: "billed yearly", brands: "Not stated", channels: "5", people: "Just you", posts: "Unlimited" },
     team: { name: "Advanced", usd: 399, basis: "per user, billed yearly", brands: "Not stated", channels: "Unlimited", people: "Paid per seat", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
   },
   "publer-alternative": {
-    solo: { name: "Professional", usd: 12, basis: "for 3 accounts", brands: "Unlimited workspaces", channels: "Paid per account", people: "Just you", posts: "Unlimited" },
+    solo: { name: "Professional", usd: 12, basis: "for 3 accounts", brands: "Unlimited workspaces", channels: "Paid per account", people: "Just you, extra members cost more", posts: "Unlimited" },
     team: { name: "Business", usd: 21, basis: "for 3 accounts", brands: "Unlimited workspaces", channels: "Paid per account", people: "Extra members cost more", posts: "Unlimited", approvals: "With extra members", trial: "14 days" },
   },
   "vista-social-alternative": {
