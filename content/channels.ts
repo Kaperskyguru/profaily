@@ -13,6 +13,12 @@ export const META_LIVE = process.env.NEXT_PUBLIC_META_LIVE === "1";
 export const INSTAGRAM_LIVE = META_LIVE || process.env.NEXT_PUBLIC_INSTAGRAM_LIVE === "1";
 export const FACEBOOK_LIVE = META_LIVE || process.env.NEXT_PUBLIC_FACEBOOK_LIVE === "1";
 export const LINKEDIN_LIVE = process.env.NEXT_PUBLIC_LINKEDIN_LIVE === "1";
+/**
+ * Slack is not a channel, but it launches the same way: dark until NEXT_PUBLIC_SLACK_LIVE=1 is set at build time (its page
+ * answers 404 and is in no sitemap), with its help articles marked `draft: true` until that day
+ * (docs/plans/2026-12-22-slack-launch-runbook.md).
+ */
+export const SLACK_LIVE = process.env.NEXT_PUBLIC_SLACK_LIVE === "1";
 export const SOON = "Coming soon";
 
 /**

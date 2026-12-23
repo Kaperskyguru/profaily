@@ -1,4 +1,4 @@
-import { LINKEDIN_LIVE } from "@/content/channels";
+import { LINKEDIN_LIVE, SLACK_LIVE } from "@/content/channels";
 
 export const routes: { path: string; lastModified: string }[] = [
   { path: "/", lastModified: "2026-09-29" },
@@ -24,6 +24,7 @@ export const routes: { path: string; lastModified: string }[] = [
   { path: "/mcp", lastModified: "2026-11-20" },
   { path: "/pricing", lastModified: "2026-09-29" },
   { path: "/pricing/enterprise", lastModified: "2026-12-15" },
+  ...(SLACK_LIVE ? [{ path: "/slack", lastModified: "2026-12-22" }] : []),
   { path: "/tiktok", lastModified: "2026-09-29" },
   { path: "/youtube", lastModified: "2026-09-29" },
 ];
