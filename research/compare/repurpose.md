@@ -42,3 +42,23 @@ Help-center dates are DD/MM/YYYY.
 
 ## Closed item
 - Drafts cross re-checked 21 Nov 2026: correct (TikTok drafts are TikTok's, not Repurpose's).
+
+## Full re-check (December 22, 2026)
+Help-center dates DD/MM/YYYY. Every cell, step, the lede, verdict and price entry re-read today. No cell changes. `checked` moves to December 22, 2026.
+- No device upload: "Repurpose does not currently support directly uploading video or media files" (iyhn5d, 13/09/2026). Homepage FAQ: "Do I have to download or upload anything?" "No", content "pulled straight from your source" (repurpose.io, modified 2026-12-21).
+- Manual scheduling: Schedule button next to a post, date and time (iyhn5d). Auto publish ASAP or on a schedule, up to 5 slots a day (aktmnm, 28/07/2026).
+- Calendar monthly, weekly, daily; edit title and description, change date and time (114r1jj, 01/07/2025).
+- Destinations (j22278, 28/09/2026): TikTok videos and photo carousels; Instagram Reels, Stories, photos, carousels; Facebook videos, Stories, photos, carousels; YouTube "Regular videos" and "Shorts". Same-platform workflows not supported. Facebook Business Pages only; Reels, Stories and images (40b3ec, 21/07/2026).
+- Shorts (5gv5cv, 29/09/2026): up to 180 s; in auto mode longer videos "will be skipped"; optional auto trim; skipped videos can be published or scheduled manually with a trimmer. Workflow step 4 stands.
+- Images (1oefeal, 18/11/2026): Drive images and carousels to Instagram, TikTok, Facebook, LinkedIn, Pinterest, X, Snapchat Stories. NEW 16 Dec 2026 release: "YouTube Posts as a destination", image posts with up to 10 images go to YouTube as image Posts. That is an image post, not a video, so ytImages stays a cross.
+- Failures: Republish button next to the video (1vog5ol, 01/07/2025); "view why a job failed directly from mobile" (22 Jun 2026 release). Failure emails: "disabled by default", can be re-enabled (14 May 2026 release).
+- Release notes after 1 Dec 2026: Dec 7 (original-quality TikTok up to 4K and HDR, full-quality files to Facebook, Instagram and YouTube, 1080p elsewhere; clearer Drive/Dropbox error messages), Dec 9 (RioLink), Dec 16 (YouTube image Posts, fewer failed TikTok jobs). No team members, roles, approvals, drafts, caption variables, pre-post checks, retry button, MCP or AI campaigns.
+- Homepage: "Every post goes out automatically, sized right, no watermark." fix stays partial.
+- Prices: pricing page (modified 2026-12-21): "Prices in USD"; Starter $350 billed yearly, 1,000 posts a month, 3 accounts per platform; Pro $790 billed yearly, unlimited, 10 per platform; Agency $1,790 yearly for 25 clients; monthly figures still behind the toggle. "Understanding plan limitations" (s0aon1, updated 01/12/2026): Starter "$35 / mo", Pro "$79 / mo", Agency "$179 / mo". No price change. Free plan: 10 posts, 1 account per platform, "No card needed"; no trial length.
+## Do NOT say (added December 22, 2026)
+- That Repurpose.io can't send images to YouTube: since 16 Dec 2026 it sends them as YouTube image Posts (not a video).
+## Reviewer round 1 (December 22, 2026), applied
+- Pro brands: "Not stated" to "Up to 10" (repurpose.io/pricing: "small teams running up to 10 brands").
+- Pro trial: "Free plan, 10 posts" to "Yes, length not stated" (27 Nov 2026 release: "Trials move to Free when they end"; "Start Free Trial" button, no length).
+- fix text: "Resizes and converts files automatically" to "Resizes videos automatically" (homepage "sized right"; conversion is documented for Facebook only). Stays partial.
+- workflow lede: now one use case for a social media manager.

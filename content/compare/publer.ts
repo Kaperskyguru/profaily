@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Publer, checklist layout. Publer cells come from Publer's own help center, plans page and blog
- * (research notes in research/compare/publer.md, checked 20 Nov 2026, re-checked 26 Nov 2026). A feature its docs don't show is left
+ * (research notes in research/compare/publer.md, checked 20 Nov 2026, re-checked 26 Nov and 22 Dec 2026). A feature its docs don't show is left
  * out and renders as a cross.
  */
 export const publer: ChecklistComparison = {
@@ -14,22 +14,22 @@ export const publer: ChecklistComparison = {
     description:
       "Profaily vs Publer for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "November 26, 2026",
+  checked: "December 22, 2026",
   hero: {
     lede:
       "Publer is a broad scheduler for over a dozen networks, with bulk tools, client approvals and AI built in. Profaily is the video-first scheduler for video marketing teams: one upload to TikTok, Reels and Shorts, checked against each platform before you schedule.",
   },
   verdict:
-    "Profaily handles the parts of short video that usually go wrong. When TikTok or Instagram would refuse a file, one tap fixes it. If one platform fails, you retry just that one while the rest stay posted. And a set of images becomes a sliding video for YouTube, so it can go out with the rest.",
+    "If your team posts short video every day, Profaily handles the parts that usually go wrong. When TikTok or Instagram would refuse a file, one tap fixes it. And a set of images becomes a sliding video for YouTube, so it goes out with the rest.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Publer's own help center.",
+    lede: "Say you're a social media manager with one product video to post today. Here's how it gets to TikTok, Reels and Shorts in each tool, based on Publer's own help center.",
     them: [
       "Click Create, pick your TikTok, Instagram and YouTube accounts, and upload the video.",
       "Choose Reel for Instagram and Short for YouTube, and add a YouTube title.",
       "Use Customize Post to give each account its own text.",
       "Schedule it, or AutoSchedule it to the next free slot.",
-      "If one account fails, it's marked Failed with the reason. Reschedule just that one; the rest stay posted.",
+      "If one account fails, it's marked Failed with the reason. Post or reschedule just that one; the rest stay posted.",
     ],
     us: [
       "Upload the video once, on your phone or computer.",
@@ -58,9 +58,10 @@ export const publer: ChecklistComparison = {
     variables: { mark: "partial", text: "Mention shortcodes, set per network" },
     images: { mark: "yes", text: "Carousels, or one post per file" },
     ready: { mark: "partial", text: "Flags post issues; checks TikTok account limits" },
+    fix: { mark: "partial", text: "Re-encodes a video when a platform needs it" },
     status: { mark: "yes", text: "Failed per account, with the reason" },
     email: { mark: "yes", text: "Email per failure, or a daily digest" },
-    retry: { mark: "partial", text: "Reschedule just the failed account" },
+    retry: { mark: "yes", text: "Repost or reschedule just the failed account" },
     team: { mark: "yes", text: "Workspaces with members" },
     roles: { mark: "yes", text: "Owner, Admin, Editor and Client" },
     approvals: { mark: "yes", text: "Admin, Owner or Client approval" },

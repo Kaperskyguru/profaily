@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Repurpose.io, checklist layout. Repurpose.io cells come from Repurpose.io's own docs (research notes in
- * research/compare/repurpose.md, re-checked 1 Dec 2026). A feature its docs don't show is left out and renders as a cross.
+ * research/compare/repurpose.md, re-checked 1 Dec and 22 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const repurpose: ChecklistComparison = {
   kind: "checklist",
@@ -13,7 +13,7 @@ export const repurpose: ChecklistComparison = {
     description:
       "Profaily vs Repurpose.io for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries and teams.",
   },
-  checked: "December 1, 2026",
+  checked: "December 22, 2026",
   hero: {
     lede:
       "Repurpose.io moves videos along workflows, one per platform. Profaily is the video-first scheduler for video marketing teams. You upload a video once from your phone or computer, write it up for each platform in one place, and schedule all three together.",
@@ -22,7 +22,7 @@ export const repurpose: ChecklistComparison = {
     "On the Business plan, the whole video team works in one place. An Editor's video waits for a Producer or Admin before it goes out, and each person reaches only the brands you choose. Every platform is checked and marked Ready before anything is booked. You can also draft, review and schedule from ChatGPT or Claude.",
   workflow: {
     title: "A new video, from your camera roll to three platforms",
-    lede: "Say the video is on your phone. Here's how it gets from the camera roll to TikTok, Reels and Shorts in each tool, based on Repurpose.io's own help center.",
+    lede: "Say you're a social media manager and today's product video is on your phone. Here's how it gets from the camera roll to TikTok, Reels and Shorts in each tool, based on Repurpose.io's own help center.",
     them: [
       "Put the video in a Drive or Dropbox folder, or post it on TikTok first. There's no upload from your device.",
       "Set up one workflow for each platform, or several at once.",
@@ -50,7 +50,7 @@ export const repurpose: ChecklistComparison = {
     captions: { mark: "yes", text: "Edit each scheduled post" },
     ytTitle: { mark: "yes", text: "Edit the title" },
     images: { mark: "yes", text: "Photos and carousels" },
-    fix: { mark: "partial", text: "Resizes and converts files automatically" },
+    fix: { mark: "partial", text: "Resizes videos automatically" },
     status: { mark: "yes", text: "The failed job's reason" },
     email: { mark: "yes", text: "Failure emails, off by default" },
     retry: { mark: "yes", text: "Republish" },
