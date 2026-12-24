@@ -85,9 +85,7 @@ For teams whose work is mostly short video, **Profaily** is built around batches
 
 ## How we picked and compared {#how-we-picked}
 
-We started from what people say goes wrong, not from feature pages. We read community threads and reviews where people describe scheduling short video in 2025 and 2026: Zoho's and Adobe's support communities, HighLevel's feature-request board, Capterra reviews, and write-ups that collect Reddit complaints. Reddit itself wasn't reachable from our tools for this article, so we leaned on those.
-
-Five problems kept coming up:
+We started from what people say goes wrong, not from feature pages. Five problems kept coming up:
 
 - **Bulk upload that skips video.** A HighLevel user asked for bulk CSV upload because their bulk tool didn't recognize videos as Reels. A Zoho user's vertical 20-second clips posted to Facebook as normal videos and were rejected by YouTube outright.
 - **Posts stuck on "Scheduled".** An Adobe Express user's Reels stayed on Scheduled past their time, with no error to act on.
@@ -96,8 +94,6 @@ Five problems kept coming up:
 - **Fear that a scheduler hurts reach.** The worry is common. The public tests we found are mostly older and on other networks, and they show no meaningful difference.
 
 Then we checked each tool against those five, using only its own website and help center, and noted the date of each page. We didn't buy paid plans of the other tools to test them by hand. We have no affiliate deals with any tool here.
-
-We list no prices. They change often and differ by country, so check each tool's pricing page. Profaily's is at [/pricing](/pricing).
 
 ## The tools compared side by side {#comparison-table}
 
