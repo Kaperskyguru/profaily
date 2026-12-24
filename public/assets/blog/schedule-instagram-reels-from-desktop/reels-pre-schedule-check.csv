@@ -1,0 +1,19 @@
+step,check,why it matters,if it fails
+Before,The Instagram account is Business or Creator,Meta Business Suite and scheduling tools can't publish to personal accounts,Switch to a professional account in Instagram's settings (free)
+Before,You have full control or content access in Meta Business Suite,Without it the account doesn't show up when you create a reel,Ask the account owner to add you in the business portfolio
+Before,The account is public,Instagram doesn't let private accounts schedule posts,Make the account public or post by hand
+File,The video is 9:16 (1080x1920),Other shapes may post but miss the Reels tab or get cropped,Re-export from your editor at 1080x1920
+File,The video is 5 to 90 seconds,Clips outside this range may not show in the Reels tab,Trim it or accept that it posts as a regular video
+File,The file is MP4 or MOV,Other formats can be refused at upload,Re-export as MP4 (H.264)
+Sound,The sound is in the file (original audio or music you have the rights to),Scheduled Reels often can't add songs from Instagram's in-app library,Add the music in your editor or post this one from the Instagram app
+Sound,No copyrighted track you don't have the rights to,The Reel can be muted or blocked after it posts,Swap the track for licensed or original audio
+Details,The caption has the hook in the first line,Only the start of the caption shows under the Reel,Move the key line to the top
+Details,A cover frame is chosen,The cover is what people see on your profile grid,Pick a frame with a clear face or readable text
+Details,Collaborators are invited if a partner is in the video,A collab can show on both profiles,Add their username before you schedule
+Details,Trial Reel is on only if you mean to test it,A trial Reel goes to non-followers first,Turn it off for normal posts
+Details,The Facebook Page is ticked if the Reel should go there too,Saves a second upload,Tick the Page when you create the reel
+Time,The tool's time zone matches your audience,A wrong time zone posts hours early or late,Set the account or brand time zone (for example America/New_York)
+Time,The slot fits your usual posting days,Regular days are easier for your audience and your team,Move it to your next usual slot
+Time,The tool publishes on its own (not a phone reminder),Reminder posts don't go out unless someone finishes them,Switch to automatic publishing or set a reminder for the person who will finish it
+After,The Reel is live and in the Reels tab within an hour,Catches a failed or misfiled post the same day,Read the tool's error before uploading again
+After,Cover caption and sound look right on a phone,Desktop previews can differ from the app,Edit the caption in the app or repost with fixes
