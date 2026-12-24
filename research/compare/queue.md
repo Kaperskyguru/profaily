@@ -7,9 +7,9 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 
 | Rival | Slug | Status | Last fully checked |
 |---|---|---|---|
-| Metricool | metricool-alternative | live | December 2, 2026 |
+| Metricool | metricool-alternative | live | December 24, 2026 |
 | Buffer | buffer-alternative | live | December 9, 2026 |
-| Postiz | postiz-alternative | live | December 2, 2026 |
+| Postiz | postiz-alternative | live | December 24, 2026 |
 | Repurpose.io | repurpose-io-alternative | live | December 22, 2026 |
 | Later | later-alternative | live | December 10, 2026 |
 | Hootsuite | hootsuite-alternative | live | December 17, 2026 |
