@@ -1,5 +1,31 @@
 #### Metricool facts (metricool.com, checked November 25, 2026, re-checked December 2, 2026)
 
+## Re-check, December 24, 2026 (every cell, step, lede, verdict and price field)
+Page changes: workflow lede now names the use case (a social media manager posting a client's product video); new them step 3, client approval on Advanced with no Metricool account needed (reviewer round 2, for fairness; help.metricool.com/how-to-send-posts-for-review-with-metricools-approval-system-yvdr0; metricool.com/pricing/). No mark changed. Pages came back as stored copies dated 2026-12-22 to 2026-12-24.
+- Save-time checks: format, size and aspect ratio, "you'll see a red warning and won't be able to save". Codecs and bitrate "validated directly by the social network when publishing"; for codec or bitrate "we recommend using an external editor". MOV to MP4 and images to JPG on save. No compression, frame-rate fix or re-encode. (help.metricool.com/publishing-requirements-for-images-and-videos-from-metricool-vfc8n, 2026-11-05)
+- Video fails: most common cause is bitrate; adjust parameters with an external converter. (help.metricool.com/the-video-fails-to-publish-what-to-check-6h38v, 2026-05-14)
+- Editor: split/merge, crop, size, resize, rotate, audio on/off. No compress, format change or frame rate. Fix stays a cross. (help.metricool.com/edit-images-and-videos-while-scheduling-your-content-wputz, 2026-11-17)
+- Duplicate can "re-schedule past or failed posts without recreating them". (help.metricool.com/how-to-duplicate-posts-in-metricool-17prr, 2026-12-21)
+- "uncheck those networks before saving the duplicate"; no retry button. (help.metricool.com/why-does-my-post-appear-as-sent-in-metricool-and-not-auto-published-467xf, 2026-07-07)
+- Calendar: Day, Week, Month; Published, Sent, Pending, Draft, With errors ("The post failed to publish"), From autolist; approval statuses on Advanced and Custom. "To republish a post that has already been published, you must duplicate it." (help.metricool.com/how-to-manage-your-calendar-in-metricool-xhlbw, 2026-12-21)
+- "Post failed to publish", email and in-app, configurable. (help.metricool.com/types-of-notifications-in-metricool-ynqf8, 2026-12-10)
+- Bulk actions: duplicate, duplicate to another brand, send for review, approve/reject, delete, campaign dashboard, tags. No retry. (help.metricool.com/what-you-can-do-in-bulk-with-your-posts-8tdwp, 2026-11-27)
+- No automatic retry is described on any page read today; the 2 Dec "keeps retrying for up to 3 hours" line was not seen again. Retry stays partial (duplicate and untick).
+- Roles: adding people on Advanced and Custom; Super Admin, Account Manager, Analyst, Editor, Content Creator, Client, plus custom roles. (help.metricool.com/roles-and-permissions-in-metricool-rhljq, 2026-11-03)
+- Collaborators get chosen brands, "a different role for each brand". (help.metricool.com/add-a-collaborator-in-metricool-ovjqe, 2026-10-28)
+- Approvals on Advanced and Custom; outside reviewers "even if they do not have a Metricool account"; Content Creators must send posts for approval. (help.metricool.com/how-to-send-posts-for-review-with-metricools-approval-system-yvdr0, 2026-09-22)
+- Autolists: weekly rows of time plus weekdays, published in list order, up to 200 posts. (help.metricool.com/schedule-content-from-an-autolist-fxehk, 2026-11-26)
+- CSV import from calendar or Autolists; public direct links, Drive "Anyone with the link" Viewer, Dropbox share link; 50 posts per file recommended; YouTube Video Title column. (help.metricool.com/how-to-schedule-posts-in-batch-with-a-csv-file-in-metricool-3zwxj, 2026-12-21)
+- Template tab, then "Edit content" per network. (help.metricool.com/multiposting-edit-per-social-network-85out, 2026-12-21)
+- Instagram: "all videos scheduled from Metricool are sent as Reels"; carousels up to 20 items. (help.metricool.com/schedule-and-post-on-instagram-6b6q5, 2026-12-10)
+- TikTok: AUTO PUBLISH toggle; photo carousels up to 35. (help.metricool.com/schedule-and-post-on-tiktok-bkepi, 2026-12-17)
+- Facebook Pages: Post, Reel (3 to 90 s), Story. (help.metricool.com/schedule-and-publish-on-facebook-ycu1b, 2026-12-22)
+- MCP: "MCP works with any Metricool plan, including Free"; schedules for a time or best time, can send for review. (help.metricool.com/faqs-about-the-metricool-mcp-1i3w0, 2026-12-18) Claude can "draft a full week". (metricool.com/how-to-use-metricool-mcp-with-claude/, 2026-12-14)
+- MCP limits page: "works on any Metricool plan, including Free"; Free accounts schedule at most 20 posts a month. (help.metricool.com/mcp-limits-and-plan-requirements-h72jg, 2026-11-27)
+- Changelog: newest is November 2026 (2026-11-24); no December entry. Nothing on retry, codec checks, compression, caption variables, YouTube images or bulk Drive import. (metricool.com/whats-new/, 2026-12-09)
+- Crossed rows re-searched (variables, ytImages, fix): nothing on Metricool's pages.
+- Prices unchanged (metricool.com/pricing/, modified 2026-12-17; USD, excl. VAT): Starter $25 monthly ($20 yearly) up to 5 brands, single access, no approvals, unlimited publishing under fair use; Advanced $67 monthly ($53 yearly) up to 15 brands, unlimited team members, post approvals; free plan forever, no trial. FAQ: "you can manage 1 profile for each social network" per brand.
+
 ## Re-check, December 2, 2026 (every cell, step, lede, verdict and price field; no page change)
 - Instagram: "all videos scheduled from Metricool are sent as Reels". Carousels take up to 20 images or videos; carousel videos 60 s, 4:5 to 16:9. (help.metricool.com/schedule-and-post-on-instagram-6b6q5, 2026-12-01)
 - Network table: Instagram images up to 20, videos up to 10, Reels up to 15 min; TikTok up to 35 images; YouTube images "No"; Facebook up to 35 images. (help.metricool.com/scheduling-and-posting-options-by-social-network-cwmb3, 2026-11-27)

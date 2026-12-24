@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Postiz, checklist layout. Postiz cells come from Postiz's own docs (research notes in
- * research/compare/postiz.md, re-checked 2 Dec 2026). A feature its docs don't show is left out and renders as a cross.
+ * research/compare/postiz.md, re-checked 24 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const postiz: ChecklistComparison = {
   kind: "checklist",
@@ -13,7 +13,7 @@ export const postiz: ChecklistComparison = {
     description:
       "Profaily vs Postiz for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, approvals and AI apps.",
   },
-  checked: "December 2, 2026",
+  checked: "December 24, 2026",
   hero: {
     lede:
       "Postiz posts to a long list of networks, and you can run it on your own server. Profaily is the video-first scheduler, made for teams whose week is short video. Every video is checked against TikTok, Instagram and YouTube before you schedule, and one tap fixes the file when TikTok or Instagram would refuse it.",
@@ -22,7 +22,7 @@ export const postiz: ChecklistComparison = {
     "Profaily starts where a video team's files already are: Drive, Dropbox, OneDrive or a CSV file. Captions can carry values that change per platform. A set of images turns into a sliding video for YouTube in one tap. And on the Business plan, an Editor's video waits for a Producer or Admin before it goes out.",
   workflow: {
     title: "One short video, three platforms",
-    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Postiz's own docs.",
+    lede: "Say your video team has one product demo to post today. Here's how it gets to TikTok, Reels and Shorts in each tool, based on Postiz's own docs.",
     them: [
       "Export the video as MP4 under 1 GB. A MOV has to be converted first.",
       "Write it in the Global tab, then detach any channel that needs its own text.",

@@ -1,5 +1,19 @@
 #### Postiz facts (docs.postiz.com, postiz.com and Postiz's GitHub releases, checked November 26, 2026, re-checked December 2, 2026)
 
+## Re-check, December 24, 2026 (every cell, step, lede, verdict and price field)
+Page change: workflow lede names the use case (a video team with one product demo). No mark changed. Step 3 and the fix cell were briefly rewritten to the docs-only reading, then restored after reviewer round 1 re-opened Postiz's PRs: "The web app already adjusts every upload to the platforms' limits." (github.com/gitroomhq/postiz-app/pull/2281; github.com/gitroomhq/postiz-docs/pull/259, merged 2026-10-20). The docs pages themselves still describe only the opt-in adjust for API, MCP and CLI. Fix stays partial.
+- Media: video 1 GB, images 10 MB; accepted types end with MP4, no MOV; "Renaming a .mov to .mp4 will not get it accepted."; wrong type: "Convert it, most often an unusual video container that needs re-encoding to MP4." No in-app re-encode described. (docs.postiz.com/general/composer/media)
+- Uploads: "Postiz inspects uploaded videos for duration, dimensions, and codec"; recommended MP4/H.264/AAC, 30 fps or less. (docs.postiz.com/troubleshooting/uploads)
+- Composer "blocks a post that breaks these before it ever reaches the platform" (text length, settings, attachment count and type). (docs.postiz.com/general/platforms/overview)
+- CLI `--adjust` (off by default) scales video to 1080p and re-encodes to MP4; API upload `adjust` flag, default false. (docs.postiz.com/cli/media-upload; docs.postiz.com/llms-full.txt)
+- Scheduling: Save as Draft, Add to calendar, Post Now, Repeat; red ring and the platform's error in a tooltip; "Postiz does not silently retry a rejected post: fix the cause and reschedule." Tags in the footer. (docs.postiz.com/general/composer/scheduling)
+- Approvals: Save as Draft plus a public preview link with comments; "there is no 'approved' flag that blocks publishing." (docs.postiz.com/general/approvals)
+- Failure emails toggle in Global Settings. Roles User, Admin, Super Admin. Time slots plus the API's Find Available Slot. Global tab, detach a channel. TikTok Direct Post vs Upload; Instagram post/story and carousels; YouTube title required; Facebook Page posts. (docs.postiz.com/llms-full.txt)
+- MCP, CLI, API and webhooks on every plan; the agent schedules posts. (postiz.com/pricing)
+- Crossed rows re-searched (import, variables, ytImages): nothing in Postiz's docs. Known issues page has nothing on retry. (docs.postiz.com/general/troubleshooting/known-issues)
+- GitHub repo page shows no release info in what could be read; release notes not re-checked.
+- Prices unchanged (postiz.com/pricing; docs.postiz.com/cloud/plans; USD): Standard $29 monthly ($23 yearly), 5 channels, no team members; Team $39 monthly ($31 yearly), 10 channels, unlimited members; Pro $49; Ultimate $99; 7-day trial on every plan, no free plan.
+
 ## Re-check, December 2, 2026 (every cell, step, lede, verdict and price field; no page change)
 - GitHub PRs readable again: "The web app already adjusts every upload to the platforms' limits" (merged 20 Oct 2026); no user-facing docs page says this. (github.com/gitroomhq/postiz-app/pull/2281; github.com/gitroomhq/postiz-docs/pull/259)
 - v2.25.2 (23 Oct 2026): "opt-in adjust to platform limits on API, MCP and widget uploads". (github.com/gitroomhq/postiz-app/releases/tag/v2.25.2)

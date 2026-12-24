@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Metricool, checklist layout. Metricool cells come from Metricool's own docs (research notes in
- * research/compare/metricool.md, re-checked 2 Dec 2026). A feature its docs don't show is left out and renders as a cross.
+ * research/compare/metricool.md, re-checked 24 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const metricool: ChecklistComparison = {
   kind: "checklist",
@@ -13,7 +13,7 @@ export const metricool: ChecklistComparison = {
     description:
       "Profaily vs Metricool for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 2, 2026",
+  checked: "December 24, 2026",
   hero: {
     lede:
       "Metricool is a broad social tool, strong on analytics and reports across many networks. Profaily is the video-first scheduler, built for short-form video and the teams that make it. Each video goes to TikTok, Reels and Shorts the way each platform wants it.",
@@ -22,10 +22,11 @@ export const metricool: ChecklistComparison = {
     "Your team uploads a video once, and every platform is checked before it's booked. If TikTok or Instagram would refuse the file, one tap fixes it. Captions can carry values that change per platform, and a set of images becomes a sliding video for YouTube in one tap.",
   workflow: {
     title: "One short video, three platforms",
-    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Metricool's own help center.",
+    lede: "Say you're a social media manager posting a client's product video today. Here's how it gets to TikTok, Reels and Shorts in each tool, based on Metricool's own help center.",
     them: [
       "Create the post and edit it per network.",
       "Metricool checks format, size and ratio when you save. Codec and bitrate are left to each network.",
+      "Send it to the client for approval on the Advanced plan. They don't need a Metricool account.",
       "If a video fails on bitrate, HDR or HEVC, export it again and post it as a new copy.",
       "If one network fails, duplicate the post and untick the networks that already published.",
     ],
