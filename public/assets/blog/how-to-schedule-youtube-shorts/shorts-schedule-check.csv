@@ -1,0 +1,10 @@
+check,what_to_look_for,where_to_see_it,fix_if_wrong,done
+Length,3:00 or less,Your editor's timeline or the file's info,Trim it to 3:00 or post it as a regular video on purpose,
+Shape,Square or taller (1080 x 1920 is the usual size),Export settings: frame size,Change the export or project frame to vertical and export again,
+Black bars,No bars or padding around the picture,Watch the export full screen on a phone,Crop the clip to fill the vertical frame and export again,
+Music and length,Music you don't own outright: 60 seconds or less,Your edit's music track and length,Cut to 60 seconds or swap in a track from the YouTube Studio Audio Library,
+Title,A plain title that says what the video is,The title field before you schedule,Write one; YouTube needs a title on every video,
+Made for kids,Answered for this video,The made-for-kids question on upload,Answer it; YouTube asks on every upload,
+Time zone,The time zone is the one you mean the time in (yours or the client's),The schedule's time zone field,Change the time zone before you press Schedule,
+Date shown to viewers,Eastern 3:00 AM or later / Central 2:00 AM or later / Mountain 1:00 AM or later (Arizona in summer: any time),The scheduled time,Move it later if the date matters (YouTube shows the date in Pacific time),
+Same video elsewhere,Original export used for TikTok / Reels / Facebook (no other app's watermark),The file you upload to each app,Upload the original export to each app,
