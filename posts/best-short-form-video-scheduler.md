@@ -56,6 +56,8 @@ faq:
     a: "The usual causes are an expired connection, a file the platform refused (frame rate, length or size), a daily posting limit, or a post that needed you to finish it in the app. Pick a tool that tells you which platform failed and why, and lets you retry that one."
   - q: "Which schedulers can post long YouTube videos as well as Shorts?"
     a: "Metricool, Hootsuite, Vista Social, Repurpose.io and Profaily can post longer YouTube videos. Buffer and Later schedule YouTube Shorts only, according to their help centers."
+  - q: "What's the best short-form video scheduler for gaming content creators?"
+    a: "For gaming, the hard part is usually cutting clips from long streams or videos, not scheduling them. Use a clipping tool to make the vertical clips, then a scheduler that posts to TikTok, YouTube Shorts and Instagram Reels and handles long YouTube videos too. Profaily schedules each clip and checks it for every platform, but it doesn't cut clips."
 coverShot: "partially-published.jpg"
 coverImage: "/assets/blog-featured-best-short-form-video-scheduler.jpg?v=48972852"
 ---
@@ -254,3 +256,7 @@ The usual causes are an expired connection, a file the platform refused (frame r
 ### Which schedulers can post long YouTube videos as well as Shorts?
 
 Metricool, Hootsuite, Vista Social, Repurpose.io and Profaily can post longer YouTube videos. Buffer and Later schedule YouTube Shorts only, according to their help centers.
+
+### What's the best short-form video scheduler for gaming content creators?
+
+For gaming, the hard part is usually cutting clips from long streams or videos, not scheduling them. Use a clipping tool to make the vertical clips, then a scheduler that posts to TikTok, YouTube Shorts and Instagram Reels and handles long YouTube videos too. Profaily schedules each clip and checks it for every platform, but it doesn't cut clips.
