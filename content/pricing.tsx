@@ -67,6 +67,7 @@ export const compareSections: CompareSection[] = [
       biz("Roles", "roles", "Decide who can view, edit, schedule or manage."),
       biz("Approvals before distributing", "seal", "An editor sends a video for review before it goes out."),
       biz("Choose which brands each team member sees", "eye", "Give each team member access to only some brands."),
+      biz("Slack", "plug", "Review, draft and schedule videos from Slack, and let clients approve in a shared channel."),
     ],
   },
   {
