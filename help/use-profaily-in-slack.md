@@ -51,6 +51,8 @@ The video is imported with your role, so an Editor can make drafts but not sched
 
 In a channel that follows several brands, use **Send to Profaily** instead: open a message's **More actions** menu, choose **Send to Profaily**, and pick the brand.
 
+Press **Edit** on a draft to change its caption, title or destinations. A caption in a Slack form can hold up to 3,000 characters. If a video's caption is longer, Profaily tells you so; edit that one in Profaily.
+
 ## Commands {#commands}
 
 Type these in any channel where Profaily is, and send them. Only you see the answer. Your first command asks you to connect your Profaily account, as [Connect Slack](/help/connect-slack#account) describes. Type `/profaily help` at any time to see this list in Slack.
