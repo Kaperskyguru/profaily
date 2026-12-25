@@ -4,7 +4,7 @@ import { Glyph, Icon, type IconName } from "@/components/ui/Glyph";
 import { plans, YEARLY_SAVING, TRIAL_DAYS, type Highlight, type Period } from "@/content/plans";
 import { links } from "@/lib/links";
 import { useCurrency } from "@/lib/region";
-import { channels, FACEBOOK_LIVE, INSTAGRAM_LIVE } from "@/content/channels";
+import { channels, FACEBOOK_LIVE, INSTAGRAM_LIVE, LINKEDIN_LIVE } from "@/content/channels";
 
 const ICON: Record<Exclude<Highlight["icon"], "platforms" | "plus">, IconName> = {
   calendar: "calendar",
@@ -65,7 +65,7 @@ export function Pricing({
                     {h.text}
                     <span className="sr-only"> {channels}</span>
                     <span className="pl" aria-hidden="true">
-                      <Glyph name="tiktok" id={`pr-${p.key}-tt`} />{INSTAGRAM_LIVE && <Glyph name="instagram" id={`pr-${p.key}-ig`} />}<Glyph name="youtube" id={`pr-${p.key}-yt`} />{FACEBOOK_LIVE && <Glyph name="facebook" id={`pr-${p.key}-fb`} />}
+                      <Glyph name="tiktok" id={`pr-${p.key}-tt`} />{INSTAGRAM_LIVE && <Glyph name="instagram" id={`pr-${p.key}-ig`} />}<Glyph name="youtube" id={`pr-${p.key}-yt`} />{FACEBOOK_LIVE && <Glyph name="facebook" id={`pr-${p.key}-fb`} />}{LINKEDIN_LIVE && <Glyph name="linkedin" id={`pr-${p.key}-li`} />}
                     </span>
                   </li>
                 ) : h.icon === "plus" ? (

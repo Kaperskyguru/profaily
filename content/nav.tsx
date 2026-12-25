@@ -1,6 +1,6 @@
 import type { IconName, Integration } from "@/components/ui/Glyph";
 import { links } from "@/lib/links";
-import { channels, isSoon, SOON } from "@/content/channels";
+import { channels, isSoon, LINKEDIN_LIVE, SOON } from "@/content/channels";
 
 /** A dropdown link: a title, one line under it, and an optional brand glyph (channels). */
 export type NavLink = { href: string; title: string; text: string; glyph?: Integration; icon?: IconName };
@@ -20,6 +20,7 @@ export const distributingLinks: NavLink[] = [
   { href: "/#distributing", title: "Connect channels", text: channels, icon: "plug" },
   { href: "/#distributing", title: "Fill the calendar", text: "Drag videos onto the days they go out", icon: "calendar" },
   { href: "/#distributing", title: "Team approval", text: "Comments, changes and approval before scheduling", icon: "check" },
+  { href: "/slack", title: "Slack", text: "Approve, schedule and publish from Slack", icon: "chat" },
 ];
 /** The feature pages carried over from the previous site. */
 export const featureLinks: NavLink[] = [
@@ -36,6 +37,7 @@ export const channelLinks: NavLink[] = [
   { href: "/instagram", title: "Instagram", text: isSoon("instagram") ? SOON : "Reels from one upload", glyph: "instagram" },
   { href: "/youtube", title: "YouTube", text: "Shorts and longer videos", glyph: "youtube" },
   { href: "/facebook", title: "Facebook", text: isSoon("facebook") ? SOON : "Videos to your Facebook Page", glyph: "facebook" },
+  ...(LINKEDIN_LIVE ? [{ href: "/linkedin", title: "LinkedIn", text: "Videos to your profile or Page", glyph: "linkedin" } as const] : []),
 ];
 
 export const madeForLinks: NavLink[] = [
@@ -84,6 +86,7 @@ export const footerGroups: { heading: string; links: { href: string; label: stri
       { href: "/#distributing", label: "Channels and calendar" },
       { href: "/#distributing", label: "Team approval" },
       { href: "/mcp", label: "ChatGPT and Claude (MCP)" },
+      { href: "/slack", label: "Slack" },
       { href: "/developers", label: "API" },
       { href: "/pricing", label: "Pricing" },
       { href: "/pricing/enterprise", label: "Enterprise" },
