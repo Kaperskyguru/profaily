@@ -35,11 +35,9 @@ There are four parts: add Profaily to Slack, link a channel to a brand, connect 
 
    ![Slack's page asking to allow Profaily to access Slack, with the workspace menu and the Cancel and Allow buttons.](/assets/help/connect-slack/allow-profaily.jpg)
 
-5. You land back in Profaily with the message **Slack is connected.** The Slack screen now reads **Connected to** followed by your workspace's name, with a **Disconnect Slack** button beside it.
+5. You land back in Profaily on the team you connected, with the message **Slack is connected.** The Slack screen now reads **Connected to** followed by your workspace's name, with a **Disconnect Slack** button beside it.
 
    ![The Slack screen after connecting, showing the team and the line Connected to MB HQ with a Disconnect Slack button.](/assets/help/connect-slack/connected.jpg)
-
-Check that the **Team** menu shows the team you meant to connect. If it shows another team, choose yours: the connection is saved for the team you chose before you pressed **Add to Slack**.
 
 ## Link a channel to a brand {#link}
 
