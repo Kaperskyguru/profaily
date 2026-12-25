@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1396.99;
-export const RATE_DATE = "18 December 2026";
+export const NGN_PER_USD = 1398.59;
+export const RATE_DATE = "22 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -54,8 +54,8 @@ export const profaily = {
 
 export const rivalPricing: Record<string, RivalPricing> = {
   "buffer-alternative": {
-    solo: { name: "Essentials", usd: 18, basis: "$6 per channel", brands: "No brand limit", channels: "Paid per channel", people: "Just you", posts: "Unlimited" },
-    team: { name: "Team", usd: 36, basis: "$12 per channel", brands: "No brand limit", channels: "Paid per channel", people: "Unlimited", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
+    solo: { name: "Essentials", usd: 18, basis: "$6 per channel", brands: "Not stated", channels: "Paid per channel", people: "Just you", posts: "Unlimited" },
+    team: { name: "Team", usd: 36, basis: "$12 per channel", brands: "Not stated", channels: "Paid per channel", people: "Unlimited", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
   },
   "later-alternative": {
     solo: { name: "Starter", usd: 25, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "30 per profile a month" },
@@ -95,7 +95,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "planoly-alternative": {
     solo: { name: "Starter", usd: 29, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
-    team: { name: "Growth", usd: 48, brands: "2 social sets", channels: "1 of each network per set", people: "2", posts: "Unlimited", approvals: "No; comments and view-only links", trial: "14 days" },
+    team: { name: "Growth", usd: 48, brands: "2 social sets", channels: "1 of each network per set", people: "2", posts: "Unlimited", approvals: "No; comments and report links for clients", trial: "14 days" },
   },
   "plann-alternative": {
     solo: { name: "Power User", usd: 15, brands: "1", channels: "1 of each network", people: "Just you", posts: "Unlimited" },
