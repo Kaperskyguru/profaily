@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "How to let clients approve videos in Slack"
 description: "Share a channel with your client, name the people who may approve for a brand, and they approve, request changes and comment from Slack without a Profaily account. You can require a client approval as well as the team's."
 section: "Slack"

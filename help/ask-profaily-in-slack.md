@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "How to ask Profaily questions in Slack"
 description: "Message Profaily or mention it in a linked channel to ask what goes out, what's waiting and what failed. When you ask for a change, it posts a card and only you can confirm it."
 section: "Slack"

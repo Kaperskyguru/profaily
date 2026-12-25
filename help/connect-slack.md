@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "How to connect Slack to Profaily"
 description: "A team admin adds Profaily to Slack in Settings → AI & Integrations → Slack, links a channel to a brand with /profaily link, and each person connects their own Profaily account the first time they use it. It's on Business and Agency."
 section: "Slack"

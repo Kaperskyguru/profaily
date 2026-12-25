@@ -1,12 +1,10 @@
 import "@/app/styles/slack.css";
-import { notFound } from "next/navigation";
 import { PageShell } from "@/components/layout/PageShell";
 import { CtaBand } from "@/components/sections/shared/CtaBand";
 import { Faq } from "@/components/sections/shared/Faq";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { OgUrl } from "@/components/ui/OgUrl";
-import { SLACK_LIVE } from "@/content/channels";
 import { faqJsonLd } from "@/content/comparisons";
 import { slackPage as c } from "@/content/slack";
 import { pageMetadata } from "@/lib/metadata";
@@ -24,9 +22,7 @@ const softwareJsonLd = {
   publisher: { "@type": "Organization", name: "Profaily", url: "https://useprofaily.com" },
 };
 
-/** Dark until launch day: the page does not exist (404) unless NEXT_PUBLIC_SLACK_LIVE=1 was set at build time. */
 export default function Page() {
-  if (!SLACK_LIVE) notFound();
   return (
     <PageShell>
       <OgUrl path={c.meta.path} />

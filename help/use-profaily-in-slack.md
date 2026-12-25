@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "How to use Profaily in Slack"
 description: "Review, comment, schedule and retry videos in Slack: what each card does, the /profaily commands, how a video you share becomes a draft, and when summaries and reminders arrive."
 section: "Slack"
