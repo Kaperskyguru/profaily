@@ -93,7 +93,7 @@ AI apps
 - Planoly turns images into a YouTube video. "Images aren't accepted."
 - Planoly has a one-tap compress/convert for refused video. Only automatic image compression and JPEG re-encoding.
 - Failed posts show the platform's reason. Only "failed" per channel is documented.
-- Planoly plans a whole campaign with AI. Campaigns are manual; Oly and routines draft posts.
+- (Retired 25 Dec 2026) "Campaigns are manual." Planoly's campaigns page now says Nyla "sets up the campaign and drafts the posts", with nothing scheduled until you approve, so campaigns is yes. Don't say Nyla schedules without approval.
 - Planoly has caption variables (placeholders are grid slots).
 - Facebook carousels with video, or Facebook profiles or groups.
 - Prices from the pricing cards as monthly ($24/$38/$64 are yearly-billing figures), or any pre-December price ($16/$28/$55, $14/$24/$47). Annual saving is up to 20%, not 15%.
@@ -125,3 +125,22 @@ AI apps
 - brandAccess: yes — Per workspace — /help/account-and-workspace/manage-team-members
 - mcp: yes — Planoly MCP in Claude and ChatGPT; drafting and scheduling on the free plan — /help/getting-started/planoly-mcp-setup
 - campaigns: partial — AI drafts a month of posts for you to approve; campaign groups are made by hand — / ("AI plans the month"); /help/getting-started/oly
+
+## Re-check, December 25, 2026
+- Every cell, step, the lede, the verdict and the price entry re-checked on Planoly's own pages. No mark changed.
+- Help articles updated December 22, 2026: choose-a-paid-plan, auto-post-validation, auto-post-vs-reminder, faq, create-and-schedule-a-post, navigate-your-workspace, planoly-mcp-setup, oly (now Nyla), post-now. Carousel-posts updated December 5, 2026; auto-post-to-instagram December 5, 2026.
+- Oly is now called Nyla (/help/getting-started/oly, canonical /help/getting-started/nyla, 2026-12-22; /ai-assistant). Nyla drafts posts; scheduling, publishing, replying and deleting wait for approval in the chat. Routine templates "save drafts; none of them schedules anything".
+- Campaigns: "Tell Nyla, Planoly's AI assistant, what you're launching and when"; draft posts are saved inside the campaign; "nothing gets scheduled until you approve it." (/solutions/campaigns, no date). The campaigns help article (2026-11-17) still describes manual campaigns. Homepage still says "AI plans the month" (/; stored copy Dec 24). campaigns cell text changed from "AI drafts a month of posts to approve" to "AI sets up a campaign and drafts posts to approve"; mark stays partial.
+- Publish now "retries only the failed channels"; "Channels that are already published, or already publishing, are skipped"; the web publishing card "shows each channel as it publishes or fails". No failure reason documented. (/help/scheduling-and-publishing/post-now, 2026-12-22)
+- Failure notice: "Planoly sends a push notification and an email"; Filters has a Failed status; setting "Autopost failure". (/help/scheduling-and-publishing/auto-post-vs-reminder, 2026-12-22)
+- Quick Schedule: "Quick Schedule does not schedule anything on its own"; "Planoly never fills them for you"; up to 50 slots; every paid plan. (/help/scheduling-and-publishing/quick-schedule, 2026-09-05)
+- Validation unchanged: only TikTok Photo Carousel and LinkedIn Page Post images re-encoded to JPEG automatically; otherwise "Crop or trim the file, then re-upload it." Crop banner still in the editor article (2026-08-31). (/help/scheduling-and-publishing/auto-post-validation, 2026-12-22)
+- Carousels (auto-post): Instagram 20 (was 10), TikTok photo 35, Facebook Page Post 20, LinkedIn 20, Threads 20. The Facebook help article (2026-10-21) still says carousels of up to 10 images. (/help/scheduling-and-publishing/carousel-posts, 2026-12-05)
+- YouTube: Shorts (vertical, 3 minutes or less) and long-form; title required 1 to 100 characters; "YouTube takes a single video and no images"; 5 posts per workspace in 24 hours. (/help/getting-started/auto-post-to-youtube, 2026-09-09)
+- Captions: "Each channel gets its own tab in the builder"; "Sync all channels" keeps one caption. No caption variables. (/help/scheduling-and-publishing/create-and-schedule-a-post, 2026-12-22)
+- Bulk create unchanged: "Bulk create only ever saves drafts"; file upload, Dropbox, Google Drive; 20 media per session; no CSV, no OneDrive. (/help/creating-content/bulk-create, 2026-09-05)
+- Team unchanged: owner and member; "There is no view-only invitation"; no approval step; Plan Report link for clients. (/help/account-and-workspace/manage-team-members, 2026-11-04)
+- The work-with-your-team article (comments and @mentions) could not be opened this run, so the team approvals price field now says "No; view-only links for clients" instead of "No; comments and view-only links".
+- MCP: Claude (chat and Cowork, Claude Code), ChatGPT, Grok, Cursor, Gemini CLI; drafting and scheduling need no paid plan. (/help/getting-started/planoly-mcp-setup, 2026-12-22)
+- Prices unchanged (/help/account-and-workspace/choose-a-paid-plan, 2026-12-22; /pricing): Starter $29 monthly ($24 yearly), 1 workspace, 1 user; Growth $48 ($38), 2 workspaces, 2 users; Professional $79 ($64), 6 and 6. "Prices are in USD." 14-day trial, card not stated. Add-on unit is "social set" on /pricing and "workspace" in help (same prices).
+- Reviewer round 1 (25 Dec): campaigns partial to yes (/solutions/campaigns: "sets up the campaign and drafts the posts"; "nothing gets scheduled until you approve it"). Team approvals field back to comments: "you review content by commenting on it" (/help/account-and-workspace/work-with-your-team, 2026-09-04), now "No; comments and report links for clients". Workflow step 4 now names the editor crop.

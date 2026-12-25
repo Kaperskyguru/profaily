@@ -8,7 +8,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Rival | Slug | Status | Last fully checked |
 |---|---|---|---|
 | Metricool | metricool-alternative | live | December 24, 2026 |
-| Buffer | buffer-alternative | live | December 9, 2026 |
+| Buffer | buffer-alternative | live | December 25, 2026 |
 | Postiz | postiz-alternative | live | December 24, 2026 |
 | Repurpose.io | repurpose-io-alternative | live | December 22, 2026 |
 | Later | later-alternative | live | December 10, 2026 |
@@ -17,7 +17,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Vista Social | vista-social-alternative | live | December 17, 2026 |
 | Pallyy | pallyy-alternative | live | December 16, 2026 |
 | Sked Social | sked-social-alternative | live | December 18, 2026 |
-| Planoly | planoly-alternative | live | December 2, 2026 |
+| Planoly | planoly-alternative | live | December 25, 2026 |
 | Plann | plann-alternative | live | December 9, 2026 |
 | Blotato | blotato-alternative | live | December 10, 2026 |
 | OpusClip | opusclip-alternative | live | December 16, 2026 |
