@@ -3,7 +3,7 @@ title: "How to ask Profaily questions in Slack"
 description: "Message Profaily or mention it in a linked channel to ask what goes out, what's waiting and what failed. When you ask for a change, it posts a card and only you can confirm it."
 section: "Slack"
 order: 4
-updated: "2026-12-22"
+updated: "2026-12-25"
 related:
   - "connect-slack"
   - "use-profaily-in-slack"
@@ -24,7 +24,9 @@ You need [Slack connected](/help/connect-slack) and your own Profaily account co
 ## Ask a question {#ask}
 
 - **In a channel,** mention Profaily in a channel that is linked to a brand: `@Profaily what goes out this week?` The answer is posted in the message's thread.
-- **In a direct message,** open Profaily in Slack's sidebar and write to it. It covers every brand you can open.
+- **In a direct message,** open Profaily under **Apps** in Slack's sidebar, choose the **Messages** tab and write to it. It covers every brand you can open.
+
+![A direct message to Profaily in Slack asking what goes out this week, and Profaily's answer for the brand and the dates.](/assets/help/ask-profaily-in-slack/ask-a-question.jpg)
 
 It cannot see a channel that isn't linked to a brand. In an unlinked channel it says so.
 
@@ -41,7 +43,9 @@ If you paste a video you shared from Slack, in a channel that follows one brand,
 
 Ask in the same way: `@Profaily schedule the teaser for tomorrow at 9am on TikTok`.
 
-Profaily never makes the change itself. It posts a card showing what it understood, with **Confirm**, **Edit** and **Cancel**. Only you, the person who asked, can press Confirm, and pressing it runs the change once, with your role. A card that waits too long expires, and you ask again.
+If the request leaves something open, Profaily asks first. For example, asked to make a draft, it asks which file in the Media Library to use. Answer in the same conversation.
+
+Profaily never makes the change itself. Once it has what it needs, it posts a card showing what it understood, with **Confirm**, **Edit** and **Cancel**. Only you, the person who asked, can press Confirm, and pressing it runs the change once, with your role. A card that waits too long expires, and you ask again.
 
 ## Limits {#limits}
 
