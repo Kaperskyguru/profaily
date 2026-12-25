@@ -78,7 +78,7 @@ Each person connects once, so that what they do in Slack is done as them and wit
 
 Type `/profaily today` again. You now get an answer.
 
-To disconnect your own account later, open **Settings → Your user** and press **Unlink** next to your Slack account.
+To disconnect your own account later, open **Settings → AI & Integrations**, find Slack under **Connected**, and press **Unlink**.
 
 ## Check that it works {#check}
 
