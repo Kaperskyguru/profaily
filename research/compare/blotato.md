@@ -1,6 +1,6 @@
-#### Blotato facts (blotato.com, checked December 10, 2026)
-- Blotato is live and sold today. It schedules and publishes to 12 platforms: X, LinkedIn, Facebook, Instagram, Pinterest, TikTok, Threads, Bluesky, YouTube, Slack, Discord and Google Business Profile. (/social-media-scheduler, "Facts checked November 2026")
-- Its pitch is "built first for the AI agent that runs your social media": one account lets Claude, ChatGPT or n8n schedule posts, read analytics on 8 platforms and answer Instagram and Facebook comments and DMs. (/social-media-scheduler, "Facts checked November 2026")
+#### Blotato facts (blotato.com, checked December 10, 2026; re-checked December 26, 2026)
+- Blotato is live and sold today. It schedules and publishes to 13 platforms: X, LinkedIn, Facebook, Instagram, Pinterest, TikTok, Threads, Bluesky, YouTube, Slack, Discord, Telegram and Google Business Profile. Telegram added December 14, 2026. ("Publish now or schedule on 13 platforms." /social-media-scheduler; /ai-info verified December 17, 2026; help.blotato.com/support/faqs; re-checked December 26, 2026)
+- Its pitch is "built first for the AI agent that runs your social media": one account lets Claude, ChatGPT or n8n schedule posts, read analytics on 8 of 13 platforms and answer Instagram and Facebook comments and DMs. (/social-media-scheduler, "Facts checked November 2026")
 - The help center lists the same publishing platforms and says Substack and WordPress/blogs are not supported. (help.blotato.com/support/faqs, no date)
 - Blotato has no changelog; the FAQ says to watch in-app notifications for new features. (help.blotato.com/support/faqs, no date)
 - In the web app you publish from the Post editor: open a draft, attach a video with Photo / Video > Upload, then Schedule, pick accounts (and any required Page, board or channel) and choose Now, Pick a time or Next free slot time. (help.blotato.com/start/posts, no date)
@@ -113,3 +113,14 @@ How you send one short video to TikTok, Reels and Shorts in Blotato's web app (a
 
 ## Review round 3 (December 10, 2026)
 - Retry: "Each destination is its own post with its own status"; "In the web app, retry from the Posts > Failed screen." Retrying resends only the failed destination, so yes (as on the Buffer page). (blotato.com/blog/social-media-api-errors; help.blotato.com/support/errors)
+
+## Re-check December 26, 2026
+- Every cell, step, lede and verdict re-checked against Blotato's own pages. Only changes: hero lede "a dozen" to "13 networks" (Telegram added Dec 14); fix text adds YouTube ("Blotato does not automatically convert YouTube videos." help.blotato.com/rest-api-reference/publish-post/media).
+- Blotato now "checks uploaded media against the target platform before publishing" and "A validation error without a supported conversion stops publication" (media page). The page (REST API reference) does not say when the check runs, and no check before scheduling is shown, so `ready` stays with no cell.
+- Instagram internal server errors: Blotato "auto-retries the post 2 times" (help.blotato.com/support/errors).
+- Team access: still "one user per account"; "Native multi-user and team-member access is not live yet" (help.blotato.com/settings/team-access). FAQ: "Blotato does not have a built-in approval-link feature in the web app."
+- New since Dec 10 (blog): Telegram (Dec 14), Zapier (Dec 16), WordPress plugin (Dec 20), Hermes plugin (Dec 21), Postman (Dec 24), viaSocket (Dec 25). None is bulk video import, approvals or failure email.
+- Slack: Blotato publishes text and images into Slack channels; no video, no approving or drafting inside Slack (/slack, "Updated November 2026"; /blog/blotato-slack-integration, Nov 16, 2026).
+- Prices unchanged: Solo $29/mo, monthly billing only, 5 accounts, 200 scheduled posts, no seat fees, one user, no approvals, 7-day trial with card. Team $97, Agency $197. (/pricing, /ai-info, December 26, 2026)
+- Reviewer round 1 proposed a `ready` partial for the publish-time media check. Not taken: the page shows a check "before publishing" but no check before you schedule (reviewer round 2 agreed). Workflow lede now names a use case (a founder posting a product demo).
+- Lead for the next audit: help.blotato.com/api/publish-post says Facebook "Video posts must use 'reel'". The facebook cell ("To a Page you pick") still holds.
