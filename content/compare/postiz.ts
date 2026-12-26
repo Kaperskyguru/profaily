@@ -59,6 +59,8 @@ export const postiz: ChecklistComparison = {
     team: { mark: "yes", text: "Team plan and up" },
     roles: { mark: "yes", text: "User, Admin and Super Admin" },
     brandAccess: { mark: "partial", text: "Separate organizations per brand" },
+    // Slack: docs.postiz.com/providers/slack, a channel Postiz posts into (checked 2026-12-26)
+    slack: { mark: "no", text: "Posts into Slack channels" },
     mcp: { mark: "yes", text: "MCP server, CLI and API" },
     campaigns: { mark: "partial", text: "AI agents plan and schedule posts" },
   },

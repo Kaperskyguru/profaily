@@ -109,7 +109,7 @@ Limits to note: Shorts under 60 seconds; TikTok 1 GB; Reels 1 GB (100 MB in one 
 - Approvals hold a post until someone approves. The help page only says team members can approve in chat.
 - Power User includes a team member (table "+1" vs card "1 User"). Use 1 user.
 - Plann emails you when a post fails, or shows the platform's reason. Not documented.
-- Plann checks each platform before scheduling, or has a compress/convert fix for video. Only automatic image resizing to JPG (cell is partial, images only).
+- Plann checks each platform before scheduling, or has a compress/convert fix for video. Only automatic image resizing to JPG (images only; fix cell is a cross from December 26, 2026).
 - Plann has a posting queue or time slots. Only "best times to post".
 - Plann imports a CSV, or from OneDrive.
 - Plann has an MCP, API connector, or AI campaign planning.
@@ -123,8 +123,11 @@ Limits to note: Shorts under 60 seconds; TikTok 1 GB; Reels 1 GB (100 MB in one 
 - Pricing read from the US, not from Nigeria; page says "All prices are in $USD" with no currency switcher.
 
 ## Re-check December 26, 2026
-- Every cell, step, lede and verdict re-checked against Plann's own pages; no mark changed. Facebook cell text now "Videos auto-posted to a Page, up to 45 minutes" (help /articles/10029622).
+- Every cell, step, lede and verdict re-checked against Plann's own pages; one mark changed (fix, below). Facebook cell text now "Videos auto-posted to a Page, up to 45 minutes" (help /articles/10029622).
 - Crossed rows re-searched (queue, variables, ytImages, ready, email, mcp, campaigns): still not shown. /news-and-updates/ shows nothing new since December 9.
 - Slack: no Slack integration shown on plannthat.com or its help center (searched December 26, 2026). Approvals run in Plann's team chat.
 - Prices unchanged (/pricing/, "All prices are in $USD", read December 26, 2026): Power User $15 monthly ($12.50 yearly), 1 brand, 1 user; Build $30 monthly ($25 yearly), 2 brands, 2 users, approval flows; Grow $75; 7-day free trial, no card.
 - Reviewer round 1: `fix` partial removed (now a cross). Plann only resizes and converts photos on upload (help /articles/10029628, images only); nothing on fixing a video a platform refused, so it is not the same job as one-tap Compress/Convert. Workflow lede now names a use case (small business posting its own product video).
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown on plannthat.com or its help center; approvals run in Plann's team chat. Not shown, not proof.

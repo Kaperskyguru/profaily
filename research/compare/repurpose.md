@@ -62,3 +62,6 @@ Help-center dates DD/MM/YYYY. Every cell, step, the lede, verdict and price entr
 - Pro trial: "Free plan, 10 posts" to "Yes, length not stated" (27 Nov 2026 release: "Trials move to Free when they end"; "Start Free Trial" button, no length).
 - fix text: "Resizes and converts files automatically" to "Resizes videos automatically" (homepage "sized right"; conversion is documented for Facebook only). Stays partial.
 - workflow lede: now one use case for a social media manager.
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown on repurpose.io or its help center (searched "Repurpose.io Slack", "site:repurpose.io slack"). Zapier hits for "Repurpose LOL" are a different product. Not shown, not proof.

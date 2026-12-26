@@ -114,3 +114,6 @@ AI
 - Facebook: Pages and Groups (Groups by notification); "scheduling reels is only available on Facebook Pages." TikTok: Automatic or Notify Me, 3 seconds to 10 minutes, up to 10 images. Calendar: Week and Month. MCP "included on every Buffer plan, including Free"; no campaign or weekly planning tool.
 - Prices unchanged: Essentials $6 and Team $12 per channel a month (monthly billing, channels 1 to 10); Essentials 1 user, Team unlimited; approvals Team only; 14-day trial; 5,000 posts per channel fair-use cap. (buffer.com/pricing.md, copy Dec 24)
 - Reviewer round 1 (25 Dec): step 1 now credits the Drive and Dropbox pickers ("Faster imports from Google Drive, Google Photos, Dropbox, Canva and Unsplash", 2026 recap; changelog Nov 30); workflow lede names a social media manager use case; price table brands "No brand limit" to "Not stated" (the pricing page prices per channel and never mentions brands).
+
+## Slack (checked December 26, 2026)
+- Buffer Slack app, in Beta: DMs for mentions, notes, approvals needed, approved or changes, failed or published, disconnected channels, empty queue. "The Buffer app sends notifications only." All plans; admins with Beta features on. (support.buffer.com/articles/getting-buffer-notifications-in-slack-pXfnYrnwea; buffer.com/integrations/slack, no date)

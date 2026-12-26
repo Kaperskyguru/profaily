@@ -46,3 +46,6 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 ## Row verdicts
 - cross: variables, ytImages, fix, email, retry, brandAccess (nothing found on the pages read).
 - partial: queue, drafts, import, ready, status, campaigns. The rest: yes.
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown (quso.ai/integrations); approval requests go by email (quso.ai/help/send-post-for-approval). Not shown, not proof.

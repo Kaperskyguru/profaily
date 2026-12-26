@@ -59,6 +59,8 @@ export const metricool: ChecklistComparison = {
     roles: { mark: "yes", text: "Six roles, plus custom roles" },
     approvals: { mark: "yes", text: "On Advanced, with outside reviewers" },
     brandAccess: { mark: "yes", text: "A role for each brand" },
+    // Slack: help.metricool.com/send-brand-notifications-to-slack-74zwl, "Slack messages are informational only." (checked 2026-12-26)
+    slack: { mark: "no", text: "Slack alerts only; no approving from Slack" },
     mcp: { mark: "yes", text: "Metricool MCP" },
     campaigns: { mark: "partial", text: "Claude drafts a week of posts via MCP" },
   },

@@ -66,6 +66,8 @@ export const vistaSocial: ChecklistComparison = {
     roles: { mark: "yes", text: "Admin, Profile Group Admin and Restricted user" },
     approvals: { mark: "yes", text: "Single-step, or multi-step on Advanced and up" },
     brandAccess: { mark: "yes", text: "Per profile group" },
+    // Slack: vistasocial.com/insights/ask-vista-in-slack, "can create posts and help schedule content" (checked 2026-12-26)
+    slack: { mark: "partial", text: "Ask Vista drafts and schedules from Slack, on Advanced and up" },
     mcp: { mark: "yes", text: "Vista Social MCP, on every plan" },
     campaigns: { mark: "yes", text: "Ask Vista drafts and schedules a campaign" },
   },

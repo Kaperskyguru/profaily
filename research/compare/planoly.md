@@ -144,3 +144,6 @@ AI apps
 - MCP: Claude (chat and Cowork, Claude Code), ChatGPT, Grok, Cursor, Gemini CLI; drafting and scheduling need no paid plan. (/help/getting-started/planoly-mcp-setup, 2026-12-22)
 - Prices unchanged (/help/account-and-workspace/choose-a-paid-plan, 2026-12-22; /pricing): Starter $29 monthly ($24 yearly), 1 workspace, 1 user; Growth $48 ($38), 2 workspaces, 2 users; Professional $79 ($64), 6 and 6. "Prices are in USD." 14-day trial, card not stated. Add-on unit is "social set" on /pricing and "workspace" in help (same prices).
 - Reviewer round 1 (25 Dec): campaigns partial to yes (/solutions/campaigns: "sets up the campaign and drafts the posts"; "nothing gets scheduled until you approve it"). Team approvals field back to comments: "you review content by commenting on it" (/help/account-and-workspace/work-with-your-team, 2026-09-04), now "No; comments and report links for clients". Workflow step 4 now names the editor crop.
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown; mentions send email and push (planoly.com/help/account-and-workspace/work-with-your-team, September 4, 2026). Not shown, not proof.

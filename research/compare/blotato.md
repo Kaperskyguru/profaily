@@ -124,3 +124,6 @@ How you send one short video to TikTok, Reels and Shorts in Blotato's web app (a
 - Prices unchanged: Solo $29/mo, monthly billing only, 5 accounts, 200 scheduled posts, no seat fees, one user, no approvals, 7-day trial with card. Team $97, Agency $197. (/pricing, /ai-info, December 26, 2026)
 - Reviewer round 1 proposed a `ready` partial for the publish-time media check. Not taken: the page shows a check "before publishing" but no check before you schedule (reviewer round 2 agreed). Workflow lede now names a use case (a founder posting a product demo).
 - Lead for the next audit: help.blotato.com/api/publish-post says Facebook "Video posts must use 'reel'". The facebook cell ("To a Page you pick") still holds.
+
+## Slack (checked December 26, 2026)
+- Publishes text and images into Slack channels; no video, no approving or drafting inside Slack. (blotato.com/slack, "Updated November 2026")

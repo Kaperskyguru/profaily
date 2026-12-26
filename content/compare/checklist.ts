@@ -11,7 +11,7 @@ export type FeatureId =
   | "tiktok" | "instagram" | "youtube" | "facebook"
   | "captions" | "ytTitle" | "variables" | "images" | "ytImages"
   | "ready" | "fix" | "status" | "email" | "retry"
-  | "team" | "roles" | "approvals" | "brandAccess"
+  | "team" | "roles" | "approvals" | "brandAccess" | "slack"
   | "mcp" | "campaigns";
 
 export type FeatureRow = { id: FeatureId; label: string; us: string };
@@ -64,6 +64,7 @@ export const featureGroups: FeatureGroup[] = [
       { id: "roles", label: "Roles", us: "Viewer, Editor, Producer and Admin" },
       { id: "approvals", label: "Approval before it posts", us: "An Editor's video waits for a Producer or Admin" },
       { id: "brandAccess", label: "Choose what each person can reach", us: "Per brand" },
+      { id: "slack", label: "Approve and schedule from Slack", us: "Approve, schedule and retry videos in Slack" },
     ],
   },
   {
