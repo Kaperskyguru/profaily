@@ -151,3 +151,6 @@ Every cell, step, the lede, verdict and price entry re-read against Publer's own
 - workflow lede: now one use case for a social media manager.
 - solo people: "Just you, extra members cost more" (Professional "1 user, 0 additional members" at the starting price; extra members sold, 15h4yqh).
 - Not applied: the shared price-note date (CHECKED in pricing.ts, shared helper; already waiting for Solomon) and the types.ts comment.
+
+## Slack (checked December 26, 2026)
+- No Slack integration of its own; the Zapier guide suggests Slack messages when posts publish. Failed-post alerts by email and in-app. (publer.com/blog/publer-zapier-automation-guide, modified 2026-07-21)

@@ -53,3 +53,6 @@
 - Printed prices are yearly-billed: Starter $18.75, Growth $37.50, Scale $82.50 a month, "3 months free | 25% off". Monthly billing works out to $25 / $50 / $110 (toggle, not printed as text). Unchanged since Nov 25.
 - Starter: 1 social set, 1 of each network, 1 user, 30 posts per profile, no approvals. Growth: 2 social sets, 2 users, 180 posts per profile, approvals. Scale: 6 social sets, 4 users, unlimited posts. 14-day trial on all.
 - Help article on choosing a plan says yearly plans give "4 months free", against "3 months free | 25% off" on /pricing; the pricing page is followed. (help.later.com/hc/en-us/articles/360059362253)
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown on later.com or help.later.com (searched). Not shown, not proof.

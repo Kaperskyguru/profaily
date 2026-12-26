@@ -121,3 +121,6 @@ Limits to note: Shorts under 60 seconds; TikTok 1 GB; Reels 1 GB (100 MB in one 
 - Round 1: fix crossed → partial (photos resized/converted to JPG, help 10029628); retry/status text moved off 2022-only wording; price team.approvals "Yes, in team chat" → "Approve in team chat" (nothing says posts are held); "best time" dropped from the TikTok step (TikTok article shows Post Now or Custom Time only); YouTube cell adds "under 60 seconds"; lede cut from a three-item list.
 - Round 2: retry cell and "them" step 5 now include Plann's own auto-retry ("we'll try again (and again, and again!)", /news/new-instagram-auto-post/, 2022, still published); captions text shortened.
 - Pricing read from the US, not from Nigeria; page says "All prices are in $USD" with no currency switcher.
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown on plannthat.com or its help center; approvals run in Plann's team chat. Not shown, not proof.

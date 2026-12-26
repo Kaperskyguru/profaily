@@ -141,3 +141,6 @@ Changelog (metricool.com/whats-new/; latest entry is November 2026, published 20
 - YouTube title field "Max 100 characters"; long videos supported; images not supported on YouTube. (help.metricool.com/schedule-and-publish-on-youtube-gof0k, updated 2026-11-17; help.metricool.com/scheduling-and-posting-options-by-social-network-cwmb3, updated 2026-11-17)
 - Instagram carousels: images and videos, videos up to 60 seconds, up to 10 items. (cwmb3, updated 2026-11-17)
 - Pricing re-confirmed (monthly, USD, excl. VAT): Starter up to 5 brands, Advanced up to 15 brands with unlimited team members and post approvals; no trial, free plan instead. (metricool.com/pricing/)
+
+## Slack (checked December 26, 2026)
+- Brand notifications to Slack for 7 events (approved, rejected, note, published with warnings, failed, manual post ready, connection expired). "Slack messages are informational only." "can't approve, reject, or reply to a post from Slack". Paid plans except AppSumo. (help.metricool.com/send-brand-notifications-to-slack-74zwl, modified 2026-11-20)

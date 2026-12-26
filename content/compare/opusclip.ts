@@ -60,6 +60,8 @@ export const opusclip: ChecklistComparison = {
     team: { mark: "yes", text: "A team workspace on Pro" },
     roles: { mark: "yes", text: "Team owner and Team member" },
     brandAccess: { mark: "partial", text: "Sub-teams, on Business" },
+    // Slack: opus.pro/mcp/inspiration/get-your-best-unposted-clip-in-slack-every-morning, your own agent plus a Slack MCP (checked 2026-12-26)
+    slack: { mark: "no", text: "Only through your own AI agent and a Slack MCP" },
     mcp: { mark: "yes", text: "Claude, ChatGPT and others, on Pro" },
     campaigns: { mark: "partial", text: "Claude lines up a batch; you confirm it once" },
   },
