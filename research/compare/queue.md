@@ -18,8 +18,8 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Pallyy | pallyy-alternative | live | December 16, 2026 |
 | Sked Social | sked-social-alternative | live | December 18, 2026 |
 | Planoly | planoly-alternative | live | December 25, 2026 |
-| Plann | plann-alternative | live | December 9, 2026 |
-| Blotato | blotato-alternative | live | December 10, 2026 |
+| Plann | plann-alternative | live | December 26, 2026 |
+| Blotato | blotato-alternative | live | December 26, 2026 |
 | OpusClip | opusclip-alternative | live | December 16, 2026 |
 | quso.ai | quso-ai-alternative | live | December 17, 2026 |
 
