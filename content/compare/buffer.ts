@@ -63,6 +63,8 @@ export const buffer: ChecklistComparison = {
     roles: { mark: "yes", text: "Admin, Creator, Collaborator and Viewer" },
     approvals: { mark: "yes", text: "On the Team plan" },
     brandAccess: { mark: "yes", text: "Per channel" },
+    // Slack: support.buffer.com/articles/getting-buffer-notifications-in-slack-pXfnYrnwea, "sends notifications only" (checked 2026-12-26)
+    slack: { mark: "no", text: "Slack notifications only, in beta" },
     mcp: { mark: "yes", text: "Buffer MCP server" },
     // buffer.com/changelog/talk-to-your-agent-via-mcp (checked 2026-12-25)
     campaigns: { mark: "partial", text: "Claude drafts a week of posts via MCP" },

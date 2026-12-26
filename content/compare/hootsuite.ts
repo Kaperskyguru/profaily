@@ -62,6 +62,8 @@ export const hootsuite: ChecklistComparison = {
     roles: { mark: "yes", text: "Organization, team and social account permissions" },
     approvals: { mark: "yes", text: "On Advanced and Enterprise plans" },
     brandAccess: { mark: "yes", text: "Per social account" },
+    // Slack: help.hootsuite.com/s/article/slack, shares posts into Slack, one way (checked 2026-12-26)
+    slack: { mark: "no", text: "Shares posts into Slack to discuss" },
     mcp: { mark: "partial", text: "Perch MCP saves drafts to publish in Hootsuite" },
     campaigns: { mark: "partial", text: "Perch MCP drafts one post per instruction" },
   },

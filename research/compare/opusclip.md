@@ -42,3 +42,6 @@ Help articles (help.opus.pro) show no updated date. Several pages came back as s
 ## Row verdicts
 - cross: variables, images, ytImages, fix, email, retry, approvals (nothing found on its own pages).
 - partial: queue, drafts, import, ready, status, brandAccess, campaigns. The rest: yes.
+
+## Slack (checked December 26, 2026)
+- No Slack app. OpusClip's MCP inspiration page describes your own agent using OpusClip MCP plus a separate Slack MCP; a check-mark reaction "tells the agent to publish or schedule it". MCP needs Pro. (opus.pro/mcp/inspiration/get-your-best-unposted-clip-in-slack-every-morning, no date)

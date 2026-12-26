@@ -66,6 +66,8 @@ export const skedSocial: ChecklistComparison = {
     roles: { mark: "yes", text: "Role-based access, on Accelerate" },
     approvals: { mark: "yes", text: "Internal and client approvals, on Accelerate" },
     brandAccess: { mark: "yes", text: "Per social profile" },
+    // Slack: help.skedsocial.com/notifications-on-sked-beta-information, notifications in beta (checked 2026-12-26)
+    slack: { mark: "no", text: "Slack alerts, client approvals included, in beta" },
     mcp: { mark: "yes", text: "Sked Social MCP; scheduling needs an add-on" },
     campaigns: { mark: "partial", text: "Its MCP drafts and schedules posts" },
   },
