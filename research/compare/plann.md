@@ -1,4 +1,4 @@
-#### Plann facts (plannthat.com, checked December 9, 2026)
+#### Plann facts (plannthat.com, checked December 9, 2026; re-checked December 26, 2026)
 
 Brand is "Plann" (logo file "plann-by-linktree"), domain plannthat.com, help centre help.plannthat.com (Intercom; articles show a date). Plann is owned by Linktree and also sold inside Linktree as "Social Planner". The pricing page was read live on December 9, 2026 (raw HTML, comparison table parsed). Most help pages came back as stored copies taken between October and December 2026; dates below are each article's own date. No dated changelog: /news-and-updates/ lists posts with no dates (newest: Threads, first comment on Facebook/LinkedIn, Linktree acquisition).
 
@@ -24,10 +24,10 @@ Bulk import
 
 Channels
 - TikTok: paid Plann Plus; MP4/WebM, up to 1 GB, 540p minimum, 3 s to 10 min (everyone 3 min, some 10 min); privacy, comments/duet/stitch toggles, branded-content disclosure; photo carousels up to 35 images with an auto-added sound. (help /articles/10023445-how-to-create-schedule-your-tiktok-posts, 2025-01-17)
-- Older TikTok article says auto-post captions are limited to 150 characters. (help /articles/8115173-how-to-auto-post-to-tiktok, "Updated over a week ago", stored copy)
-- Instagram Reels auto-post: 3 s to 15 min, 1 GB (Reels article says 100 MB), 9:16 recommended; cover image; "Share to main grid" toggle. Creator and Business accounts only; 25 API posts per 24 hours. (help /articles/10022858-how-to-schedule-instagram-reels, 2025-11-11; /articles/10029624-auto-post-restrictions-for-instagram, 2025-05-22)
+- Current TikTok article gives a 2,200-character auto-post caption limit (help /articles/10023445, read December 26, 2026). Older TikTok article says auto-post captions are limited to 150 characters. (help /articles/8115173-how-to-auto-post-to-tiktok, "Updated over a week ago", stored copy)
+- Instagram Reels auto-post: 5 s to 15 min per the current Reels article ("5 seconds to 15 minutes max", December 26, 2026; was 3 s), 1 GB (Reels article says 100 MB), 9:16 recommended; cover image; "Share to main grid" toggle. Creator and Business accounts only; 25 API posts per 24 hours. (help /articles/10022858-how-to-schedule-instagram-reels, 2025-11-11; /articles/10029624-auto-post-restrictions-for-instagram, 2025-05-22)
 - YouTube: Shorts only. Vertical or square, "Under 60 seconds", ideally 500 MB or less. Title required "and doubles as the video description"; Public/Private/Unlisted and made-for-kids required; playlist, licence, category, tags optional; no custom thumbnail. No long-form YouTube page found. (help /articles/10023442-how-to-create-schedule-your-youtube-shorts, 2025-01-17)
-- Facebook: Business Page connection; post types and video limits not documented. (help /articles/10023444-how-to-create-schedule-your-facebook-posts, 2025-01-17)
+- Facebook: Pages only ("Publishing on Facebook is only for Facebook pages."); text, image, carousel (up to 10) and single video posts, video 3 seconds to 45 minutes, up to 1 GB. No Facebook Reels mentioned. (help /articles/10029622-auto-post-restrictions-for-facebook, 2025-01-17, read December 26, 2026) Older line: Business Page connection. (help /articles/10023444-how-to-create-schedule-your-facebook-posts, 2025-01-17)
 
 Captions and media
 - Cross Post: pick other platforms with the plus icon, then click each platform icon to change caption, hashtags, date and time, and extra media. Each platform counts as a separate post towards limits. (help /articles/10023426-how-to-cross-post, 2025-11-10)
@@ -79,7 +79,7 @@ Limits to note: Shorts under 60 seconds; TikTok 1 GB; Reels 1 GB (100 MB in one 
 - images: yes — Instagram and TikTok carousels — help /articles/10029624; /articles/10023445
 - ytImages: none — Shorts are video only — help /articles/10023442
 - ready: none — Rules listed, no pre-schedule check described — help /articles/10029624-auto-post-restrictions-for-instagram
-- fix: partial — Photos resized and converted to JPG — help /articles/10029628-does-scheduling-with-plann-affect-image-quality (automatic, images only; ticked as partial after review, like Vista Social and Buffer automatic processing)
+- fix: no cell (cross) from December 26, 2026. Plann resizes photos and converts them to JPG on upload (help /articles/10029628, automatic, images only). Was partial; reviewer round 1 on Dec 26 found nothing on fixing a refused video file, so it is not the same job.
 - status: partial — Flags a post that failed to publish — /news/new-instagram-auto-post/ (2022); help /articles/10029636
 - email: none — Failure notice is a phone push, not email — /news/new-instagram-auto-post/; help /articles/10024118
 - retry: partial — Retries for you, then Post Now by hand — /news/new-instagram-auto-post/ (2022); help /articles/10029636
@@ -121,3 +121,10 @@ Limits to note: Shorts under 60 seconds; TikTok 1 GB; Reels 1 GB (100 MB in one 
 - Round 1: fix crossed → partial (photos resized/converted to JPG, help 10029628); retry/status text moved off 2022-only wording; price team.approvals "Yes, in team chat" → "Approve in team chat" (nothing says posts are held); "best time" dropped from the TikTok step (TikTok article shows Post Now or Custom Time only); YouTube cell adds "under 60 seconds"; lede cut from a three-item list.
 - Round 2: retry cell and "them" step 5 now include Plann's own auto-retry ("we'll try again (and again, and again!)", /news/new-instagram-auto-post/, 2022, still published); captions text shortened.
 - Pricing read from the US, not from Nigeria; page says "All prices are in $USD" with no currency switcher.
+
+## Re-check December 26, 2026
+- Every cell, step, lede and verdict re-checked against Plann's own pages; no mark changed. Facebook cell text now "Videos auto-posted to a Page, up to 45 minutes" (help /articles/10029622).
+- Crossed rows re-searched (queue, variables, ytImages, ready, email, mcp, campaigns): still not shown. /news-and-updates/ shows nothing new since December 9.
+- Slack: no Slack integration shown on plannthat.com or its help center (searched December 26, 2026). Approvals run in Plann's team chat.
+- Prices unchanged (/pricing/, "All prices are in $USD", read December 26, 2026): Power User $15 monthly ($12.50 yearly), 1 brand, 1 user; Build $30 monthly ($25 yearly), 2 brands, 2 users, approval flows; Grow $75; 7-day free trial, no card.
+- Reviewer round 1: `fix` partial removed (now a cross). Plann only resizes and converts photos on upload (help /articles/10029628, images only); nothing on fixing a video a platform refused, so it is not the same job as one-tap Compress/Convert. Workflow lede now names a use case (small business posting its own product video).
