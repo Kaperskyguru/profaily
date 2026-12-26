@@ -116,10 +116,11 @@ How you send one short video to TikTok, Reels and Shorts in Blotato's web app (a
 
 ## Re-check December 26, 2026
 - Every cell, step, lede and verdict re-checked against Blotato's own pages. Only changes: hero lede "a dozen" to "13 networks" (Telegram added Dec 14); fix text adds YouTube ("Blotato does not automatically convert YouTube videos." help.blotato.com/rest-api-reference/publish-post/media).
-- Blotato now "checks uploaded media against the target platform before publishing" and "A validation error without a supported conversion stops publication" (media page). This is at publish time, after scheduling, so `ready` stays with no cell.
+- Blotato now "checks uploaded media against the target platform before publishing" and "A validation error without a supported conversion stops publication" (media page). The page (REST API reference) does not say when the check runs, and no check before scheduling is shown, so `ready` stays with no cell.
 - Instagram internal server errors: Blotato "auto-retries the post 2 times" (help.blotato.com/support/errors).
 - Team access: still "one user per account"; "Native multi-user and team-member access is not live yet" (help.blotato.com/settings/team-access). FAQ: "Blotato does not have a built-in approval-link feature in the web app."
 - New since Dec 10 (blog): Telegram (Dec 14), Zapier (Dec 16), WordPress plugin (Dec 20), Hermes plugin (Dec 21), Postman (Dec 24), viaSocket (Dec 25). None is bulk video import, approvals or failure email.
 - Slack: Blotato publishes text and images into Slack channels; no video, no approving or drafting inside Slack (/slack, "Updated November 2026"; /blog/blotato-slack-integration, Nov 16, 2026).
 - Prices unchanged: Solo $29/mo, monthly billing only, 5 accounts, 200 scheduled posts, no seat fees, one user, no approvals, 7-day trial with card. Team $97, Agency $197. (/pricing, /ai-info, December 26, 2026)
-- Reviewer round 1 proposed a `ready` partial for the publish-time media check. Not taken: the check runs "before publishing", after you schedule, so it is not a check before you schedule. Workflow lede now names a use case (a founder posting a product demo).
+- Reviewer round 1 proposed a `ready` partial for the publish-time media check. Not taken: the page shows a check "before publishing" but no check before you schedule (reviewer round 2 agreed). Workflow lede now names a use case (a founder posting a product demo).
+- Lead for the next audit: help.blotato.com/api/publish-post says Facebook "Video posts must use 'reel'". The facebook cell ("To a Page you pick") still holds.
