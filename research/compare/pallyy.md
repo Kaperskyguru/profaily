@@ -103,3 +103,6 @@ AI apps
 - Scheduling still "validates every post against its network's rules"; failed results carry a reason code. No retry endpoint; the publish page says to fix the issue and reschedule. (/docs/api/post-sets, Dec 9, 2026; /features/publish)
 - MCP has 17 tools, none for retry or campaigns. (/docs/api/mcp/tools, Dec 1, 2026) "Available on every plan". (/ai-info)
 - Price `basis` reworded from "per social set" to "1 social set, $10 per extra set": the pricing page lists "+$10/mo per extra set" on Pro. The price itself didn't move. (/pricing)
+
+## Slack (checked December 26, 2026)
+- No Slack integration shown (pallyy.com/integrations; pallyy.com/help/notifications, in-app bell only, August 20, 2026). Not shown, not proof.

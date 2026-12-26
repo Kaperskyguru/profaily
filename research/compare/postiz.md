@@ -79,3 +79,6 @@ None of the docs pages show an updated date. postiz.com/ metadata shows modified
 - Postiz imports posts in bulk or from CSV.
 - Postiz turns your own images into a YouTube video.
 - An exact platform count; prices outside pricing.ts; links; Profaily gaps.
+
+## Slack (checked December 26, 2026)
+- Slack is a provider Postiz posts into (public channels). Approving Grok Bot posts happens in Postiz, not Slack. (docs.postiz.com/providers/slack; postiz.com/grok-bot/slack, no date)

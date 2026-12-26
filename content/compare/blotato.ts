@@ -59,6 +59,8 @@ export const blotato: ChecklistComparison = {
     fix: { mark: "partial", text: "Converts some short videos, but not TikTok's" },
     status: { mark: "yes", text: "Scheduled, Published or Failed, with each error" },
     retry: { mark: "yes", text: "Each platform is its own post; retry it from Failed" },
+    // Slack: blotato.com/slack, publishes text and images into Slack (checked 2026-12-26)
+    slack: { mark: "no", text: "Publishes text and images into Slack" },
     mcp: { mark: "yes", text: "Claude, ChatGPT and others can schedule posts" },
     campaigns: { mark: "partial", text: "Claude fills a week of slots via MCP" },
   },

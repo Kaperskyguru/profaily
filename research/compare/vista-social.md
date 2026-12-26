@@ -103,3 +103,6 @@ Pages were read live or as stored copies from Dec 14 to 17 unless noted.
 - Approvals: single-step on Professional, multi-step on Advanced and up. (/hc/en-us/articles/46431598676251; /insights/vista-social-vs-hootsuite/, Oct 2026)
 - MCP: "available on all Vista Social plans"; "checks character limits, missing media, and formatting issues before anything publishes". (/hc/en-us/articles/40393513382043)
 - Prices: Professional $99, 15 profiles, 2 users; Advanced $199, 30 / 3; Scale $449, 70 / 4; "unlimited scheduling"; 14 days, no card. (/insights/vista-social-vs-later, updated Sep 7; profile and user counts also in /hc/en-us/articles/16791787436059, stored copy Dec 16)
+
+## Slack (checked December 26, 2026)
+- Slack notifications by webhook on Professional and up (support.vistasocial.com/hc/en-us/articles/23097327081755-Slack-Integration). Ask Vista in Slack: "Ask Vista can create posts and help schedule content when the person asking has the required access." On Advanced, Scale and Enterprise. "Posts and replies follow your approval workflows"; approving is not described in Slack. (vistasocial.com/insights/ask-vista-in-slack, updated November 30, 2026)

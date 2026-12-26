@@ -63,3 +63,6 @@ Help pages read on help.hootsuite.com; some came back as stored copies, dates no
 - Perch MCP: "can't publish or schedule posts"; "one draft per instruction". (/s/article/perch-mcp-connector, updated Dec 7)
 - MCP cell moved from yes to partial: the connector saves drafts and can't schedule. Still a tick.
 - whats-new since Nov 25: nothing new. (hootsuite.com/whats-new, stored copy Dec 17)
+
+## Slack (checked December 26, 2026)
+- Slack app shares Facebook, Instagram and X posts from Hootsuite into Slack; "The free Slack app allows you to share to channels and comment on posts." "You can share messages to Slack, but you cannot share from Slack to Hootsuite." (help.hootsuite.com/s/article/slack, updated October 26, 2026)

@@ -113,3 +113,6 @@ How you send one short video to TikTok, Reels and Shorts in Blotato's web app (a
 
 ## Review round 3 (December 10, 2026)
 - Retry: "Each destination is its own post with its own status"; "In the web app, retry from the Posts > Failed screen." Retrying resends only the failed destination, so yes (as on the Buffer page). (blotato.com/blog/social-media-api-errors; help.blotato.com/support/errors)
+
+## Slack (checked December 26, 2026)
+- Publishes text and images into Slack channels; no video, no approving or drafting inside Slack. (blotato.com/slack, "Updated November 2026")
