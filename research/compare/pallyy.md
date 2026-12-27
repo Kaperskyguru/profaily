@@ -106,3 +106,9 @@ AI apps
 
 ## Slack (checked December 26, 2026)
 - No Slack integration shown (pallyy.com/integrations; pallyy.com/help/notifications, in-app bell only, August 20, 2026). Not shown, not proof.
+
+## Re-check, December 27, 2026 (full; checked moved to December 27, 2026)
+- No changelog entry after "Team member roles" (Oct 28, 2026). Every cell, step, the lede and the verdict still backed (help pages updated Aug to Nov 2026, /docs/api/post-sets Dec 9, 2026). No mark, text or price changed.
+- Crossed rows searched again (variables, image-to-video, fix, manual retry, campaigns, Slack, CSV or Google Drive import, long YouTube videos): none found.
+- Prices unchanged: Pro $25 (1 set, +$10 per set, 1 user), Agency $99 (10 sets, 3 users, extra users $10), Scale $199 (30 sets, 10 users), 11 accounts per set, unlimited posts, 14-day trial with card. (/pricing)
+- Workflow lede now names a use case.

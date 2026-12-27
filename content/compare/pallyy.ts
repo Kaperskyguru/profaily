@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Pallyy, checklist layout. Pallyy cells come from Pallyy's own help center, feature pages, docs,
- * changelog and pricing page (research notes in research/compare/pallyy.md, checked 16 Dec 2026). A feature
+ * changelog and pricing page (research notes in research/compare/pallyy.md, checked 16 and 27 Dec 2026). A feature
  * its docs don't show is left out and renders as a cross.
  */
 export const pallyy: ChecklistComparison = {
@@ -14,7 +14,7 @@ export const pallyy: ChecklistComparison = {
     description:
       "Profaily vs Pallyy for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 16, 2026",
+  checked: "December 27, 2026",
   hero: {
     lede:
       "Pallyy is a scheduler for brands and agencies. Each client gets its own social set, and clients can approve posts from a shared calendar link. Profaily is the video-first scheduler for video marketing teams: one upload to TikTok, Reels and Shorts, and a one-tap fix when TikTok or Instagram would refuse the file.",
@@ -23,7 +23,7 @@ export const pallyy: ChecklistComparison = {
     "For a video team, Profaily pulls the week's batch in from Drive, Dropbox, OneDrive or a CSV file, and each platform is checked before anything is booked. You can also plan a whole campaign from ChatGPT or Claude, and nothing is scheduled until you confirm.",
   workflow: {
     title: "One short video, to TikTok, Reels and Shorts",
-    lede: "Here's one video going to TikTok, Reels and Shorts in each tool, based on Pallyy's own help pages and changelog.",
+    lede: "Say your agency posts a client's product video every week. Here's that one video going to TikTok, Reels and Shorts in each tool, based on Pallyy's own help pages and changelog.",
     them: [
       "Create a post, pick your TikTok, Instagram and YouTube accounts, and add the video.",
       "Tailor each network's version of the caption, and give the Short its own title.",
