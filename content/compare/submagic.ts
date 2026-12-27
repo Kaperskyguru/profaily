@@ -26,7 +26,7 @@ export const submagic: ChecklistComparison = {
     lede: "Say you're a social media manager posting a client's finished product video. Here's that one video going to TikTok, Reels and Shorts in each tool, based on Submagic's own help pages and docs.",
     them: [
       "Upload or edit the video in Submagic, then export it.",
-      "Open the Publish tab and connect TikTok, Instagram and YouTube.",
+      "Open the video's Publish tab, where your connected accounts are listed.",
       "Turn on each platform, and pick Reel or Story for Instagram.",
       "Check the caption, title and tags its AI fills in for each platform.",
       "Publish now, or pick a date and time on Pro or Business.",
@@ -48,7 +48,7 @@ export const submagic: ChecklistComparison = {
     instagram: { mark: "yes", text: "Reels or Stories" },
     // YouTube: submagic.co/social-media-scheduler FAQ (checked 2026-12-27)
     youtube: { mark: "yes", text: "Shorts" },
-    // Facebook: care.submagic.co changelog (June 8, 2026), publish API, submagic.co/facebook-post-scheduler "Facebook Reels are the supported format" (checked 2026-12-27)
+    // Facebook: submagic.canny.io/changelog (June 8, 2026), publish API, submagic.co/facebook-post-scheduler "Facebook Reels are the supported format" (checked 2026-12-27)
     facebook: { mark: "partial", text: "Reels only" },
     captions: { mark: "yes", text: "AI fills each platform's caption; you edit it" },
     ytTitle: { mark: "yes", text: "Its own title, filled in by AI" },

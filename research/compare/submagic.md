@@ -40,3 +40,7 @@
 - Facebook: changelog June 8, 2026 "Publish to TikTok, Instagram, YouTube, LinkedIn, X, and Facebook in 2 clicks" (submagic.canny.io/changelog); facebook-post-scheduler "Facebook Reels are the supported format"; the "When Facebook ships" lines look like leftover copy. Text now "Reels only" (partial).
 - Team: "Business adds team collaboration" (submagic.co/free-social-media-scheduler). Text now "Shared workspaces, on Business".
 - Verdict says "Profaily's Business plan", since Submagic also sells a Business plan.
+
+## Reviewer round 3 (December 27, 2026)
+- Step 2 now "Open the video's Publish tab, where your connected accounts are listed." ("Connected accounts appear in the Publish tab with a toggle", care.submagic.co how-to-publish article). Connecting accounts is one-time setup.
+- Facebook cell: round 3 proposed either a partial naming the conflict or a full "yes, Reels" to match Later and Buffer. Left as partial "Reels only" for Solomon. The row is hidden while FACEBOOK_LIVE is off.
