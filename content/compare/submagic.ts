@@ -20,7 +20,7 @@ export const submagic: ChecklistComparison = {
       "Submagic is an AI editor that turns raw footage into captioned shorts, and it can publish them too. Profaily is the video-first scheduler for social media managers and video teams: the week's videos go to TikTok, Reels and Shorts from one calendar, each checked before it's booked.",
   },
   verdict:
-    "For a video team, Profaily keeps the week's videos on one calendar, and each new video takes the next free slot in your queue. A file TikTok or Instagram would refuse is fixed with one tap. If one platform fails, you get an email and retry just that one. On the Business plan, an Editor's video waits for a Producer or Admin before it goes out.",
+    "For a video team, Profaily keeps the week's videos on one calendar, and each new video takes the next free slot in your queue. A file TikTok or Instagram would refuse is fixed with one tap. If one platform fails, you get an email and retry just that one. On Profaily's Business plan, an Editor's video waits for a Producer or Admin before it goes out.",
   workflow: {
     title: "One finished product video, to TikTok, Reels and Shorts",
     lede: "Say you're a social media manager posting a client's finished product video. Here's that one video going to TikTok, Reels and Shorts in each tool, based on Submagic's own help pages and docs.",
@@ -48,12 +48,12 @@ export const submagic: ChecklistComparison = {
     instagram: { mark: "yes", text: "Reels or Stories" },
     // YouTube: submagic.co/social-media-scheduler FAQ (checked 2026-12-27)
     youtube: { mark: "yes", text: "Shorts" },
-    // Facebook: care.submagic.co how-to-publish article lists Facebook; submagic.co/facebook-post-scheduler says "When Facebook ships" (checked 2026-12-27)
-    facebook: { mark: "partial", text: "Listed in its help docs, not yet live" },
+    // Facebook: care.submagic.co changelog (June 8, 2026), publish API, submagic.co/facebook-post-scheduler "Facebook Reels are the supported format" (checked 2026-12-27)
+    facebook: { mark: "partial", text: "Reels only" },
     captions: { mark: "yes", text: "AI fills each platform's caption; you edit it" },
     ytTitle: { mark: "yes", text: "Its own title, filled in by AI" },
     status: { mark: "partial", text: "Failed posts carry an error message, in its API" },
-    team: { mark: "yes", text: "Shared team workspaces" },
+    team: { mark: "yes", text: "Shared workspaces, on Business" },
     mcp: { mark: "yes", text: "Submagic MCP for Claude and ChatGPT" },
   },
 };

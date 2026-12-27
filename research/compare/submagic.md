@@ -23,7 +23,7 @@
 
 ## Do NOT say
 - Submagic can't post or only exports (it publishes and schedules to six networks).
-- Facebook is fully live (its own Facebook page says "When Facebook ships").
+- Facebook posts other than Reels.
 - Starter publishes, or free users can schedule.
 - Long YouTube videos.
 - Dropbox, OneDrive or CSV import.
@@ -35,3 +35,8 @@
 - YouTube title: "titles, descriptions, tags, captions, and first comments vary by platform" (submagic.co/social-media-scheduler); API `title` required.
 - Solo people "Just you": "Business adds team collaboration" (submagic.co/free-social-media-scheduler). Basis "per member": care.submagic.co how-much-does-it-cost article.
 - Free plan credits: the cost article says 15 once, the free-trial article says 15 a month. Not on the page.
+
+## Reviewer round 2 (December 27, 2026)
+- Facebook: changelog June 8, 2026 "Publish to TikTok, Instagram, YouTube, LinkedIn, X, and Facebook in 2 clicks" (submagic.canny.io/changelog); facebook-post-scheduler "Facebook Reels are the supported format"; the "When Facebook ships" lines look like leftover copy. Text now "Reels only" (partial).
+- Team: "Business adds team collaboration" (submagic.co/free-social-media-scheduler). Text now "Shared workspaces, on Business".
+- Verdict says "Profaily's Business plan", since Submagic also sells a Business plan.
