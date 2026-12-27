@@ -1,0 +1,20 @@
+step,check,where to look,if it fails
+1,You know where the share breaks (no switch / nothing arrives / wrong account / no sound / arrives as a video or still),Your Facebook Page and the Reel's share screen,Use the table in Step 1 to pick the next check
+2,The Instagram account is Business or Creator,Instagram profile: a category shows under the name,Switch to a professional account in Instagram's settings (free)
+2,You are sharing to a Facebook Page and not your personal profile,Facebook: switch into the Page from your profile picture,Create a Page or ask its admin for access
+2,Nobody switched Instagram to a personal account to make sharing work,Instagram settings: account type,Switch back to Business or Creator
+3,Automatic sharing is on,Instagram: profile > menu > Accounts Center > Story & Post Sharing,Turn on the switch for your posts (and Reels if shown)
+3,Sharing points at the Page and not your profile,Accounts Center > Story & Post Sharing > account to share to,Choose the Page
+3,No other Instagram account took over the one sharing slot,Accounts Center > Story & Post Sharing,Meta allows one Instagram to Facebook pair; set it up again for this account
+3,The share switch is on for this Reel,The caption screen when you post the Reel,Turn it on before you share
+4,Instagram is linked to the Page,Facebook desktop: Page > Settings > Permissions > Linked accounts > Instagram > View,Connect account > Connect > Confirm and log in to Instagram
+4,The person who linked it still has full control of the Page,Page settings: Page access,Have a current admin with full control disconnect and reconnect Instagram
+4,People who only post have the Content task,Page settings: Page access,Ask an admin to give them the Content task
+5,The Reel uses sound you control,The Reel's audio,Use original audio / a voiceover / a licensed track / Meta's Sound Collection
+6,Both apps are up to date,App Store or Google Play,Update and test again
+6,You logged out and back in to both apps,Instagram and Facebook,Log out and in then post a test Reel
+6,Facebook was removed and added again in Accounts Center,Accounts Center > Accounts,Remove and re-add then redo the step 3 checks
+6,You did not remove Instagram from Facebook's list of apps you logged in to,Facebook settings: apps and websites,Don't: it can delete Reels you already shared
+7,The Reel arrived as a Reel with sound,Your Page's Reels tab,Upload the video file to the Page directly (Business Suite or a scheduler)
+7,Facebook has its own caption,The Reel on your Page,Post directly next time and write a Facebook caption
+After,Someone with Page access left or changed roles,Page settings: Page access,Run this check again
