@@ -56,3 +56,17 @@
 
 ## Slack (checked December 26, 2026)
 - No Slack integration shown on later.com or help.later.com (searched). Not shown, not proof.
+
+## Re-check, December 27, 2026 (full; checked moved to December 27, 2026)
+- Help center moved to help.later.com/en/articles/<id>; most pages "Edited November 26, 2026".
+- Import changed: "Google Drive can't be connected to your Later Media Library." Sources: desktop, the mobile app, Dropbox or Canva. Import text now "Bulk upload from your device, Dropbox or Canva". (help.later.com/en/articles/14684417)
+- Quick Schedule: Instagram, Facebook, TikTok and LinkedIn only; "not available for Pinterest or YouTube Shorts"; not for multi-profile. Queue cell unchanged. (help.later.com/en/articles/14688961)
+- Shorts: "desktop and iOS (not on Android)", "not regular long-form YouTube videos" (14679105). Supported Platforms says "desktop only" (14681217); the Shorts article and the Mar 14, 2025 iOS update are followed.
+- Multi-profile: Customize each post; unsupported profiles "greyed out"; Auto Publish or notification for Instagram and TikTok. (14683713)
+- Notification publishing: push notification at the set time, finish in the app. (14718081)
+- Teams on Growth and up; roles unchanged; "Scheduled posts go live at their scheduled time regardless of whether they've been approved" unless the user is gated. Approvals text unchanged (it already names the gate). (14718209)
+- Facebook Reels and carousels on paid plans; Access Groups unlimited on Growth and Scale. (14691969)
+- Failure emails still in What's New (May 14, 2025); no retry, no live status. No update after Oct 27, 2026. (14975681)
+- Crossed rows searched again (variables, image-to-video, fix, status, retry, MCP, campaigns, Slack, CSV): none found.
+- Prices unchanged: Starter $18.75, Growth $37.50, Scale $82.50 a month billed yearly; monthly not printed (derived $25 / $50 / $110). 1/2/4 users, 30/180/unlimited posts per profile, approvals on Growth, 14-day trial.
+- Reviewer round 1: ready text now "On the web, greys out profiles that can't take the media" (14683713, "On web ... greyed out"); approvals text adds "On desktop" (14691969, "Growth and Scale only, desktop only"); TikTok notification step confirmed (360053594793, "Open in TikTok"); price comment added in pricing.ts.

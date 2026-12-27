@@ -57,6 +57,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Essentials", usd: 18, basis: "$6 per channel", brands: "Not stated", channels: "Paid per channel", people: "Just you", posts: "Unlimited" },
     team: { name: "Team", usd: 36, basis: "$12 per channel", brands: "Not stated", channels: "Paid per channel", people: "Unlimited", posts: "Unlimited", approvals: "Yes", trial: "14 days" },
   },
+  // later.com/pricing prints only yearly ($18.75 / $37.50); monthly is derived from "Annual plans save 25%": $25 / $50.
   "later-alternative": {
     solo: { name: "Starter", usd: 25, brands: "1 social set", channels: "1 of each network", people: "Just you", posts: "30 per profile a month" },
     team: { name: "Growth", usd: 50, brands: "2 social sets", channels: "2 of each network", people: "2", posts: "180 per profile a month", approvals: "Yes", trial: "14 days" },
@@ -108,6 +109,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
   "opusclip-alternative": {
     solo: { name: "Starter", usd: 15, basis: "posts only, scheduling is on Pro", brands: "1 brand kit", channels: "1 each on TikTok, Instagram and YouTube", people: "Just you", posts: "Not stated" },
     team: { name: "Pro", usd: 29, brands: "2 brand kits", channels: "6, or 12 with an add-on", people: "2, up to 4 with a second pack", posts: "Not stated", approvals: "Not stated", trial: "Yes, length not stated" },
+  },
+  "submagic-alternative": {
+    solo: { name: "Pro", usd: 39, basis: "per member", brands: "Not stated", channels: "Not stated", people: "Just you", posts: "Unlimited" },
+    team: { name: "Business", usd: 69, basis: "per member", brands: "Not stated", channels: "3 per network", people: "Paid per member", posts: "Unlimited", approvals: "Not stated", trial: "Free plan instead" },
   },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
