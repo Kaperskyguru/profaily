@@ -69,3 +69,4 @@
 - Failure emails still in What's New (May 14, 2025); no retry, no live status. No update after Oct 27, 2026. (14975681)
 - Crossed rows searched again (variables, image-to-video, fix, status, retry, MCP, campaigns, Slack, CSV): none found.
 - Prices unchanged: Starter $18.75, Growth $37.50, Scale $82.50 a month billed yearly; monthly not printed (derived $25 / $50 / $110). 1/2/4 users, 30/180/unlimited posts per profile, approvals on Growth, 14-day trial.
+- Reviewer round 1: ready text now "On the web, greys out profiles that can't take the media" (14683713, "On web ... greyed out"); approvals text adds "On desktop" (14691969, "Growth and Scale only, desktop only"); TikTok notification step confirmed (360053594793, "Open in TikTok"); price comment added in pricing.ts.

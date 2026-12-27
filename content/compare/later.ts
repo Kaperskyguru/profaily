@@ -51,11 +51,11 @@ export const later: ChecklistComparison = {
     captions: { mark: "yes", text: "Customize each post" },
     ytTitle: { mark: "yes", text: "A title field" },
     images: { mark: "yes", text: "Multi-Photo carousels, on paid plans" },
-    ready: { mark: "partial", text: "Flags profiles that can't take the media type" },
+    ready: { mark: "partial", text: "On the web, greys out profiles that can't take the media" },
     email: { mark: "yes", text: "An email when a scheduled post fails" },
     team: { mark: "yes", text: "On Growth and up" },
     roles: { mark: "yes", text: "Account Owner, Reviewer, Member and Member (Restricted)" },
-    approvals: { mark: "yes", text: "With Publish Without Approval turned off, or Member (Restricted)" },
+    approvals: { mark: "yes", text: "On desktop: Publish Without Approval off, or Member (Restricted)" },
     brandAccess: { mark: "yes", text: "Access Groups" },
   },
 };

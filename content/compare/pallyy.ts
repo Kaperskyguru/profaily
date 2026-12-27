@@ -44,7 +44,7 @@ export const pallyy: ChecklistComparison = {
     scheduling: { mark: "yes", text: "Pick a time, or a queue slot" },
     queue: { mark: "yes", text: "Posting times for each weekday" },
     drafts: { mark: "yes", text: "Drafts and colored post labels" },
-    import: { mark: "partial", text: "Media from Dropbox, OneDrive or Box" },
+    import: { mark: "partial", text: "Media from your computer, Dropbox, OneDrive or Box" },
     // TikTok: pallyy.com/ai-info (checked 2026-12-16)
     tiktok: { mark: "yes", text: "Auto-published, no phone step" },
     // Instagram: pallyy.com/ai-info, pallyy.com/features/publish (checked 2026-12-16)

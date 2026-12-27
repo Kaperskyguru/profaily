@@ -112,3 +112,4 @@ AI apps
 - Crossed rows searched again (variables, image-to-video, fix, manual retry, campaigns, Slack, CSV or Google Drive import, long YouTube videos): none found.
 - Prices unchanged: Pro $25 (1 set, +$10 per set, 1 user), Agency $99 (10 sets, 3 users, extra users $10), Scale $199 (30 sets, 10 users), 11 accounts per set, unlimited posts, 14-day trial with card. (/pricing)
 - Workflow lede now names a use case.
+- Reviewer round 1: import text adds "your computer" (/help/media-library). Reviewer again proposed Agency ($99, 3 users) for the team price column, since Pro is "single-user plans with no team invites" (/help/teams). Not changed: a price move over 20% and an open Solomon decision.

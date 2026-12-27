@@ -29,3 +29,9 @@
 - Dropbox, OneDrive or CSV import.
 - The plan price covers a whole team (it is per member).
 - A fixed trial length.
+
+## Reviewer round 1 (December 27, 2026)
+- Facebook text: the help article lists Facebook but names no Reels or Page; submagic.co/facebook-post-scheduler: "When Facebook ships, Submagic will publish at the time you set." Text now "Listed in its help docs, not yet live". Mark kept partial; Solomon may prefer a cross.
+- YouTube title: "titles, descriptions, tags, captions, and first comments vary by platform" (submagic.co/social-media-scheduler); API `title` required.
+- Solo people "Just you": "Business adds team collaboration" (submagic.co/free-social-media-scheduler). Basis "per member": care.submagic.co how-much-does-it-cost article.
+- Free plan credits: the cost article says 15 once, the free-trial article says 15 a month. Not on the page.

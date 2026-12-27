@@ -48,10 +48,10 @@ export const submagic: ChecklistComparison = {
     instagram: { mark: "yes", text: "Reels or Stories" },
     // YouTube: submagic.co/social-media-scheduler FAQ (checked 2026-12-27)
     youtube: { mark: "yes", text: "Shorts" },
-    // Facebook: care.submagic.co how-to-publish article; submagic.co/facebook-post-scheduler still says "When Facebook ships" (checked 2026-12-27)
-    facebook: { mark: "partial", text: "Reels to a Page, per its help docs" },
+    // Facebook: care.submagic.co how-to-publish article lists Facebook; submagic.co/facebook-post-scheduler says "When Facebook ships" (checked 2026-12-27)
+    facebook: { mark: "partial", text: "Listed in its help docs, not yet live" },
     captions: { mark: "yes", text: "AI fills each platform's caption; you edit it" },
-    ytTitle: { mark: "yes", text: "A title field" },
+    ytTitle: { mark: "yes", text: "Its own title, filled in by AI" },
     status: { mark: "partial", text: "Failed posts carry an error message, in its API" },
     team: { mark: "yes", text: "Shared team workspaces" },
     mcp: { mark: "yes", text: "Submagic MCP for Claude and ChatGPT" },
