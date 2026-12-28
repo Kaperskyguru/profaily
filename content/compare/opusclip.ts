@@ -29,7 +29,7 @@ export const opusclip: ChecklistComparison = {
       "Choose your TikTok, Instagram and YouTube accounts. An uploaded Reel has to run 30 to 90 seconds.",
       "For TikTok, post straight to the feed or send it to the app's inbox to finish there.",
       "Edit the description and hashtags its AI writes for each platform.",
-      "Pick a time and schedule it. You can still change the caption or time from the calendar.",
+      "Pick a time and schedule it. You can still move or delete it from the calendar.",
     ],
     us: [
       "Upload the video once, on your phone or computer.",

@@ -11,6 +11,7 @@ import { postiz } from "./postiz";
 import { publer } from "./publer";
 import { quso } from "./quso";
 import { repurpose } from "./repurpose";
+import { shortsync } from "./shortsync";
 import { skedSocial } from "./sked-social";
 import { submagic } from "./submagic";
 import { vistaSocial } from "./vista-social";
@@ -21,7 +22,7 @@ export type { AnyComparison, Cell, ChecklistComparison, Mark } from "./types";
 export { featureCount, featureGroups } from "./checklist";
 
 /** Every comparison page, in the order the /compare hub lists them. Add a rival: write its file, add it here. */
-export const comparisonList: AnyComparison[] = [metricool, buffer, postiz, repurpose, later, hootsuite, publer, vistaSocial, pallyy, skedSocial, planoly, plann, blotato, opusclip, quso, submagic];
+export const comparisonList: AnyComparison[] = [metricool, buffer, postiz, repurpose, later, hootsuite, publer, vistaSocial, pallyy, skedSocial, planoly, plann, blotato, opusclip, quso, submagic, shortsync];
 
 export const comparisonsBySlug: Record<string, AnyComparison> = Object.fromEntries(comparisonList.map((c) => [c.slug, c]));
 

@@ -22,11 +22,11 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 - First comment per network, on Essential and Growth. (/tools/instagram-post-scheduler)
 
 ## Prices (quso.ai/pricing and /help/subscription-plans, checked December 17, 2026)
-- "quso.ai sets the currency based on your location"; the help page calls the listed prices "the standard US prices". A visitor in Nigeria may see another currency, so the naira view of this page needs Solomon's call.
+- Currency still set by location: "The price and the plans you see in the app can depend on your country and device" (quso.ai/help/subscription-plans, Dec 28, 2026). Earlier: "quso.ai sets the currency based on your location"; the listed prices are "the standard US prices". A visitor in Nigeria may see another currency, so the naira view of this page needs Solomon's call.
 - Free: $0, 25 social posts a month, TikTok only.
 - Lite: $29 a month, $348 a year, 25 posts a month, TikTok only.
 - Essential: $39 a month, $468 a year, 300 credits, 50 social posts a month, scheduling to all networks, content planner.
-- Growth: $49 a month, $588 a year, 600 credits, 100 social posts a month, brand kit, analytics. "The Growth plan is built for teams and heavier workloads."
+- Growth: $49 a month, $588 a year, 600 credits, 100 social posts a month, brand kit, analytics. "full branding for teams and agencies" (Dec 28; earlier "built for teams and heavier workloads"); Growth now comes in tiers from 600 up to 1,800 credits.
 - 1 social set on paid plans. Seats are a paid add-on; the price isn't stated. Approvals need at least one paid member seat. No trial found; there is a free plan with no card.
 - Table pick: Essential is the cheapest plan that posts to TikTok, Instagram and YouTube; Growth is the one sold to teams.
 
@@ -49,3 +49,9 @@ Formerly vidyo.ai. Pages carry no updated date; stored copies are noted.
 
 ## Slack (checked December 26, 2026)
 - No Slack integration shown (quso.ai/integrations); approval requests go by email (quso.ai/help/send-post-for-approval). Not shown, not proof.
+
+## Partial re-check (December 28, 2026; page `checked` stays December 17)
+- Prices unchanged: Essential $39, Growth $49 monthly ($468 and $588 a year); 50 and 100 posts a month; 1 social set; seats a paid add-on; approvals need a member seat; free plan, no trial. (quso.ai/pricing, copy of Dec 27; quso.ai/help/subscription-plans). helpdesk.quso.ai's copy of subscription-plans is stale (Sep 29, "Unlimited Post Scheduling").
+- Bulk upload of 300 posts appears only on /tools/youtube-post-scheduler, tied to a "Custom Growth plan"; import cell now says so. (copy of Dec 17)
+- "quso.ai checks them before you post" (per-network settings and limits); ready cell reworded, still partial. (helpdesk.quso.ai/help/publish-external-content)
+- Not re-verified today: drafts and TikTok photo posts (llms.txt titles only); helpdesk.quso.ai/llms-full.txt still unread, so the email and retry crosses still rest on absence. No evidence found on content-planner, social-media-troubleshooting, general-faq, publish-external-content, how-to-bulk-publish or send-post-for-approval.

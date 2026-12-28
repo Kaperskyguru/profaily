@@ -114,6 +114,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Pro", usd: 39, basis: "per member", brands: "Not stated", channels: "Not stated", people: "Just you", posts: "Unlimited" },
     team: { name: "Business", usd: 69, basis: "per member", brands: "Not stated", channels: "3 per network", people: "Paid per member", posts: "Unlimited", approvals: "Not stated", trial: "Free plan instead" },
   },
+  "shortsync-alternative": {
+    solo: { name: "Creator", usd: 19.99, basis: "flat price, any number of platforms", brands: "1 workspace", channels: "All platforms; extra connections cost more", people: "Just you", posts: "Unlimited uploads" },
+    team: { name: "Team", usd: 59.99, brands: "10 workspaces", channels: "All platforms; extra connections cost more", people: "Team members and client logins", posts: "Unlimited uploads", approvals: "Client approval links; posts don't wait for them", trial: "Free plan instead" },
+  },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
     team: { name: "Growth", usd: 49, basis: "extra seats cost more", brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Paid per extra seat", posts: "100 a month", approvals: "Yes, with a paid team seat", trial: "Free plan instead" },

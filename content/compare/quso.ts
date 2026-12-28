@@ -44,7 +44,7 @@ export const quso: ChecklistComparison = {
     scheduling: { mark: "yes", text: "Pick a date and time, on Essential and Growth" },
     queue: { mark: "partial", text: "Auto-fill makes posts for a week's empty slots" },
     drafts: { mark: "partial", text: "Save a video edit as a draft, on paid plans" },
-    import: { mark: "partial", text: "Bulk upload, and videos from Google Drive or Box" },
+    import: { mark: "partial", text: "Videos from Google Drive or Box; bulk upload on a custom plan" },
     // TikTok: helpdesk.quso.ai/help/subscription-plans (checked 2026-12-17)
     tiktok: { mark: "yes", text: "Straight to TikTok; your own videos from Essential up" },
     // Instagram: helpdesk.quso.ai/help/connect-instagram-account (checked 2026-12-17)
@@ -56,7 +56,7 @@ export const quso: ChecklistComparison = {
     captions: { mark: "yes", text: "Write a caption for each account" },
     ytTitle: { mark: "yes", text: "A YouTube title for each post" },
     images: { mark: "yes", text: "Instagram carousels and TikTok photo posts" },
-    ready: { mark: "partial", text: "Warns when a caption is over the limit" },
+    ready: { mark: "partial", text: "Checks caption limits per network before you post" },
     status: { mark: "partial", text: "Calendar shows scheduled, published and failed posts" },
     team: { mark: "yes", text: "Extra members as a paid add-on" },
     roles: { mark: "yes", text: "Owner and Member" },
