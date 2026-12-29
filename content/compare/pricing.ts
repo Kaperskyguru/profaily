@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1398.59;
-export const RATE_DATE = "22 December 2026";
+export const NGN_PER_USD = 1396.5;
+export const RATE_DATE = "24 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -117,6 +117,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
   "shortsync-alternative": {
     solo: { name: "Creator", usd: 19.99, basis: "flat price, any number of platforms", brands: "1 workspace", channels: "All platforms; extra connections cost more", people: "Just you", posts: "Unlimited uploads" },
     team: { name: "Team", usd: 59.99, brands: "10 workspaces", channels: "All platforms; extra connections cost more", people: "Team members and client logins", posts: "Unlimited uploads", approvals: "Client approval links; posts don't wait for them", trial: "Free plan instead" },
+  },
+  "planable-alternative": {
+    solo: { name: "Basic", usd: 39, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "4 pages", people: "Unlimited", posts: "60 a month" },
+    team: { name: "Pro", usd: 59, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "10 pages", people: "Unlimited", posts: "150 a month", approvals: "Required approval; multi-level on Enterprise", trial: "50 posts, no time limit" },
   },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },

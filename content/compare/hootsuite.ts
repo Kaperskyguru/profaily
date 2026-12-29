@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs Hootsuite, checklist layout. Hootsuite facts were checked on help.hootsuite.com and
- * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov and 17 Dec 2026 (Social OS / Perch, calendar, recommended times, drafts,
+ * hootsuite.com/plans on 20 Nov 2026 and re-checked on 25 Nov, 17 Dec and 29 Dec 2026 (Social OS / Perch, calendar, recommended times, drafts,
  * Bulk Composer, TikTok, Instagram, YouTube, video requirements, post failures, approvals, permissions, MCP).
  * Rows Hootsuite's docs don't cover stay empty and render as a cross.
  */
@@ -15,7 +15,7 @@ export const hootsuite: ChecklistComparison = {
     description:
       "Profaily vs Hootsuite for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 17, 2026",
+  checked: "December 29, 2026",
   hero: {
     lede:
       "Hootsuite is built for running many networks from one place, with an inbox, listening and ads beside the calendar. Profaily is the video-first scheduler, built for the teams that make short video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",

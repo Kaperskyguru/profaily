@@ -54,7 +54,7 @@ export const opusclip: ChecklistComparison = {
     // Facebook: help.opus.pro/docs/article/9432410-social-account-faq (checked 2026-12-16)
     facebook: { mark: "yes", text: "To a Page, on Pro" },
     captions: { mark: "yes", text: "An AI description per platform, which you can edit" },
-    ytTitle: { mark: "yes", text: "AI writes a title you can edit" },
+    ytTitle: { mark: "yes", text: "AI title you can edit, in the iOS app" },
     ready: { mark: "partial", text: "Blocks an Instagram upload outside 30 to 90 seconds" },
     status: { mark: "partial", text: "Calendar shows published, drafted and planned posts" },
     team: { mark: "yes", text: "A team workspace on Pro" },

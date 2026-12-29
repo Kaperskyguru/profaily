@@ -14,6 +14,7 @@ export const ROUTES: { route: string; file: string }[] = [
   ["/compare/metricool-alternative", "compare/metricool-alternative/index.html"],
   ["/compare/opusclip-alternative", "compare/opusclip-alternative/index.html"],
   ["/compare/pallyy-alternative", "compare/pallyy-alternative/index.html"],
+  ["/compare/planable-alternative", "compare/planable-alternative/index.html"],
   ["/compare/plann-alternative", "compare/plann-alternative/index.html"],
   ["/compare/planoly-alternative", "compare/planoly-alternative/index.html"],
   ["/compare/publer-alternative", "compare/publer-alternative/index.html"],
