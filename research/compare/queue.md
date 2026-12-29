@@ -12,7 +12,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Postiz | postiz-alternative | live | December 24, 2026 |
 | Repurpose.io | repurpose-io-alternative | live | December 22, 2026 |
 | Later | later-alternative | live | December 27, 2026 |
-| Hootsuite | hootsuite-alternative | live | December 17, 2026 |
+| Hootsuite | hootsuite-alternative | live | December 29, 2026 |
 | Publer | publer-alternative | live | December 22, 2026 |
 | Vista Social | vista-social-alternative | live | December 17, 2026 |
 | Pallyy | pallyy-alternative | live | December 27, 2026 |
@@ -23,7 +23,8 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | OpusClip | opusclip-alternative | live | December 16, 2026 |
 | quso.ai | quso-ai-alternative | live | December 17, 2026 |
 | Submagic | submagic-alternative | live | December 27, 2026 |
-| ShortSync | shortsync-alternative | pr-open #120 | December 28, 2026 |
+| ShortSync | shortsync-alternative | live | December 28, 2026 |
+| Planable | planable-alternative | live | December 29, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -47,14 +48,14 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 8. OpusClip: live (merged 17 Dec 2026). Facts: `opusclip.md`. Starter posts but can't schedule, so the price table's Starter row says so; Pro is the team column.
 9. quso.ai (formerly vidyo.ai): live (merged 17 Dec 2026, PR #90). Facts: `quso.md`. Free and Lite publish to TikTok only, so Essential is the solo column. It shows prices in the visitor's local currency, so the naira wording waits for Solomon.
 10. Submagic: live (merged Dec 27, 2026, PR #118). Facts: `submagic.md`. Publishes and schedules to TikTok, Instagram, YouTube Shorts, X, LinkedIn and Facebook Reels on Pro and Business; prices are per member, so `basis` says so. Pro is the solo column (Starter lists no publishing), Business the team column.
-11. ShortSync (shortsync.app): pr-open #120. Facts: `shortsync.md`. Real and current (changelog to Dec 27, 2026), schedules short video to TikTok, Reels and Shorts plus about 19 other platforms. Flat price per plan; Creator is the solo column, Team the team column. Pricing page lists USD next to EUR, GBP and others, so the naira wording waits for Solomon.
+11. ShortSync (shortsync.app): live (merged Dec 29, 2026, PR #120). Facts: `shortsync.md`. Real and current (changelog to Dec 27, 2026), schedules short video to TikTok, Reels and Shorts plus about 19 other platforms. Flat price per plan; Creator is the solo column, Team the team column. Pricing page lists USD next to EUR, GBP and others, so the naira wording waits for Solomon.
 
 ## Tier 2: team tools for video and content teams
 
 Schedulers that sell to video or content teams on approvals. Check each publishes video to TikTok, Instagram or
 YouTube and sells approvals before research.
 
-1. Planable: queued (approval workflows; TikTok and YouTube pages on planable.io).
+1. Planable: live (Dec 29, 2026). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
 2. Sendible: queued (sells scheduling Reels, TikToks and Shorts to agencies).
 3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
 4. Sprout Social: queued.

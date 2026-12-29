@@ -66,3 +66,22 @@ Help pages read on help.hootsuite.com; some came back as stored copies, dates no
 
 ## Slack (checked December 26, 2026)
 - Slack app shares Facebook, Instagram and X posts from Hootsuite into Slack; "The free Slack app allows you to share to channels and comment on posts." "You can share messages to Slack, but you cannot share from Slack to Hootsuite." (help.hootsuite.com/s/article/slack, updated October 26, 2026)
+
+## Re-check, December 29, 2026 (full)
+- Plans: Essentials, Standard, Professional, Advanced, Enterprise. Essentials $69 a month billed annually, 5 accounts, 1 seat, unlimited posts, no approvals, MCP included. Advanced $399 per user a month billed annually, unlimited accounts, 1+ seats, approval workflows, 14-day trial. No monthly-billing price published. Unchanged. (hootsuite.com/plans, stored copy Dec 29, 2026; hootsuite.com/plans/essentials, stored copy Dec 24, 2026)
+- Calendar: list, week and month views; "edit, reschedule, or delete existing scheduled content". (/hc/en-us/articles/1260804306009-Manage-your-content-calendar, updated Nov 24, 2026)
+- Recommended times highlighted when scheduling; up to three slots a week in the calendar. (/s/article/create-and-schedule, updated Dec 15, 2026; /s/article/recommended-times, updated Jun 20, 2026)
+- TikTok: 3 sec to 10 min, 23 to 60 fps, post now or schedule. (/hc/en-us/articles/6191374785947-Create-a-TikTok-video, updated Dec 15, 2026)
+- Mobile notification publishing: Facebook, Instagram and TikTok. (/hc/en-us/articles/1260804249790, updated Nov 24, 2026)
+- Instagram "Publish directly" for Business profiles only; up to 10 images. (/hc/en-us/articles/1260804249750, updated Dec 15, 2026)
+- Facebook posts, stories, reels; "You'll be alerted if there are any issues". (/hc/en-us/articles/1260804249710, updated Dec 15, 2026)
+- YouTube video still its own form with a title; YouTube posts take 1 to 10 images; no images-to-video. (/hc/en-us/articles/1260804306029-Publish-a-video-to-YouTube, updated Nov 26, 2026)
+- "Hootsuite takes care of file size compression, video width, height, and bit rate for you in video processing." Shorts: "less than 3 minutes" at 9:16 here; publish-yt still says under 1 minute (conflict kept, no length quoted). (/s/article/video-requirements, updated Aug 28, 2026)
+- Failed post: "a red bar", the error and recommendations, an email; Edit, then reschedule or publish. No resend-only-failed. (/hc/en-us/articles/1260804306109-Troubleshoot-a-post-failure, updated Dec 3, 2026)
+- Bulk Composer 350 posts, YouTube not listed; drafts unlimited. (/s/article/bulk-schedule, /s/article/drafts, updated Nov 24, 2026)
+- Custom permissions at organization, team and social account level. (/hc/en-us/articles/1260804251730, updated Nov 27, 2026)
+- Perch MCP "can't publish or schedule posts"; "one draft per instruction". (/s/article/perch-mcp-connector, updated Dec 7, 2026)
+- Slack still one way; the Dec 15 Slack entry is Lumen listening alerts only. (/s/article/slack; hootsuite.com/whats-new)
+- No caption variables found. (/s/article/create-publish; hootsuite.com/platform/publishing)
+- whats-new since Dec 17: "A brand new Perch Composer UX/UI" (Dec 9, account selector) and "YouTube Native Content in Composer & Planner" (Dec 15, shows already-published YouTube content in Planner). Neither changes a cell. No entries dated after Dec 17. (hootsuite.com/whats-new, stored copy Dec 28, 2026)
+- Result: no cell, step or price changed. Page `checked` moved to December 29, 2026.

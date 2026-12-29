@@ -52,3 +52,14 @@ Help articles (help.opus.pro) show no updated date. Several pages came back as s
 - AI writes a description and hashtags for each post, editable before you confirm. The per-destination source (/tools/post-to-all-social-media-at-once) didn't come up in search this run, so "each platform" in step 4 and the captions cell wasn't re-verified. (opus.pro/tools/tiktok-scheduler, copy of Dec 25; /docs/article/schedule-clips)
 - Conflict: opus.pro/calendar (footer 2025) describes a 7-day Pro trial and a minutes-based free plan; the pricing page states no trial length. Entry keeps "Yes, length not stated".
 - Not re-verified today: queue and roles (October copies only), MCP "on Pro", email and retry crosses (scheduler-faq-troubleshoot and email-notification-settings wouldn't open), changelog (newest copy Nov 7). No evidence found for any crossed row (help.opus.pro/llms.txt, copy of Dec 27). ai-social-media-manager's "Keep approval in human hands" is the user signing off their own copy, not a team approval.
+
+## Re-check (December 29, 2026; page `checked` stays December 16)
+- Captions per destination re-verified: each destination gets its own AI description and hashtags, editable before you confirm (step 4 and captions cell hold). (opus.pro/tools/post-to-all-social-media-at-once, Nov 4, 2026)
+- Titles: "AI-generated titles, descriptions, and hashtags are also available and editable before posting on the OpusClip iOS app"; the web schedule page names descriptions and hashtags only. ytTitle text changed to "AI title you can edit, in the iOS app". (/docs/article/9747769-customize-my-posts; /docs/article/schedule-clips)
+- Roles re-verified on the live page: Team owner and Team member; other roles "coming soon". (/docs/article/6219255-team-management)
+- Bulk Scheduler "only available for YouTube", Pro only. (/docs/article/bulk-scheduler)
+- MCP plan conflict: Pro card "MCP server and API access"; pricing table shows a dash for "MCP connector" on Pro; agent-setup says tools need "Pro Beta, Max, or Business". Cell keeps "on Pro" per the plan card; flagged for Solomon. (opus.pro/pricing, copy of Dec 28; /api-reference/agent-setup)
+- Email: the help article only links to email preferences; failures: credits refunded, no reason, alert or retry described. Crosses stay. (/docs/article/email-notification-settings; /docs/article/scheduler-faq-troubleshoot; /docs/article/post-to-x)
+- Changelog: only entry since Nov 1 is "Brand Kit now supports brand colors and brand fonts" (Dec 28, 2026). (opusclip.canny.io/changelog)
+- Prices unchanged: Starter $15 monthly only, Pro $29 ($174 yearly), 2 brand kits, 6 connections (12 with add-on), 2 seats up to 4, trial length not stated, USD only. (opus.pro/pricing, copy of Dec 28, 2026)
+- Not re-verified today: the Slack cell (the inspiration page wouldn't open) and Starter's one-account-per-network row in the pricing table. So `checked` stays December 16.
