@@ -22,7 +22,8 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Blotato | blotato-alternative | live | December 26, 2026 |
 | OpusClip | opusclip-alternative | live | December 16, 2026 |
 | quso.ai | quso-ai-alternative | live | December 17, 2026 |
-| Submagic | submagic-alternative | pr-open #118 | December 27, 2026 |
+| Submagic | submagic-alternative | live | December 27, 2026 |
+| ShortSync | shortsync-alternative | pr-open #120 | December 28, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -45,8 +46,8 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 7. Blotato: live (merged 10 Dec 2026). Facts: `blotato.md`. One user per account and no approvals on any plan, so the price table uses Solo in both columns (as with Pallyy).
 8. OpusClip: live (merged 17 Dec 2026). Facts: `opusclip.md`. Starter posts but can't schedule, so the price table's Starter row says so; Pro is the team column.
 9. quso.ai (formerly vidyo.ai): live (merged 17 Dec 2026, PR #90). Facts: `quso.md`. Free and Lite publish to TikTok only, so Essential is the solo column. It shows prices in the visitor's local currency, so the naira wording waits for Solomon.
-10. Submagic: pr-open #118 (Dec 27, 2026). Facts: `submagic.md`. Publishes and schedules to TikTok, Instagram, YouTube Shorts, X, LinkedIn and Facebook Reels on Pro and Business; prices are per member, so `basis` says so. Pro is the solo column (Starter lists no publishing), Business the team column.
-11. ShortSync (shortsync.app): candidate. Seen running a "Planable alternative" page; check it is real, current and publishes before queueing.
+10. Submagic: live (merged Dec 27, 2026, PR #118). Facts: `submagic.md`. Publishes and schedules to TikTok, Instagram, YouTube Shorts, X, LinkedIn and Facebook Reels on Pro and Business; prices are per member, so `basis` says so. Pro is the solo column (Starter lists no publishing), Business the team column.
+11. ShortSync (shortsync.app): pr-open #120. Facts: `shortsync.md`. Real and current (changelog to Dec 27, 2026), schedules short video to TikTok, Reels and Shorts plus about 19 other platforms. Flat price per plan; Creator is the solo column, Team the team column. Pricing page lists USD next to EUR, GBP and others, so the naira wording waits for Solomon.
 
 ## Tier 2: team tools for video and content teams
 

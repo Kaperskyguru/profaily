@@ -45,3 +45,10 @@ Help articles (help.opus.pro) show no updated date. Several pages came back as s
 
 ## Slack (checked December 26, 2026)
 - No Slack app. OpusClip's MCP inspiration page describes your own agent using OpusClip MCP plus a separate Slack MCP; a check-mark reaction "tells the agent to publish or schedule it". MCP needs Pro. (opus.pro/mcp/inspiration/get-your-best-unposted-clip-in-slack-every-morning, no date)
+
+## Partial re-check (December 28, 2026; page `checked` stays December 16)
+- Prices unchanged: Starter $15 monthly only; Pro $29 monthly ($174 billed yearly); Starter 1 brand kit, Pro 2; Pro 6 connections, 2 seats up to 4; trial "No credit card required", no length. (opus.pro/pricing, copy of Dec 28)
+- Calendar after scheduling: "move or delete posts in one click". Editing a clip after scheduling isn't reflected in the scheduled post. Step 5 now says move or delete, not change the caption. (opus.pro/calendar, copy of Dec 26; /docs/article/scheduler-faq-other, copy of Oct 26)
+- AI writes a description and hashtags for each post, editable before you confirm. The per-destination source (/tools/post-to-all-social-media-at-once) didn't come up in search this run, so "each platform" in step 4 and the captions cell wasn't re-verified. (opus.pro/tools/tiktok-scheduler, copy of Dec 25; /docs/article/schedule-clips)
+- Conflict: opus.pro/calendar (footer 2025) describes a 7-day Pro trial and a minutes-based free plan; the pricing page states no trial length. Entry keeps "Yes, length not stated".
+- Not re-verified today: queue and roles (October copies only), MCP "on Pro", email and retry crosses (scheduler-faq-troubleshoot and email-notification-settings wouldn't open), changelog (newest copy Nov 7). No evidence found for any crossed row (help.opus.pro/llms.txt, copy of Dec 27). ai-social-media-manager's "Keep approval in human hands" is the user signing off their own copy, not a team approval.
