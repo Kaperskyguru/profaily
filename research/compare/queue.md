@@ -24,7 +24,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | quso.ai | quso-ai-alternative | live | December 17, 2026 |
 | Submagic | submagic-alternative | live | December 27, 2026 |
 | ShortSync | shortsync-alternative | live | December 28, 2026 |
-| Planable | planable-alternative | live | December 29, 2026 |
+| Planable | planable-alternative | pr-open #122 | December 29, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -55,7 +55,7 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 Schedulers that sell to video or content teams on approvals. Check each publishes video to TikTok, Instagram or
 YouTube and sells approvals before research.
 
-1. Planable: live (Dec 29, 2026). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
+1. Planable: pr-open #122 (Dec 29, 2026, needs-solomon). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
 2. Sendible: queued (sells scheduling Reels, TikToks and Shorts to agencies).
 3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
 4. Sprout Social: queued.
