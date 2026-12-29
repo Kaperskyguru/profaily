@@ -1,0 +1,14 @@
+Order,Check,What good looks like,Where to look,If it fails
+1,You are posting as the Page,The Page's name and picture show at the top of the create screen,Facebook app: profile picture then switch to the Page. Business Suite: Page name at the top left,Switch into the Page before you upload. A Reel posted from your profile stays on your profile
+2,Shape,Vertical 9:16,Your editor's export settings,Re-export at 9:16. Other shapes may post as a regular video
+3,Resolution,1080 x 1920 (never below 540 x 960),Your editor's export settings,Re-export at 1080 x 1920 from the original file
+4,Length,4 to 90 seconds if a scheduling tool will post it,Your editor's timeline,Trim it or post it by hand in the Facebook app
+5,File type and codec,MP4 with H.264 video and AAC audio,Your editor's export settings,Re-export as MP4 (H.264)
+6,Frame rate,A fixed 24 to 60 fps (30 is a safe choice),Your editor's export settings,Re-export at a fixed 30 fps
+7,Audio,48 kHz stereo at 128 kbps or more,Your editor's export settings,Re-export with AAC 48 kHz
+8,Text and captions on screen,Nothing important at the bottom or along the right edge,Preview the video on a phone,Move the text up and in from the edges
+9,Sound rights,Original audio or a track you can use on Facebook,Your editor or Facebook's own music library,Swap the track. Some scheduling tools can't add Facebook's library music
+10,Upload connection,Wi-Fi or a strong signal and the app's video quality setting checked,Facebook app: Settings and privacy then Settings then Media,Upload again on Wi-Fi or from a computer
+11,Caption,First line says what the video is about,The caption box,Rewrite the first line before you post
+12,Cover,If you are offered a cover: a clear frame with the subject in view,Cover or thumbnail option before you post,Pick a frame where the subject is in view
+13,Landed as a Reel,The video shows in the Page's Reels tab,Your Page then Reels,Check rows 2 and 4. Delete and repost if needed
