@@ -25,7 +25,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Submagic | submagic-alternative | live | December 27, 2026 |
 | ShortSync | shortsync-alternative | live | December 28, 2026 |
 | Planable | planable-alternative | live | December 29, 2026 |
-| Sendible | sendible-alternative | pr-open | December 30, 2026 |
+| Sendible | sendible-alternative | pr-open #125 | December 30, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -57,7 +57,7 @@ Schedulers that sell to video or content teams on approvals. Check each publishe
 YouTube and sells approvals before research.
 
 1. Planable: live (merged Dec 29, 2026, PR #122). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
-2. Sendible: pr-open (Dec 30, 2026). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
+2. Sendible: pr-open #125 (Dec 30, 2026, needs-solomon). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
 3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
 4. Sprout Social: queued.
 5. Agorapulse: queued.
