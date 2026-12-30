@@ -3,7 +3,7 @@ import type { ChecklistComparison } from "./types";
 /**
  * Profaily vs Vista Social, checklist layout. Vista Social cells come from Vista Social's own help center,
  * pricing page, integration pages and blog (research notes in research/compare/vista-social.md, checked
- * 21 Nov 2026, re-checked 17 Dec 2026). A feature its docs don't show is left out and renders as a cross.
+ * 21 Nov 2026, re-checked 17 Dec 2026 and 30 Dec 2026). A feature its docs don't show is left out and renders as a cross.
  */
 export const vistaSocial: ChecklistComparison = {
   kind: "checklist",
@@ -14,7 +14,7 @@ export const vistaSocial: ChecklistComparison = {
     description:
       "Profaily vs Vista Social for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 17, 2026",
+  checked: "December 30, 2026",
   hero: {
     lede:
       "Vista Social is an all-in-one suite for teams and agencies, with publishing, an inbox, reviews, listening and reports, plus approvals and its own AI agent. Profaily is the video-first scheduler, built around short-form video. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
@@ -57,8 +57,8 @@ export const vistaSocial: ChecklistComparison = {
     ytTitle: { mark: "yes", text: "A video title field" },
     variables: { mark: "yes", text: "Custom fields, a value per profile" },
     images: { mark: "yes", text: "Carousels, or one post per file" },
-    ready: { mark: "partial", text: "Checks drafts made through its MCP" },
-    fix: { mark: "partial", text: "Automatic video processing for Instagram and Facebook" },
+    ready: { mark: "partial", text: "Flags any network that needs a fix" },
+    fix: { mark: "partial", text: "Auto-adjusts every video to each network's specs" },
     status: { mark: "yes", text: "Failed in the calendar, with the platform's error" },
     email: { mark: "partial", text: "Post failure notification" },
     retry: { mark: "partial", text: "Duplicate the failed post and schedule again" },
