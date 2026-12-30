@@ -14,17 +14,18 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Later | later-alternative | live | December 27, 2026 |
 | Hootsuite | hootsuite-alternative | live | December 29, 2026 |
 | Publer | publer-alternative | live | December 22, 2026 |
-| Vista Social | vista-social-alternative | live | December 17, 2026 |
+| Vista Social | vista-social-alternative | live | December 30, 2026 |
 | Pallyy | pallyy-alternative | live | December 27, 2026 |
 | Sked Social | sked-social-alternative | live | December 18, 2026 |
 | Planoly | planoly-alternative | live | December 25, 2026 |
 | Plann | plann-alternative | live | December 26, 2026 |
 | Blotato | blotato-alternative | live | December 26, 2026 |
-| OpusClip | opusclip-alternative | live | December 16, 2026 |
+| OpusClip | opusclip-alternative | live | December 30, 2026 |
 | quso.ai | quso-ai-alternative | live | December 17, 2026 |
 | Submagic | submagic-alternative | live | December 27, 2026 |
 | ShortSync | shortsync-alternative | live | December 28, 2026 |
-| Planable | planable-alternative | pr-open #122 | December 29, 2026 |
+| Planable | planable-alternative | live | December 29, 2026 |
+| Sendible | sendible-alternative | pr-open | December 30, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -55,8 +56,8 @@ hard (including clip-and-post tools with their own scheduler). Ahrefs keyword da
 Schedulers that sell to video or content teams on approvals. Check each publishes video to TikTok, Instagram or
 YouTube and sells approvals before research.
 
-1. Planable: pr-open #122 (Dec 29, 2026, needs-solomon). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
-2. Sendible: queued (sells scheduling Reels, TikToks and Shorts to agencies).
+1. Planable: live (merged Dec 29, 2026, PR #122). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
+2. Sendible: pr-open (Dec 30, 2026). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
 3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
 4. Sprout Social: queued.
 5. Agorapulse: queued.

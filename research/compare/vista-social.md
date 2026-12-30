@@ -1,12 +1,21 @@
+#### Re-check note, December 30, 2026 (full)
+Re-checked every cell, workflow step, the hero lede, the verdict, the ytImages cross and the price entry against vistasocial.com/pricing (live HTML and its embedded plan data), /insights/new-feature/, the suggestions.vistasocial.com changelog (still JavaScript only, no entries readable) and help articles (mostly stored copies from Dec 17 to 30, 2026). Lines marked "re-checked Dec 30, 2026" were confirmed; lines marked "changed Dec 30, 2026" moved. What moved:
+- Video processing now covers every network: "By default, Vista Social processes every video before it publishes, so it meets each network's video specifications." No network list any more (earlier copy named Twitter, Instagram and Facebook only). Can be turned off per post or for all posts. (/hc/en-us/articles/10208587806363)
+- The composer now checks each network before scheduling: "If a network needs a fix, a bell icon appears on that network and a message explains the issue" (example: "Your post text is too long"); "Fix every network with a bell icon before you continue." (/hc/en-us/articles/4409614709659)
+- TikTok settings now include Visibility (all users, mutual followers, private) and a Made with AI label. (/hc/en-us/articles/4419165964827)
+- Pricing comparison table marks "Slack: Ask Vista and get notifications in Slack" as not included on Professional (Advanced and up); the Slack Integration help article still lists Professional. Conflict noted; the page's Slack cell (Ask Vista, Advanced and up) holds.
+- Newest new-feature post is still "Brand Voice AI" (Dec 3, 2026); nothing later. (/insights/new-feature/)
+- Prices unchanged: $99 / $199 / $449 monthly, $950 / $1,910 / $4,310 yearly. The page defaults to the yearly toggle, so a plain read shows "$80 /mo" for Professional; that is the yearly rate.
+
 #### Vista Social facts (vistasocial.com, checked November 21, 2026)
 Help articles are on support.vistasocial.com and show no updated date; /insights posts show publish dates.
 - Live and shipping: "Introducing Ads Manager in Ask Vista" (Nov 16, 2026); "We Shipped 100+ Major Features in 2026" (Sep 25, 2026). (/insights/new-feature/; /insights/vista-social-2026-year-in-review/)
 - Post types: TikTok single image, carousel, video, multi-video; Instagram video/Reel, carousel, Stories; YouTube video only; Facebook Pages video/Reel. "Support varies based on each network's API limitations." (/hc/en-us/articles/49453905957915)
-- TikTok: auto-publish ("Uploaded. Pending publication", then Published) or a reminder notification to post from your phone. Settings: up to 5 comments, comments/duets/stitches toggles, Promotional content or Paid partnership labels. (/hc/en-us/articles/4419165964827)
+- TikTok: auto-publish ("Uploaded. Pending publication", then Published) or a reminder notification to post from your phone. Settings: up to 5 comments, comments/duets/stitches toggles, Promotional content or Paid partnership labels; now also Visibility and Made with AI. (/hc/en-us/articles/4419165964827, changed Dec 30, 2026)
 - TikTok trending audio and location tags when scheduling (Aug 2026). (/insights/vista-social-2026-year-in-review/)
 - TikTok carousels up to 35 images; queues with predefined times. (/integrations/tiktok)
 - Instagram: auto-publish or reminder; "By default, a video will be published as a Reel"; carousels up to 20 images/videos. (/hc/en-us/articles/4430358197275; /hc/en-us/articles/7117217001115)
-- YouTube: "Video title", privacy, category, playlist, tags, first comment, made for kids; preview as classic video or Short; Shorts "under 60 seconds"; single video posts only. (/hc/en-us/articles/4475062292763)
+- YouTube: "Video title", privacy, category, playlist, tags, first comment, made for kids; Shorts vertical and "less than 180 seconds"; single video posts only; no image or carousel posts. (/hc/en-us/articles/4475062292763, changed Dec 30, 2026: Shorts limit was under 60)
 - Facebook Pages: Reels and videos. (/hc/en-us/articles/4430269950619; /hc/en-us/articles/49453905957915)
 - Calendar: "monthly, daily, or weekly view", filters by status, users, labels, content and queue. (/insights/getting-started-with-vista-social-calendar-overview/, Dec 14, 2022)
 - Calendar display options plus List and Table views filtered by Drafts, Scheduled, Published or Failed. (/hc/en-us/articles/4495695550363)
@@ -17,21 +26,21 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 - CSV `link` column takes a public image or video URL. (/hc/en-us/articles/10295276622875)
 - Per-network captions: pick a network in the preview pane and edit its caption; deleting custom text reverts it. (/hc/en-us/articles/13931658357531)
 - Custom fields: "dynamic fields like URLs, locations, and websites" "unique to each of your social profiles", with defaults, inserted from the composer. (/hc/en-us/articles/14439524021531)
-- Video processing on by default for Twitter, Instagram and Facebook: "auto adjusting the video to fit the necessary specs", "may result in a slight reduction in video quality"; can be turned off. (/hc/en-us/articles/10208587806363)
+- Video processing on by default for every video, to "each network's video specifications"; "can sometimes reduce video quality slightly"; can be turned off per post or for all posts. Earlier copies named Twitter, Instagram and Facebook only. (/hc/en-us/articles/10208587806363, changed Dec 30, 2026)
 - Instagram processing converts to MP4/H.264/AAC, adjusts frame rate and bitrate, trims over-length video, scales down, pads ratio. (/hc/en-us/articles/7835518092187)
-- Failed TikTok posts: "The error TikTok sent back shows on the post." Frame-rate errors: re-export at 23-60 FPS and re-upload. (/hc/en-us/articles/39618661768987)
-- Failed posts: filter Calendar by Failed or use Dashboard Alerts, then "Duplicate post" to schedule or publish again. (/hc/en-us/articles/14548254932891)
-- Notification Center: "Post failure notification – When a post fails to publish". Browser notifications for failed posts. (/hc/en-us/articles/36197454821403; /hc/en-us/articles/5801097675035)
-- Email notifications: per-type tick boxes, all enabled by default; no page names a failed-post email type. (/hc/en-us/articles/28101273363227; /hc/en-us/articles/17200645206683)
+- Failed TikTok posts: "The error TikTok sent back shows on the post." Frame-rate errors: re-export at 23-60 FPS and re-upload. (/hc/en-us/articles/39618661768987) (re-checked Dec 30, 2026)
+- Failed posts: filter Calendar by Failed or use Dashboard Alerts, then "Duplicate post" to schedule or publish again; no retry button, no single-network retry, no automatic retry. (/hc/en-us/articles/14548254932891) (re-checked Dec 30, 2026)
+- Notification Center: "Post failure notification – When a post fails to publish". Browser notifications for failed posts. (/hc/en-us/articles/36197454821403; /hc/en-us/articles/5801097675035) (re-checked Dec 30, 2026)
+- Email notifications: per-type tick boxes, all enabled by default; no page names a failed-post email type. (/hc/en-us/articles/28101273363227; /hc/en-us/articles/17200645206683) (re-checked Dec 30, 2026); Instagram help mentions a "published with warnings" email only.
 - Vista blog: "settings also let users toggle individual notification types, including Post failure". (/insights/scheduled-social-media-posts-fail-to-publish/, Aug 14, 2026). With the per-type Email column, a failure email is very likely; marked partial.
-- Roles: Admin, Profile Group admin, Restricted user; Contributor permission "able to schedule posts but will require review". (/hc/en-us/articles/4409604728219)
-- Profile groups "are like containers for a brand, client, group, or project"; users can be limited to profile groups. (/hc/en-us/articles/11328133941915)
-- Approvals: Contributors "cannot publish posts directly"; single-step or multi-step workflows; "Professional (Single-step)". (/hc/en-us/articles/46431598676251)
-- MCP for Claude, ChatGPT, Cursor and others; schedules posts; "checks character limits, missing media, and formatting issues before anything publishes"; on all paid plans. (/hc/en-us/articles/40393513382043; /integrations/mcp/)
-- Campaigns: Ask Vista drafts per-platform variants from a brief, makes visuals and schedules; "Nothing publishes without your approval." (/insights/plan-social-media-campaign-fast/, Jul 21, 2026)
-- Suite: unified inbox, reviews, listening, reports, link in bio, white label. (/pricing)
+- Roles: Admin, Profile Group admin, Restricted user; Contributor permission "able to schedule posts but will require review". (/hc/en-us/articles/4409604728219) (re-checked Dec 30, 2026)
+- Profile groups: "a container for a brand, client, campaign, or project"; users can be limited to profile groups. (/hc/en-us/articles/11328133941915) (re-checked Dec 30, 2026)
+- Approvals: Contributors "cannot publish posts directly"; single-step or multi-step workflows; "Professional (Single-step)". Multi-step on Advanced and up. (/hc/en-us/articles/46431598676251; 46361005152283) (re-checked Dec 30, 2026)
+- MCP for Claude, ChatGPT, Cursor and others; schedules posts; "checks character limits, missing media, and formatting issues before anything publishes"; on all paid plans ("universal link is available on all Vista Social plans"; API key link Advanced and up). (/hc/en-us/articles/40393513382043; /integrations/mcp/) (re-checked Dec 30, 2026)
+- Campaigns: Ask Vista drafts per-platform variants from a brief, makes visuals and schedules; "Nothing publishes without your approval." (/insights/plan-social-media-campaign-fast/, Jul 21, 2026) (re-checked Dec 30, 2026). Ask Vista is on every plan; it "creates and schedules content". (/hc/en-us/articles/57203065735067)
+- Suite: unified inbox, reviews, listening, reports, link in bio, white label. (/pricing) (re-checked Dec 30, 2026)
 
-## Prices (vistasocial.com/pricing, checked November 21, 2026)
+## Prices (vistasocial.com/pricing, checked November 21, 2026; re-checked Dec 30, 2026, unchanged)
 - USD ("$"), no currency or region switching on the page. Flat bundles of profiles, not per profile. "Save 20% with yearly billing". 14-day trial, no card.
 - Professional: $99/mo, $80/mo billed yearly; brands not stated; 15 social profiles; 2 users; unlimited posts; single-step approval; 14-day trial.
 - Advanced: $199/mo, $160/mo billed yearly; 30 profiles; 3 users; unlimited posts; multi-stage approvals; 14-day trial.
@@ -42,13 +51,13 @@ Help articles are on support.vistasocial.com and show no updated date; /insights
 ## Do NOT say
 - "Starts at $64/month" (stale meta text) or any Enterprise price.
 - Pricing is per profile; there is a free plan.
-- It compresses or converts video for TikTok or YouTube (processing documented for Twitter, Instagram, Facebook only).
+- That its video processing is limited to Instagram and Facebook (since Dec 30, 2026 the help article says every video, each network's specs). Still don't name a specific TikTok or YouTube conversion; the article gives no per-network detail.
 - Its video fix is one tap (it is automatic).
-- The composer checks each platform before scheduling (only the MCP check is documented).
+- That the composer has no pre-post check (since Dec 30, 2026 a bell icon flags any network that needs a fix before scheduling). Don't claim it checks video specs; the documented example is text length.
 - It definitely emails on every failure (no page says so outright).
 - Retry targets only the failed platform.
 - It turns images into a YouTube video.
-- Drag-and-drop rescheduling; a TikTok privacy setting; a single CSV limit; AI credit numbers.
+- Drag-and-drop rescheduling; a single CSV limit; AI credit numbers. (A TikTok Visibility setting now exists, Dec 30, 2026.)
 - The MCP plans campaigns (Ask Vista does, in the app).
 
 ## Re-check, December 1, 2026 (partial: checked date left at November 21)
@@ -106,3 +115,4 @@ Pages were read live or as stored copies from Dec 14 to 17 unless noted.
 
 ## Slack (checked December 26, 2026)
 - Slack notifications by webhook on Professional and up (support.vistasocial.com/hc/en-us/articles/23097327081755-Slack-Integration). Ask Vista in Slack: "Ask Vista can create posts and help schedule content when the person asking has the required access." On Advanced, Scale and Enterprise. "Posts and replies follow your approval workflows"; approving is not described in Slack. (vistasocial.com/insights/ask-vista-in-slack, updated November 30, 2026)
+- Dec 30, 2026: pricing comparison table marks the Slack row ("Ask Vista and get notifications in Slack") Not included on Professional, Included on Advanced, Scale, Enterprise. Slack Integration help article still lists Professional. Ask Vista in Slack on Advanced and up re-confirmed. (vistasocial.com/pricing; /hc/en-us/articles/23097327081755; /insights/ask-vista-in-slack)

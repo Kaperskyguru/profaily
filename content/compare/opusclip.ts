@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs OpusClip (opus.pro), checklist layout. OpusClip cells come from OpusClip's own help center,
- * product pages and pricing page (research notes in research/compare/opusclip.md, checked 16 Dec 2026).
+ * product pages and pricing page (research notes in research/compare/opusclip.md, checked 16 Dec 2026, re-checked 30 Dec 2026).
  * A feature its docs don't show is left out and renders as a cross.
  */
 export const opusclip: ChecklistComparison = {
@@ -14,7 +14,7 @@ export const opusclip: ChecklistComparison = {
     description:
       "Profaily vs OpusClip for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 16, 2026",
+  checked: "December 30, 2026",
   hero: {
     lede:
       "OpusClip is built to turn long videos into short ones. It finds the moments worth clipping, captions them, and can post or schedule the clips. Profaily is the video-first scheduler for teams whose videos are already made. One upload goes to TikTok, Reels and Shorts, checked against each platform before you schedule.",
@@ -51,14 +51,16 @@ export const opusclip: ChecklistComparison = {
     instagram: { mark: "yes", text: "Reels, from Business and Creator accounts" },
     // YouTube: opus.pro/tools/youtube-scheduler (checked 2026-12-16)
     youtube: { mark: "yes", text: "Videos and Shorts" },
-    // Facebook: help.opus.pro/docs/article/9432410-social-account-faq (checked 2026-12-16)
-    facebook: { mark: "yes", text: "To a Page, on Pro" },
+    // Facebook: help.opus.pro/docs/article/scheduler-faq-troubleshoot (checked 2026-12-30)
+    facebook: { mark: "yes", text: "To a Page, Reels too, on Pro" },
     captions: { mark: "yes", text: "An AI description per platform, which you can edit" },
     ytTitle: { mark: "yes", text: "AI title you can edit, in the iOS app" },
     ready: { mark: "partial", text: "Blocks an Instagram upload outside 30 to 90 seconds" },
     status: { mark: "partial", text: "Calendar shows published, drafted and planned posts" },
     team: { mark: "yes", text: "A team workspace on Pro" },
     roles: { mark: "yes", text: "Team owner and Team member" },
+    // Approvals: opus.pro/tools/agency-video-editor, "Can clients approve a clip before it goes live? Yes." (checked 2026-12-30)
+    approvals: { mark: "partial", text: "Share a project link for review, then schedule" },
     brandAccess: { mark: "partial", text: "Sub-teams, on Business" },
     // Slack: opus.pro/mcp/inspiration/get-your-best-unposted-clip-in-slack-every-morning, your own agent plus a Slack MCP (checked 2026-12-26)
     slack: { mark: "no", text: "Only through your own AI agent and a Slack MCP" },

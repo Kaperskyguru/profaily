@@ -108,7 +108,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "opusclip-alternative": {
     solo: { name: "Starter", usd: 15, basis: "posts only, scheduling is on Pro", brands: "1 brand kit", channels: "1 each on TikTok, Instagram and YouTube", people: "Just you", posts: "Not stated" },
-    team: { name: "Pro", usd: 29, brands: "2 brand kits", channels: "6, or 12 with an add-on", people: "2, up to 4 with a second pack", posts: "Not stated", approvals: "Not stated", trial: "Yes, length not stated" },
+    team: { name: "Pro", usd: 29, brands: "2 brand kits", channels: "6, or 12 with an add-on", people: "2, up to 4 with a second pack", posts: "Not stated", approvals: "Share a project link for review", trial: "Yes, length not stated" },
   },
   "submagic-alternative": {
     solo: { name: "Pro", usd: 39, basis: "per member", brands: "Not stated", channels: "Not stated", people: "Just you", posts: "Unlimited" },
@@ -121,6 +121,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
   "planable-alternative": {
     solo: { name: "Basic", usd: 39, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "4 pages", people: "Unlimited", posts: "60 a month" },
     team: { name: "Pro", usd: 59, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "10 pages", people: "Unlimited", posts: "150 a month", approvals: "Required approval; multi-level on Enterprise", trial: "50 posts, no time limit" },
+  },
+  "sendible-alternative": {
+    solo: { name: "Core", usd: 35, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "6 profiles", people: "Unlimited", posts: "Unlimited, up to 100 a day" },
+    team: { name: "Plus", usd: 99, basis: "per workspace, unlimited users", brands: "3 workspaces", channels: "18 profiles", people: "Unlimited", posts: "Unlimited, up to 200 a day", approvals: "Send for approval; required per user from Premium", trial: "14 days" },
   },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
