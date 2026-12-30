@@ -20,7 +20,8 @@ import type { PostContent } from "./types";
  *                  badge; its lower-case form is the blog filter value
  *   datePublished  required. "2026-09-29" (quoted or not); the post's date, newest first on the index
  *   cta            optional. {href, label} for the "Put the workflow to work" card (default: Explore features)
- *   sources        optional. [{href, label}] for "Sources and further reading"
+ *   sources        optional. [{href, label}] for "Sources and further reading": the five strongest at most, the platforms' own
+ *                  pages first. Keep the full list in research/sources/<slug>.md
  *   related        optional. Slugs of up to three "Keep reading" cards; each must be a real post
  *   featured       optional. true pins the post to the top of the index (otherwise newest first)
  *   author         optional. Named author for a first-person post (byline, Article JSON-LD as a Person);
@@ -54,6 +55,8 @@ import type { PostContent } from "./types";
 
 const POSTS_DIR = path.join(process.cwd(), "posts");
 const WORDS_PER_MINUTE = 220;
+/** Readers get the strongest few, not every page that was read. */
+const MAX_SOURCES = 5;
 const DEFAULT_CTA = { href: "/features", label: "Explore features" };
 /** The only remote image a post may use: Profaily's own listing badge on Glama. */
 const PROFAILY_BADGE_PREFIX = "https://glama.ai/mcp/connectors/com.useprofaily.mcp/";
@@ -138,6 +141,10 @@ export function loadPost(slug: string): PostContent {
       throw new PostError(file, `the recording ${src} needs its poster next to it, with the same name ending in .jpg: make it with yarn clip`);
     }
   }
+  const sources = links(file, data, "sources");
+  if (sources.length > MAX_SOURCES) {
+    throw new PostError(file, `"sources" lists ${sources.length}: keep the ${MAX_SOURCES} strongest and move the full list to research/sources/${slug}.md`);
+  }
   const datePublished = dateOf(file, data.datePublished);
   const cta = data.cta === undefined ? DEFAULT_CTA : links(file, { cta: [data.cta] }, "cta")[0];
   const related = data.related === undefined ? [] : data.related;
@@ -172,7 +179,7 @@ export function loadPost(slug: string): PostContent {
     dateLabel: dateLabel(datePublished),
     toc: headingsOf(body),
     cta,
-    sources: links(file, data, "sources"),
+    sources,
     related: related as string[],
     author: optText("author"),
     sourcesChecked: optText("sourcesChecked"),

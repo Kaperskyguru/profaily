@@ -10,57 +10,18 @@ related:
   - "best-short-form-video-scheduler"
   - "metricool-alternative-for-short-form-video"
   - "scheduled-posts-not-posting"
+sourcesChecked: "December 23, 2026"
 sources:
   - href: "https://support.repurpose.io/en/article/how-scheduling-works-in-repurpose-setup-and-limits-iyhn5d/"
     label: "Repurpose.io Help: How scheduling works, setup and limits (read Dec 22, 2026)"
   - href: "https://support.repurpose.io/en/article/release-notes-whats-new-at-repurpose-1y1nxx5"
     label: "Repurpose.io Help: Release notes (read Dec 23, 2026)"
-  - href: "https://support.repurpose.io/en/article/tiktok-connection-faq-troubleshooting-guide-cxguap/"
-    label: "Repurpose.io Help: TikTok connection FAQ and troubleshooting (read Dec 23, 2026)"
-  - href: "https://help.blotato.com/settings/team-access"
-    label: "Blotato Help: Team access (read Dec 10, 2026)"
-  - href: "https://help.blotato.com/support/faqs"
-    label: "Blotato Help: FAQs (read Dec 10, 2026)"
   - href: "https://support.buffer.com/articles/how-to-upload-posts-in-bulk-to-buffer-cTIhl4mv6H"
     label: "Buffer Help: How to upload posts in bulk (read Dec 9, 2026)"
-  - href: "https://support.buffer.com/articles/using-youtube-shorts-with-buffer-Jl8iR6jIck"
-    label: "Buffer Help: Using YouTube Shorts with Buffer (read Dec 9, 2026)"
   - href: "https://help.metricool.com/how-to-schedule-posts-in-batch-with-a-csv-file-in-metricool-3zwxj"
     label: "Metricool Help: Schedule posts in batch with a CSV file (read Dec 2, 2026)"
-  - href: "https://help.metricool.com/how-to-send-posts-for-review-with-metricools-approval-system-yvdr0"
-    label: "Metricool Help: Send posts for review (read Dec 2, 2026)"
-  - href: "https://help.metricool.com/post-stays-pending-or-publishes-late-what-to-check-r58fq"
-    label: "Metricool Help: Post stays pending or publishes late (read Dec 2, 2026)"
-  - href: "https://help.opus.pro/docs/article/bulk-scheduler"
-    label: "OpusClip Help: Bulk Scheduler (read Dec 16, 2026)"
-  - href: "https://www.opus.pro/pricing"
-    label: "OpusClip: Pricing page, plan features only (read Dec 16, 2026)"
-  - href: "https://docs.postiz.com/general/approvals"
-    label: "Postiz Docs: Sharing a post for approval (read Dec 2, 2026)"
-  - href: "https://docs.postiz.com/general/composer/scheduling"
-    label: "Postiz Docs: Scheduling (read Dec 2, 2026)"
   - href: "https://publer.com/help/en/article/how-to-schedule-in-bulk-using-a-csv-file-3yvwt/"
     label: "Publer Help: Schedule in bulk using a CSV file (read Dec 22, 2026)"
-  - href: "https://publer.com/help/en/article/how-to-find-my-failed-posts-1fp2zfb/"
-    label: "Publer Help: How to find my failed posts (read Dec 22, 2026)"
-  - href: "https://www.trustpilot.com/review/repurpose.io?page=4"
-    label: "Trustpilot: Repurpose.io reviews, page 4 (read Dec 23, 2026)"
-  - href: "https://uk.trustpilot.com/review/repurpose.io?page=3"
-    label: "Trustpilot UK: Repurpose.io reviews, page 3 (read Dec 23, 2026)"
-  - href: "https://shortsync.app/best/repurpose-io-alternative"
-    label: "ShortSync: Repurpose.io alternative comparison (read Dec 23, 2026)"
-  - href: "https://chatcut.io/blog/repurpose-io-alternatives"
-    label: "ChatCut: Repurpose.io alternatives (read Dec 23, 2026)"
-  - href: "https://www.castmagic.io/blog/repurpose-io-alternatives"
-    label: "Castmagic: Repurpose.io alternatives (read Dec 23, 2026)"
-  - href: "https://planable.io/blog/repurpose-io-alternatives"
-    label: "Planable: Repurpose.io alternatives (read Dec 23, 2026)"
-  - href: "https://deliberatedirections.com/instagram-tiktok-crossposting-tools/"
-    label: "Deliberate Directions: Instagram and TikTok cross-posting tools (read Dec 23, 2026)"
-  - href: "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"
-    label: "Instagram Creators: Rewarding original creators on Instagram (read Dec 23, 2026)"
-  - href: "https://www.post-bridge.com/blog/does-cross-posting-hurt-engagement"
-    label: "Post Bridge: Does cross-posting hurt engagement? (read Dec 23, 2026)"
 faq:
   - q: "What is the best free alternative to Repurpose.io?"
     a: "Buffer, Metricool and Publer each have a free plan where you upload your own video, with limits on channels or posts. Postiz is open source, so you can host it yourself for free if you can handle updates and the platforms' app approvals. Repurpose.io also keeps a free plan of 10 posts."
@@ -129,7 +90,7 @@ Then we checked each tool against those five, using only its own website and hel
 | Publer | Yes | CSV or bulk upload, up to 500 posts | Business plan | Marked per account, email; reschedule just that one | Yes |
 | Repurpose.io, for reference | No; Drive, Dropbox or a connected platform | Drive or Dropbox folders as a source | Not on its pages | Reason shown, Republish; emails off by default | Yes, 10 posts |
 
-Rival details come from each tool's own help center and website, read between December 2 and December 23, 2026. The links are in the sources at the end of this page.
+Rival details come from each tool's own help center and website, read between December 2 and December 23, 2026. The main ones are linked at the end of this page.
 
 ## Blotato {#blotato}
 
@@ -271,7 +232,7 @@ Here's the same week in Profaily, with screenshots from our demo account.
 
 For each step in full, read [how to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time), [what to do when scheduled posts aren't posting](/blog/scheduled-posts-not-posting) and our [side-by-side Profaily and Repurpose.io comparison](/compare/repurpose-io-alternative).
 
-*Written by Solomon Eseme, who builds Profaily. Rival details were read on each tool's own website on the dates in the sources below. If anything here is out of date, email us and we'll correct it.*
+*Written by Solomon Eseme, who builds Profaily. Rival details were read on each tool's own website on the dates given above. If anything here is out of date, email us and we'll correct it.*
 
 ## FAQ {#faq}
 
