@@ -3,7 +3,7 @@ title: "How to connect a Facebook Page to Profaily"
 description: "Connect Facebook in Settings → Brands → Connect a channel, sign in on Facebook's own page and choose the Pages Profaily can publish to. Profaily publishes to Facebook Pages, not personal profiles."
 section: "Get started"
 order: 6
-updated: "2026-11-20"
+updated: "2026-12-31"
 related:
   - "why-a-post-failed"
   - "remove-profaily-access"
@@ -26,11 +26,11 @@ You need the **Admin** role in your Profaily team to connect an account. On Face
 5. Facebook opens. Sign in, choose the Pages Profaily can publish to, and approve it.
 6. You come straight back to Profaily, and Facebook shows under **Channels**.
 
-## Choose the Page new videos go to {#pages}
+## Choose the Page this brand posts to {#pages}
 
-If you shared more than one Page, Profaily connects each of them. In the brand's settings, open **New drafts**: Facebook shows how many Pages are connected, with a menu to choose the Page new videos start with.
+If you shared more than one Page, Profaily asks which one this brand posts to and connects only that Page.
 
-Connected a single Page earlier and want the rest? Tap **Add Pages** next to Facebook in **New drafts**, and choose the other Pages on Facebook.
+On the **Business** and **Agency** plans, a brand can post to several Pages at once. In the brand's settings, tap **+** next to Facebook and tick the other Pages. [Post one video to several accounts](/help/post-to-several-accounts).
 
 ## What Profaily can do on Facebook {#permissions}
 

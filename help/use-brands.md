@@ -3,7 +3,7 @@ title: "Keep businesses or clients separate with brands"
 description: "A brand is one business or client with its own connected accounts, schedule and videos. Creator includes 1 brand and Business includes 3."
 section: "Teams and brands"
 order: 3
-updated: "2026-11-18"
+updated: "2026-12-31"
 related:
   - "invite-your-team"
   - "connect-instagram"
@@ -24,6 +24,8 @@ You'll find all your brands in **Settings → Brands**, each with the accounts i
 1. Tap the brand name at the top left to open the brand list. On a phone, open the menu first.
 2. Tap **Add brand** and give it a name.
 3. Connect that brand's accounts: tap the **···** next to it, then **General → Connect a channel**.
+
+Running two accounts on the same platform for one business, such as a main TikTok and a fan page? Keep both in one brand and post to them together. [Post one video to several accounts](/help/post-to-several-accounts).
 
 ## Switch between brands {#switch}
 
