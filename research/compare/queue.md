@@ -16,16 +16,17 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Publer | publer-alternative | live | December 22, 2026 |
 | Vista Social | vista-social-alternative | live | December 30, 2026 |
 | Pallyy | pallyy-alternative | live | December 27, 2026 |
-| Sked Social | sked-social-alternative | live | December 18, 2026 |
+| Sked Social | sked-social-alternative | live | December 31, 2026 |
 | Planoly | planoly-alternative | live | December 25, 2026 |
 | Plann | plann-alternative | live | December 26, 2026 |
 | Blotato | blotato-alternative | live | December 26, 2026 |
 | OpusClip | opusclip-alternative | live | December 30, 2026 |
-| quso.ai | quso-ai-alternative | live | December 17, 2026 |
+| quso.ai | quso-ai-alternative | live | December 31, 2026 |
 | Submagic | submagic-alternative | live | December 27, 2026 |
 | ShortSync | shortsync-alternative | live | December 28, 2026 |
 | Planable | planable-alternative | live | December 29, 2026 |
-| Sendible | sendible-alternative | pr-open #125 | December 30, 2026 |
+| Sendible | sendible-alternative | live | December 30, 2026 |
+| ContentStudio | contentstudio-alternative | pr-open (Dec 31, 2026) | December 31, 2026 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -57,8 +58,8 @@ Schedulers that sell to video or content teams on approvals. Check each publishe
 YouTube and sells approvals before research.
 
 1. Planable: live (merged Dec 29, 2026, PR #122). Facts: `planable.md`. Priced per workspace with unlimited users; Basic is the solo column, Pro the team column (Required approval starts on Pro; Basic has only Optional).
-2. Sendible: pr-open #125 (Dec 30, 2026, needs-solomon). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
-3. ContentStudio: queued (Reels, TikTok and Shorts at the same time, with approvals).
+2. Sendible: live (merged Dec 30, 2026, PR #125). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
+3. ContentStudio: pr-open (Dec 31, 2026, needs-solomon). Facts: `contentstudio.md`. Priced per plan in USD only (Paddle); Standard is the solo column (1 user), Advanced the team column (first plan with approvals, 2 users). Table uses regular monthly prices; a New Year promo to Jan 4, 2027 only lowers yearly prices.
 4. Sprout Social: queued.
 5. Agorapulse: queued.
 

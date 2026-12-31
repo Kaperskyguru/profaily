@@ -136,3 +136,11 @@ Fully re-checked every cell, the workflow, lede, verdict and the price entry aga
 
 ## Slack (checked December 26, 2026)
 - Notifications (beta) to one Slack or Teams workspace, groups mapped to channels, including client approvals or change requests. "Only one Slack or Teams workspace can be connected." No actions in Slack described. (help.skedsocial.com/notifications-on-sked-beta-information; help.skedsocial.com/-stay-on-top-of-everything-that-matters-notifications-are-here, March 17, 2026)
+
+## Full re-check (December 31, 2026; page `checked` moves to December 31)
+Read today: skedsocial.com/pricing(.md), /features/approvals.md (updated Dec 18), /features/scheduling (Nov 12), /features/video-editing (Oct 22), /integrations.md, TikTok (Oct 13), Instagram (Nov 7), YouTube (Dec 14), Facebook (Oct 9) and Google Drive (Oct 9) integration pages, /blog/everything-sked-social-shipped-in-2026 (Dec 9), /llms-full.txt, and help articles calendar and queue (Oct 28), common caption, YouTube channel (Oct 28), bulk create, video editing FAQ, portrait images, video length, user permissions, setting up notifications (Sept 3, 2026), failed posts, potential error, Facebook reconnect (May 29, 2025).
+- Prices unchanged: Grow US$69 monthly (US$690 a year), 3 users, 6 profiles, unlimited posts, approvals "Not included"; Accelerate US$249; 14-day trial, "Pick Accelerate to try approvals." Pricing integrations now list Google Drive and Dropbox under Grow, OneDrive from Accelerate.
+- slack text: "Slack alerts, client approvals included, in beta" to "Alerts routed into Slack". The newer notifications article (Sept 3, 2026) says "Route alerts into the chat tool your team already uses" and no longer says beta; no approving or scheduling from Slack. Mark stays no.
+- Shipped since Dec 18 (blog): MCP GA Nov 13, 20-item carousels, Reels audio at schedule time, Threads polls, YouTube custom thumbnails. None changes a row.
+- All other cells, workflow steps, lede and verdict confirmed against today's pages (archives errors and "post again" on the Facebook reconnect and potential-error articles; failure emails to the administrator; per-profile access on Grow, "Per-profile + role" on Accelerate).
+- No CBN rate change: no NFEM close after Dec 24 (N1,396.50, already in pricing.ts) could be verified.
