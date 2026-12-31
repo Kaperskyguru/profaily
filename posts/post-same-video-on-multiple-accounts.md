@@ -153,7 +153,9 @@ If that happens, stop sending shared videos to that account for a while and give
 
 ## How to do this in Profaily {#in-profaily}
 
-In Profaily, put each account in its own brand, because a video in a brand goes to one account per app. Each brand has its own time zone and queue slots.
+On the **Business** and **Agency** plans, both accounts can sit in one brand, and one video goes to both at the same time. In the brand's settings, tap **+** next to the platform to add the second account. In the composer, choose an account from the number on the platform's icon to give it its own caption, as in Step 3. [Post one video to several accounts](/help/post-to-several-accounts) has the steps.
+
+Groups send every account at the same time. To space the copies apart, as in Step 4, or on the **Creator** plan, put each account in its own brand. Each brand has its own time zone and queue slots.
 
 1. Tap the brand name at the top left and choose **Add brand**, once for each account. Connect each account under the **···** next to the brand, then **General**, then **Connect a channel**. Only an Admin can connect accounts, and you sign in on each platform's own page.
 2. In the same brand settings, open **Scheduling** and set the brand's time zone and queue slots. Give each brand different slots so the copies go out apart, as in Step 4.

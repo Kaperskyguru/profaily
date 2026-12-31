@@ -3,7 +3,7 @@ title: "How to connect TikTok to Profaily"
 description: "Connect TikTok in Settings → Brands → Connect a channel, sign in on TikTok's own page and approve the connection. Here's how, plus the video rules TikTok checks."
 section: "Get started"
 order: 4
-updated: "2026-11-18"
+updated: "2026-12-31"
 related:
   - "why-a-post-failed"
   - "remove-profaily-access"
@@ -26,6 +26,8 @@ You need the **Admin** role in your Profaily team to connect an account. Any Tik
 6. You come straight back to Profaily, and TikTok shows under **Channels**.
 
 ![The Connect a channel window, with a Connect button next to TikTok, Instagram and YouTube](/assets/help/connect-tiktok/connect-dialog.jpg)
+
+Have a second TikTok account for the same business? Add it to the same brand with the **+** next to TikTok, and post one video to both. [Post one video to several accounts](/help/post-to-several-accounts).
 
 Here's the whole path, recorded in the app, from Settings to TikTok showing under Channels:
 

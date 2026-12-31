@@ -4,7 +4,7 @@ title: "How to connect LinkedIn to Profaily"
 description: "Connect LinkedIn in Settings → Brands → Connect a channel, sign in on LinkedIn's own page, and choose your profile and the Pages Profaily can post for. Posting as a Page needs the Administrator or Content administrator role."
 section: "Get started"
 order: 7
-updated: "2026-12-21"
+updated: "2026-12-31"
 related:
   - "why-a-post-failed"
   - "remove-profaily-access"
@@ -35,9 +35,9 @@ If you untick a permission, Profaily tells you it needs it and asks you to conne
 
 ## Your profile and your Pages {#pages}
 
-Connecting once adds your profile and every Page where you are an Administrator or Content administrator. Each one is its own channel, so a video can go to your profile, to a Page, or to both.
+LinkedIn lists your profile and every Page where you are an Administrator or Content administrator. Choose the one this brand posts as, and Profaily connects it.
 
-Became an administrator of another Page later? Connect LinkedIn again from the brand's settings and choose it.
+On the **Business** and **Agency** plans, a brand can post to your profile and your Pages at once. In the brand's settings, tap **+** next to LinkedIn and tick the others. [Post one video to several accounts](/help/post-to-several-accounts).
 
 ## Who can see a video {#visibility}
 
