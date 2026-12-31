@@ -36,13 +36,13 @@ Tap the number on the row to see every account in the group. Each account can be
 
 ### Make sure the right account signs in
 
-TikTok, YouTube and Instagram sign in with whichever account your **web browser** is already signed in to on their website. Switching accounts in the phone app does not change it.
+TikTok and Instagram sign in with whichever account your **web browser** is already signed in to on their website. Switching accounts in the phone app does not change it.
 
-Before you tap **+**, open the platform's website in the same browser, sign out, or switch to the account you want to add. If the platform signs you in as an account that is already in the brand, Profaily tells you, for example "TikTok signed you in as Northwind TV again", and nothing is added.
+Before you tap **+**, open tiktok.com or instagram.com in the same browser, then sign out or switch to the account you want to add. For YouTube, Google asks which account and channel to use; choose the one you want to add there. If the platform signs you in as an account that is already in the brand, Profaily tells you, for example "TikTok signed you in as Northwind TV again", and nothing is added.
 
 ### Facebook and LinkedIn Pages
 
-Tap **+** on Facebook or LinkedIn, approve Profaily, then tick the Pages you want in the brand. Pages already in the brand are shown ticked. Tap **Add Pages** to finish.
+Tap **+** on Facebook or LinkedIn, approve Profaily, then tick the Pages you want in the brand. Pages already in the brand are shown ticked. Tap the button that adds them, for example **Add 2 Pages**, to finish. If you shared only one new Page, Profaily adds it straight away.
 
 ![The Add Pages list: Northwind Media and Northwind Weekly are ticked and marked Already in this brand; Northwind Archive and Northwind Kids can be ticked](/assets/help/post-to-several-accounts/add-pages.jpg)
 
@@ -61,15 +61,15 @@ While one account is chosen, the preview shows that account's name and caption. 
 
 ![The composer showing Northwind Fan Page: Caption for Northwind Fan Page only, with its own caption in the editor and in the TikTok preview](/assets/help/post-to-several-accounts/composer-one-account.jpg)
 
-The video is the same for every account. While one account is chosen you can still change its ratio and cover, but replacing or adding the video happens under **All accounts**.
+The video, its ratio and its cover are the same for every account on the platform. While one account is chosen you can still change the ratio and the cover, and the change applies to every account. Replacing or adding the video happens under **All accounts**.
 
 ## Choose which accounts to post to {#publish}
 
 When you tap **Publish** or **Schedule**, each platform has one row. A group's row has a list that reads, for example, **All accounts · 2 on**:
 
 1. Open the list and switch each account on or off for this video.
-2. Choose **All accounts** to set the platform's options (such as who can see a TikTok video) once for every account that is on.
-3. Choose one account to give it its own options.
+2. Choose **All accounts** to set the platform's options (such as who can see a TikTok video) once. Every account that is on posts with exactly the options shown, including an account you switch on afterwards. When the window opens, **All accounts** starts on the most private audience any of those accounts has, so no account is made more public unless you choose it.
+3. Choose one account to give it its own options. To keep each account's own options, leave that account chosen when you tap **Publish** or **Schedule**; choosing **All accounts** again applies the shown options to every account that is on.
 
 ![Schedule or publish: the TikTok row's list is open, with All accounts selected and Northwind TV and Northwind Fan Page both switched on](/assets/help/post-to-several-accounts/publish-accounts.jpg)
 
@@ -93,7 +93,8 @@ Open the brand's settings, then **General → Channels**. Tap the number on the 
 If a plan changes from Business to Creator:
 
 - Videos already scheduled to several accounts still go out.
-- To edit one of them, choose one account per platform.
+- To edit one of them, choose one account per platform when you publish or schedule it.
+- A draft that went to several accounts keeps saving, for the platform's first account only.
 - Accounts already connected stay connected. Nothing is removed.
 
 [Compare plans](/help/plans-and-prices).

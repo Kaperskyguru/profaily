@@ -12,6 +12,7 @@ sources:
   - href: "https://developers.tiktok.com/doc/login-kit-web"
     label: "TikTok for Developers: Login Kit for Web (read December 31, 2026)"
 related:
+  - "post-same-video-on-multiple-accounts"
   - "tiktok-reels-shorts-facebook-video-limits"
   - "scheduled-posts-not-posting"
 faq:
@@ -21,12 +22,13 @@ faq:
     a: "TikTok's sign-in page uses the account your web browser is signed in to on tiktok.com. Switching accounts in the TikTok phone app does not change it. Sign out on tiktok.com in that browser, or switch to the second account there, then connect again."
   - q: "Can each TikTok account have a different caption?"
     a: "Yes. In Profaily, choose the account from the number on the TikTok icon and write its own caption. The other account keeps the shared caption."
-coverImage: "/assets/blog-featured-youngmilli-tv-two-tiktok-accounts.jpg?v=5b6f92d0"
+coverImage: "/assets/blog-featured-youngmilli-tv-two-tiktok-accounts.jpg?v=d17b0cfa"
+coverShot: "groups-composer.jpg"
 ---
 
-Youngmilli TV runs two TikTok accounts: **Youngmilli TV**, the main channel, and **Youngmilli TV Fan Page**, a second account for the same audience. Most videos belong on both.
+Youngmilli TV runs two TikTok accounts: **Youngmilli TV**, the main channel, and **Youngmilli TV Fan Page**, a second account for the same audience. The same video often belongs on both.
 
-Until now, that meant doing everything twice in Profaily. He made a second brand just to hold the fan page, connected one TikTok to each brand, and scheduled every video once per brand. He asked us for a way to schedule a single video to both accounts without a second brand.
+Until now, that meant doing everything twice in Profaily. Youngmilli TV made a second brand just to hold the fan page, connected one TikTok to each brand, and scheduled every video once per brand. Then came the request: a way to schedule a single video to both accounts without a second brand.
 
 This article is about what we built from that request, and how anyone running two accounts on one platform can use it.
 
@@ -72,7 +74,7 @@ The steps for any brand are in our help guide, [Post one video to several accoun
 
 ## The catch: TikTok signs in the browser's account {#sign-in}
 
-While setting this up, we saw something that also catches people in other tools. The second account kept coming back as the first one.
+While Youngmilli TV was setting this up, the second account kept coming back as the first one.
 
 Here's why. When a tool asks TikTok to connect an account, TikTok's sign-in page uses whichever account the **web browser** is signed in to on tiktok.com. Switching to the fan page in the TikTok phone app doesn't change what the browser is signed in to. TikTok's [Login Kit documentation](https://developers.tiktok.com/doc/login-kit-web) lists the options a tool can send to that page, and none of them asks which account to use.
 
