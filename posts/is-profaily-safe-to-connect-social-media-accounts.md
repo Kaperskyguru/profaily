@@ -15,16 +15,10 @@ sources:
     label: "Meta for Developers: Instagram content publishing"
   - href: "https://support.google.com/cloud/answer/13463073"
     label: "Google Cloud Help: OAuth app verification"
-  - href: "https://myaccount.google.com/connections"
-    label: "Google Account: Your connections to third-party apps and services"
   - href: "https://app.useprofaily.com/privacy"
     label: "Profaily Privacy Policy"
   - href: "https://datatracker.ietf.org/doc/html/rfc6749"
     label: "IETF RFC 6749: The OAuth 2.0 Authorization Framework"
-  - href: "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
-    label: "OWASP Password Storage Cheat Sheet"
-  - href: "https://csrc.nist.gov/pubs/sp/800/38/d/final"
-    label: "NIST SP 800-38D: Galois/Counter Mode (GCM)"
 related:
   - "post-to-tiktok-reels-shorts-at-the-same-time"
 faq:

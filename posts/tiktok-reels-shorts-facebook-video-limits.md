@@ -34,40 +34,12 @@ cta:
 sources:
   - href: "https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide"
     label: "TikTok for Developers: Media transfer guide (updated August 2026)"
-  - href: "https://developers.tiktok.com/docs/en/content-posting-api-reference-query-creator-info"
-    label: "TikTok for Developers: Query creator info (updated August 2026)"
-  - href: "https://developers.tiktok.com/docs/en/content-posting-api-reference-direct-post"
-    label: "TikTok for Developers: Direct Post reference (updated August 2026)"
-  - href: "https://developers.tiktok.com/docs/en/content-sharing-guidelines"
-    label: "TikTok for Developers: Content sharing guidelines (updated August 2026)"
-  - href: "https://newsroom.tiktok.com/en-us/longer-videos"
-    label: "TikTok Newsroom: Longer videos (July 2021)"
-  - href: "https://about.instagram.com/features/reels"
-    label: "Instagram: Reels features and FAQ"
-  - href: "https://creators.instagram.com/faq?locale=en_US"
-    label: "Instagram for Creators: FAQ"
   - href: "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/"
     label: "Meta for Developers: IG User Media reference"
   - href: "https://developers.facebook.com/docs/instagram-platform/content-publishing/"
     label: "Meta for Developers: Instagram content publishing"
-  - href: "https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media_publish"
-    label: "Meta for Developers: IG User Media Publish reference"
   - href: "https://support.google.com/youtube/answer/15424877"
     label: "YouTube Help: Understand three-minute YouTube Shorts"
-  - href: "https://blog.youtube/news-and-events/tall-updates-coming-to-shorts/"
-    label: "YouTube Official Blog: Tall updates coming to Shorts (October 2024)"
-  - href: "https://support.google.com/youtube/answer/57404"
-    label: "YouTube Help: Edit video settings"
-  - href: "https://support.google.com/youtube/answer/71673"
-    label: "YouTube Help: Upload videos longer than 15 minutes"
-  - href: "https://support.google.com/youtube/answer/10383400"
-    label: "YouTube Help: Common uploading errors (daily upload limits)"
-  - href: "https://support.google.com/youtube/answer/1722171"
-    label: "YouTube Help: Recommended upload encoding settings"
-  - href: "https://developers.google.com/youtube/v3/docs/videos"
-    label: "YouTube Data API: Videos reference"
-  - href: "https://about.fb.com/news/2025/06/making-it-easier-create-videos-facebook/"
-    label: "Meta Newsroom: Making it easier to create videos on Facebook (June 2025)"
   - href: "https://developers.facebook.com/documentation/video-api/guides/reels-publishing"
     label: "Meta for Developers: Reels publishing (updated July 2026)"
 related:
@@ -90,7 +62,7 @@ You finish a video, export it, and upload it to four apps. Three take it. The fo
 
 So you search for the limits, and you find a dozen cheat sheets. Most of them disagree with each other. Almost none of them say where their numbers came from or when they were checked.
 
-I wanted one page I could trust, so I went to the platforms themselves. I read TikTok's, Instagram's, YouTube's and Facebook's own help pages, newsrooms and developer documentation, and wrote down only what they actually say. Every number below comes from a platform's own page, the sources are listed at the end, and I checked them all on 7 November 2026.
+I wanted one page I could trust, so I went to the platforms themselves. I read TikTok's, Instagram's, YouTube's and Facebook's own help pages, newsrooms and developer documentation, and wrote down only what they actually say. Every number below comes from a platform's own page, the main sources are listed at the end, and I checked them all on 7 November 2026.
 
 Two things surprised me. Some of the numbers everyone quotes aren't published anywhere official that I could read. And in one case, the platform's own documents contradict each other. I'll show you both.
 
