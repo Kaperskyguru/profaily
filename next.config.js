@@ -1,3 +1,5 @@
+const { API_ROOTS, MOVED } = require("./content/gone");
+
 /** @type {import('next').NextConfig} */
 /**
  * Same security headers as the app (frontend/next.config.js). The landing page
@@ -23,6 +25,8 @@ const nextConfig = {
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/:path*/index.html", destination: "/:path*", permanent: true },
       { source: "/:path*.html", destination: "/:path*", permanent: true },
+      ...Object.entries(MOVED).map(([source, destination]) => ({ source, destination, permanent: true })),
+      { source: `/:root(${API_ROOTS.join("|")})/:rest*`, destination: "/developers", permanent: true },
     ];
   },
   async headers() {

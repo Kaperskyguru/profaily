@@ -1,176 +1,166 @@
 ---
-slug: "tiktok-reels-shorts-facebook-video-limits"
 category: "Platform rules"
-title: "TikTok, Reels, Shorts and Facebook Video Limits for 2026"
-description: "Length, size, format and caption limits for TikTok, Instagram Reels, YouTube Shorts and Facebook, each from the platform's own page, plus one export that fits all four."
-readTime: "10 min read"
-datePublished: "2026-11-09"
-dateLabel: "November 9, 2026"
+title: "TikTok, Reels, Shorts and Facebook Video Limits"
+seoTitle: "TikTok, Reels and Shorts Video Length and Size Limits ({year})"
+description: "How long and how big a video can be on TikTok, Instagram Reels, YouTube Shorts and Facebook, by app and by scheduling tool, plus one export that fits all four."
+datePublished: "2027-01-01"
 author: "Solomon Eseme"
-draft: true
-sourcesChecked: "November 7, 2026"
-toc:
-  - id: "short-answer"
-    label: "The short answer"
-  - id: "one-export"
-    label: "One export that fits all four"
-  - id: "tiktok"
-    label: "TikTok"
-  - id: "instagram"
-    label: "Instagram Reels"
-  - id: "youtube"
-    label: "YouTube Shorts"
-  - id: "facebook"
-    label: "Facebook Reels"
-  - id: "check-yourself"
-    label: "How to check a limit yourself"
-  - id: "profaily"
-    label: "Where Profaily fits"
-  - id: "faq"
-    label: "Frequently asked questions"
-cta:
-  href: "/feature-publishing-guardian"
-  label: "See the checks before publishing"
+sourcesChecked: "January 1, 2027"
+cover: "One export that fits [TikTok, Reels and Shorts]"
+coverShot: "ch-tiktok-composer.jpg"
 sources:
-  - href: "https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide"
-    label: "TikTok for Developers: Media transfer guide (updated August 2026)"
+  - href: "https://developers.tiktok.com/doc/content-posting-api-media-requirements"
+    label: "TikTok for Developers: Content Posting API media requirements (updated December 15, 2026)"
   - href: "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/"
-    label: "Meta for Developers: IG User Media reference"
-  - href: "https://developers.facebook.com/docs/instagram-platform/content-publishing/"
-    label: "Meta for Developers: Instagram content publishing"
+    label: "Meta for Developers: IG User Media reference, reel specifications"
+  - href: "https://about.instagram.com/features/reels"
+    label: "About Instagram: Reels"
   - href: "https://support.google.com/youtube/answer/15424877"
     label: "YouTube Help: Understand three-minute YouTube Shorts"
   - href: "https://developers.facebook.com/documentation/video-api/guides/reels-publishing"
-    label: "Meta for Developers: Reels publishing (updated July 2026)"
+    label: "Meta for Developers: Reels Publishing API"
 related:
   - "post-to-tiktok-reels-shorts-at-the-same-time"
-cover: "Video limits for TikTok, Reels and Shorts, [checked at the source]"
+  - "how-many-posts-can-you-schedule"
+  - "scheduled-posts-not-posting"
 faq:
   - q: "What is the best video size for TikTok, Reels and Shorts?"
-    a: "1080 by 1920 pixels, 9:16 vertical. All four platforms accept it, Instagram and Facebook recommend 9:16, and Facebook's developer docs name 1080 by 1920 as the recommended resolution."
-  - q: "How long can a YouTube Short be?"
-    a: "Up to three minutes, as long as the video is square or vertical. For most channels, that has applied to videos uploaded since 15 October 2024. A Short over one minute with an active Content ID claim is blocked worldwide until the claim is resolved."
-  - q: "How long can an Instagram Reel be?"
-    a: "Instagram says you can record and edit reels up to 20 minutes, and its developer docs accept up to 15 minutes through scheduling tools. But Instagram only recommends reels of three minutes or less to people who don't follow you."
+    a: "1080 by 1920 pixels, which is 9:16 vertical. All four platforms accept it, and Meta's developer pages recommend 9:16 for both Instagram and Facebook Reels."
   - q: "How long can a TikTok video be?"
-    a: "It depends on the account. TikTok's developer docs say every creator can post three-minute videos and some can post five or ten minutes. TikTok doesn't publish one in-app limit on a page we could read, so check the length your own app offers."
-  - q: "What is the caption limit on TikTok and Instagram?"
-    a: "Both allow 2,200, according to their developer docs. On TikTok an emoji can count as two. Instagram also allows at most 30 hashtags and 20 mentions in a caption."
+    a: "It depends on the account. TikTok's developer page says every creator can post 3-minute videos through a scheduling tool, and some can post 5 or 10 minutes. The app may offer your account a different length, so check it there."
+  - q: "How long can an Instagram Reel be?"
+    a: "Up to 20 minutes in the Instagram app and up to 15 minutes through a scheduling tool. Reels longer than 3 minutes aren't recommended to new audiences, so stay under 3 minutes if you want to reach people who don't follow you."
+  - q: "How long can a YouTube Short be?"
+    a: "Up to three minutes, as long as the video is square or vertical. That has applied to most channels since October 15, 2024. A Short over one minute with an active Content ID claim is blocked worldwide until the claim is resolved."
+  - q: "Can a Facebook Reel be longer than 90 seconds?"
+    a: "Yes, when you post it in the Facebook app, which dropped its length limit in 2025. Reels posted through Meta's Reels API must be 3 to 90 seconds. Some scheduling tools post longer clips to your Page as a regular video instead."
+  - q: "What is the file size limit for Reels?"
+    a: "300 MB when a scheduling tool posts to Instagram. A 90-second video at 10 Mbps is about 113 MB, so most short clips fit. A three-minute video fits if its bitrate stays at about 13 Mbps or less."
+coverImage: "/assets/blog-featured-tiktok-reels-shorts-facebook-video-limits.jpg?v=aacd44e5"
 ---
 
-You finish a video, export it, and upload it to four apps. Three take it. The fourth stops you with a message about length, or file size, or a format it doesn't like. Or worse, it takes the video and quietly treats it as something else: a long video instead of a Short, or a reel it won't show to anyone new.
+Export your video at 1080 by 1920, keep it under 90 seconds and under 300 MB, and it fits TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, whether you post by hand or with a scheduling tool.
 
-So you search for the limits, and you find a dozen cheat sheets. Most of them disagree with each other. Almost none of them say where their numbers came from or when they were checked.
+If it has to be longer, three minutes is the next safe line. It works in all four apps, and past it Instagram stops recommending your Reel to new people.
 
-I wanted one page I could trust, so I went to the platforms themselves. I read TikTok's, Instagram's, YouTube's and Facebook's own help pages, newsrooms and developer documentation, and wrote down only what they actually say. Every number below comes from a platform's own page, the main sources are listed at the end, and I checked them all on 7 November 2026.
+We make Profaily, a video scheduler, so we have a stake in this topic. The limits below come from the platforms' own pages and apply whatever you use to post. We checked them on January 1, 2027.
 
-Two things surprised me. Some of the numbers everyone quotes aren't published anywhere official that I could read. And in one case, the platform's own documents contradict each other. I'll show you both.
+[Download the free video limits cheat sheet (CSV)](/assets/blog/tiktok-reels-shorts-facebook-video-limits/video-limits-cheat-sheet.csv)
 
-## The short answer {#short-answer}
+## What are the video limits on each platform? {#limits}
 
-If you only need one rule, it's this. Export 9:16 vertical at 1080 by 1920, keep it under three minutes, and keep the file under 300 MB. That works on all four platforms when you upload by hand.
+The limit often depends on how you post. An app and a scheduling tool can have different rules for the same platform.
 
-If a scheduling tool posts for you, the rule gets tighter. Facebook's publishing API only takes reels between 3 and 90 seconds, so 90 seconds is the safe ceiling for anything going out everywhere at once.
+| Platform | In the app | Through a scheduling tool | Largest file |
+|---|---|---|---|
+| TikTok | Depends on your account | 3 minutes for everyone, 5 or 10 for some | 4 GB by tool |
+| Instagram Reels | 20 minutes | 3 seconds to 15 minutes | 300 MB by tool |
+| YouTube Shorts | 3 minutes | 3 minutes | 256 GB |
+| Facebook Reels | No set limit | 3 to 90 seconds | Not listed |
 
-And if your video uses music or clips you don't own, keep it under a minute. YouTube blocks a Short longer than a minute worldwide while it has an active Content ID claim.
+Two lines matter more than the maximums. Instagram doesn't recommend Reels over 3 minutes to new audiences. YouTube blocks a Short over 1 minute if it has an active copyright claim.
 
-Everything else in this article explains where those numbers come from, and what to do when your video doesn't fit.
+## What export settings work for all four? {#one-export}
 
-## One export that fits all four {#one-export}
-
-I built this list only from numbers the platforms publish. Each line is there because at least one platform needs it.
+Each of these is here because at least one platform needs it.
 
 - **Frame:** 9:16 vertical, 1080 by 1920.
-- **File:** MP4, with H.264 video and AAC audio at 48 kHz.
-- **Frame rate:** a steady 30 fps. Facebook's API asks for at least 24, TikTok's and Instagram's at least 23, and those three stop at 60.
-- **Bitrate:** about 8 to 12 Mbps. YouTube suggests 8 Mbps for 1080p at 30 fps, and Instagram's ceiling is 25 Mbps.
-- **Length:** under 90 seconds if a tool posts for you, under three minutes if you post by hand, under a minute if the audio isn't yours.
-- **Size:** under 300 MB. That's Instagram's limit for scheduling tools, and the smallest one I could find published.
+- **File:** MP4 with H.264 video and AAC audio.
+- **Frame rate:** 30 frames per second. TikTok and Instagram take 23 to 60, and Facebook Reels takes 24 to 60.
+- **Length:** under 90 seconds for everywhere at once, or under 3 minutes by hand.
+- **Size:** under 300 MB.
 
-The size limit catches more people than you'd expect. A three-minute video at a high bitrate can easily pass 300 MB. At around 10 Mbps, a 90-second video comes out near 113 MB. A three-minute video stays under 300 MB only if the total bitrate is about 13 Mbps or less.
+File size catches people with longer clips. At 10 Mbps, a 90-second video is about 113 MB. A three-minute video stays under 300 MB only if its bitrate is about 13 Mbps or less.
 
-## TikTok {#tiktok}
+Slow motion is the other common problem. A clip exported at 120 frames per second is outside the range on TikTok, Instagram and Facebook Reels. Export it again at 30.
 
-TikTok's most reliable numbers are in its developer documentation, because that's what scheduling tools have to follow. The [media transfer guide](https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide), last updated in August 2026, says videos can be MP4, WebM or MOV, with H.264 recommended. Frame rate has to be between 23 and 60 fps, each side of the picture between 360 and 4,096 pixels, and the file no bigger than 4 GB.
+## How long can a TikTok video be? {#tiktok}
 
-Length depends on the account. The same guide says "all TikTok creators can post 3-minute videos, while some have access to post 5-minute or 10-minute videos." Tools are told to ask TikTok for each account's own maximum, through a field called [max_video_post_duration_sec](https://developers.tiktok.com/docs/en/content-posting-api-reference-query-creator-info), and to stop anything longer.
+Every account can post 3-minute videos through a scheduling tool, and some can post 5 or 10 minutes. TikTok sets this per account, and a good tool asks TikTok for yours before it posts.
 
-What about the app itself? TikTok [announced three-minute videos in 2021](https://newsroom.tiktok.com/en-us/longer-videos), and its developer docs say some creators can now post longer ones. But I couldn't find a current TikTok page with a single in-app limit on it. The help pages I could open explain how to upload without giving the numbers, and others wouldn't load for me. So treat any article that gives you one firm in-app number with some suspicion, and check what your own app offers.
+TikTok's developer page also asks for MP4, MOV or WebM, 23 to 60 frames per second, and a file of 4 GB or less. Each side of the picture has to be between 360 and 4,096 pixels.
 
-The caption limit in the [developer docs](https://developers.tiktok.com/docs/en/content-posting-api-reference-direct-post) is 2,200 units. Most letters count as one, but an emoji can count as two. You'll see 4,000 quoted for the app, but I couldn't confirm that on an official page.
+We couldn't find a TikTok page with one length limit for the app itself. Open the upload screen on your own account to see what it offers.
 
-Two more rules matter if you schedule. TikTok typically allows [around 15 posts a day](https://developers.tiktok.com/docs/en/content-sharing-guidelines) per account through outside tools, shared across all of them. And until TikTok has reviewed a tool, everything that tool posts comes out private.
+## How long can an Instagram Reel be? {#instagram}
 
-## Instagram Reels {#instagram}
+Up to 20 minutes in the app, and 3 seconds to 15 minutes through a scheduling tool.
 
-Instagram has the gap I'd most want you to know about: what you can post is not the same as what Instagram will push.
+The number to plan around is 3 minutes. Instagram says longer Reels won't be recommended to new audiences. Your followers can still see them.
 
-On its [Reels page](https://about.instagram.com/features/reels), Instagram says you can record and edit reels up to 20 minutes. The same page says reels over three minutes won't be recommended to new audiences, and the [creator FAQ](https://creators.instagram.com/faq?locale=en_US) says the same thing. A long reel isn't refused. It just won't be recommended to people who don't follow you.
+Scheduling tools also have a 300 MB limit. Captions can hold 2,200 characters, 30 hashtags and 20 mentions.
 
-For tools, Meta's [developer reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/) is specific. Reels can run from 3 seconds to 15 minutes, and the file can be up to 300 MB. It takes MOV or MP4 with H.264 or HEVC video, AAC audio up to 48 kHz, 23 to 60 fps, and at most 1,920 pixels across. Almost any shape is accepted, but Meta recommends 9:16.
+## How long can a YouTube Short be? {#youtube}
 
-Captions can be up to 2,200 characters, with at most 30 hashtags and 20 mentions. A cover image can be a JPEG up to 8 MB, and Instagram crops it to the middle 9:16.
+Up to three minutes. Since October 15, 2024, most channels' square or vertical videos of that length count as Shorts. A horizontal video stays a regular video, however short it is.
 
-Now the contradiction. How many posts can a tool publish to one Instagram account a day? The [content publishing guide](https://developers.facebook.com/docs/instagram-platform/content-publishing/) says 100 in any 24 hours. Further down, the same guide says 50, and so does Meta's [media publish reference](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media_publish). Neither page is dated. If you schedule a lot, the honest answer is that a good tool should ask Instagram for your account's real number before it posts.
+Watch the music. YouTube blocks a Short worldwide if it's over one minute and has an active Content ID claim. Songs from YouTube's Shorts library have their own limits, often 90 seconds and sometimes 60 or 30.
 
-## YouTube Shorts {#youtube}
+If you aren't sure you have the rights to a song or clip, keep the Short under a minute. You can also remove the claimed part, or dispute the claim if it's wrong.
 
-YouTube is the clearest of the four. Since [15 October 2024](https://blog.youtube/news-and-events/tall-updates-coming-to-shorts/), a video up to three minutes long that is square or vertical counts as a Short. A 16:9 video stays a regular video, however short it is.
+Titles can be 100 characters and descriptions 5,000.
 
-The rule that catches people is about copyright. YouTube's [three-minute Shorts page](https://support.google.com/youtube/answer/15424877) says a Short longer than one minute with an active Content ID claim is blocked globally. It can't be watched, recommended or earn money. Your channel isn't penalised, and the Short comes back if you remove the claimed part or win a dispute. But if you use a trending sound or a clip you don't own, staying under a minute avoids the problem.
+## How long can a Facebook Reel be? {#facebook}
 
-Titles can be up to 100 characters and descriptions up to 5,000, according to YouTube's [help page](https://support.google.com/youtube/answer/57404). One small catch for tool builders: YouTube's [developer reference](https://developers.google.com/youtube/v3/docs/videos) measures the description in bytes, not characters, so accented letters and emoji use up the limit faster there.
+In the Facebook app there's no set limit. Meta removed it in 2025, when it began sharing new videos as Reels.
 
-The overall upload limits are generous. By default you can [upload videos up to 15 minutes](https://support.google.com/youtube/answer/71673), verified accounts can go longer, and no file can be bigger than 256 GB or longer than 12 hours. YouTube also has a [daily upload limit](https://support.google.com/youtube/answer/10383400), but it doesn't publish the number. It says the limit can vary by country and by a channel's history.
+Meta's Reels API, which scheduling tools use, still takes only 3 to 90 seconds. It also allows 30 Reels per Page in 24 hours.
 
-For settings, YouTube's [recommended encoding page](https://support.google.com/youtube/answer/1722171) suggests MP4, H.264, AAC audio at 48 kHz, the frame rate you filmed at, and 8 Mbps for 1080p at 30 fps.
+This is why a two-minute video can post by hand and fail from a scheduler. Some tools avoid that by sending longer clips to your Page as a regular video. Ask yours which one it does.
 
-## Facebook Reels {#facebook}
+## What should you do when a video is too long? {#too-long}
 
-Facebook changed course in 2025. In June, Meta [announced](https://about.fb.com/news/2025/06/making-it-easier-create-videos-facebook/) that every new video on Facebook would be shared as a reel, with no length or format restrictions. It said the change would roll out gradually.
+Start with where the video has to go, then pick the smallest change that works.
 
-That's the app. Tools play by different rules. Meta's [Reels publishing guide](https://developers.facebook.com/documentation/video-api/guides/reels-publishing), updated in July 2026, says reels posted through the API must be 3 to 90 seconds long. It recommends MP4 at 9:16 and 1080 by 1920, with 540 by 960 as the minimum. The frame rate should be fixed, between 24 and 60 fps, with H.264 or H.265 video and AAC audio at 48 kHz.
+1. **Only Facebook is the problem.** Post that one by hand in the Facebook app, and schedule the rest.
+2. **It's over 3 minutes.** Split it into two parts, each with its own opening line.
+3. **It's too big, not too long.** Export again at a lower bitrate. 8 to 10 Mbps is usually enough for 1080 by 1920.
+4. **It was blocked for a claim.** Trim it to under a minute, or replace the music.
 
-It also limits each Page to 30 reels published through the API in 24 hours.
+## How to do this in Profaily {#in-profaily}
 
-So Facebook is the one place where a scheduling tool is stricter than the app. If a two-minute video posts fine when you upload it by hand but fails from a scheduler, this is almost certainly why.
+Profaily checks your video against each platform you picked before you schedule it.
 
-I couldn't confirm Facebook's caption limit or a file size limit for reels on an official page. Facebook's help center wouldn't load for me, and the developer pages don't state either.
+1. Create a post and add your video.
+2. Turn on the channels you want.
+3. Open the schedule window. Each channel shows **Ready**, or tells you what to fix.
 
-## How to check a limit yourself {#check-yourself}
+![Profaily's Send for review window: the time set to tomorrow at 12:30pm in New York time, with TikTok, Instagram, YouTube and Facebook each marked Ready](/assets/blog/tiktok-reels-shorts-facebook-video-limits/ready-checks.jpg)
 
-These numbers will change. YouTube moved Shorts to three minutes in 2024, and Facebook said in 2025 that it would drop its reel limits. So here's how I'd check, rather than trust any list, this one included.
+If the frame rate is outside TikTok's range, you can convert the video for TikTok from the same screen. On Facebook, a video longer than 90 seconds goes to your Page as a regular video instead of a Reel.
 
-Start with the developer documentation. It's written for engineers who will be blamed if a post fails, so it tends to be precise. TikTok's pages and Meta's Reels guide show a "Last updated" date. Meta's Instagram pages don't.
+The screenshot shows a demo brand.
 
-Then read the platform's own help or creator page for what the app allows. If the two disagree, the developer page tells you what tools can do, and the help page tells you what you can do by hand.
-
-Finally, be wary of any number without a source. If a cheat sheet doesn't link to the platform, you can't tell whether it was true last month or two years ago.
-
-## Where Profaily fits {#profaily}
-
-We built Profaily to post one video to TikTok, Reels, Shorts and Facebook, so we had to write these limits into the product. Before anything goes out, Profaily checks your video against each platform you picked: its length, its file size, and its caption. If something doesn't fit, it tells you which platform and by how much, in plain words, before you publish. For TikTok it uses your own account's maximum length, and for YouTube it shows whether the video will be a Short or a regular video.
-
-That doesn't replace knowing the rules. But it does mean you find out about a problem when you can still fix it, not after the post has failed.
-
-## Frequently asked questions {#faq}
+## FAQ {#faq}
 
 ### What is the best video size for TikTok, Reels and Shorts?
 
-1080 by 1920 pixels, 9:16 vertical. All four platforms accept it, Instagram and Facebook recommend 9:16, and Facebook's developer docs name 1080 by 1920 as the recommended resolution.
-
-### How long can a YouTube Short be?
-
-Up to three minutes, as long as the video is square or vertical. For most channels, that has applied to videos uploaded since 15 October 2024. A Short over one minute with an active Content ID claim is blocked worldwide until the claim is resolved.
-
-### How long can an Instagram Reel be?
-
-Instagram says you can record and edit reels up to 20 minutes, and its developer docs accept up to 15 minutes through scheduling tools. But Instagram only recommends reels of three minutes or less to people who don't follow you.
+1080 by 1920 pixels, which is 9:16 vertical. All four platforms accept it, and Meta's developer pages recommend 9:16 for both Instagram and Facebook Reels.
 
 ### How long can a TikTok video be?
 
-It depends on the account. TikTok's developer docs say every creator can post three-minute videos and some can post five or ten minutes. TikTok doesn't publish one in-app limit on a page we could read, so check the length your own app offers.
+It depends on the account. TikTok's developer page says every creator can post 3-minute videos through a scheduling tool, and some can post 5 or 10 minutes. The app may offer your account a different length, so check it there.
 
-### What is the caption limit on TikTok and Instagram?
+### How long can an Instagram Reel be?
 
-Both allow 2,200, according to their developer docs. On TikTok an emoji can count as two. Instagram also allows at most 30 hashtags and 20 mentions in a caption.
+Up to 20 minutes in the Instagram app and up to 15 minutes through a scheduling tool. Reels longer than 3 minutes aren't recommended to new audiences, so stay under 3 minutes if you want to reach people who don't follow you.
+
+### How long can a YouTube Short be?
+
+Up to three minutes, as long as the video is square or vertical. That has applied to most channels since October 15, 2024. A Short over one minute with an active Content ID claim is blocked worldwide until the claim is resolved.
+
+### Can a Facebook Reel be longer than 90 seconds?
+
+Yes, when you post it in the Facebook app, which dropped its length limit in 2025. Reels posted through Meta's Reels API must be 3 to 90 seconds. Some scheduling tools post longer clips to your Page as a regular video instead.
+
+### What is the file size limit for Reels?
+
+300 MB when a scheduling tool posts to Instagram. A 90-second video at 10 Mbps is about 113 MB, so most short clips fit. A three-minute video fits if its bitrate stays at about 13 Mbps or less.
+
+## Related guides {#related}
+
+- [Post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
+- [How many posts you can schedule on each platform](/blog/how-many-posts-can-you-schedule)
+- [What to do when a scheduled post doesn't go out](/blog/scheduled-posts-not-posting)
+- [Schedule Instagram Reels from your computer](/blog/schedule-instagram-reels-from-desktop)
+- [How to schedule YouTube Shorts](/blog/how-to-schedule-youtube-shorts)
