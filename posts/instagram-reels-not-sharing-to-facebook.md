@@ -213,6 +213,7 @@ For a business Page, posting directly usually gives you more control. Facebook g
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [Scheduled posts not posting on Instagram or TikTok? How to fix it](/blog/scheduled-posts-not-posting)
 - [How to schedule Instagram Reels from desktop](/blog/schedule-instagram-reels-from-desktop)
 - [How to give a social media manager access without your password](/blog/give-social-media-manager-access-without-password)

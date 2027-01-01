@@ -200,6 +200,7 @@ Delete it from the wrong account right away, then tell both clients what happene
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to give a social media manager access without your password](/blog/give-social-media-manager-access-without-password)
 - [How to get client approval on videos before they post](/blog/how-to-get-client-approval-on-videos-before-they-post)
 - [How to build a consistent video posting schedule](/blog/consistent-video-posting-schedule)

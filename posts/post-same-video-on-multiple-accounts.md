@@ -211,6 +211,7 @@ Only if each location has its own audience and someone has time to post for it. 
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [How to manage social media for multiple clients](/blog/manage-social-media-for-multiple-clients)
 - [Can you bulk upload Reels? How to batch schedule Reels, Shorts and TikToks](/blog/bulk-upload-and-schedule-reels)

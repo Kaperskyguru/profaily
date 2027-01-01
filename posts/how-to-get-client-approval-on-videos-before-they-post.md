@@ -213,6 +213,7 @@ Have a fallback agreed in advance. HeyOrca suggests swapping in an evergreen pos
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post one video to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [How to keep a consistent video posting schedule](/blog/consistent-video-posting-schedule)
 - [TikTok, Reels, Shorts and Facebook video limits for 2026](/blog/tiktok-reels-shorts-facebook-video-limits)

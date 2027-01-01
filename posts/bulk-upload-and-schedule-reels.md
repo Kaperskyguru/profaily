@@ -216,6 +216,7 @@ Only if the tool can find the video for each row. A CSV holds text, not video, s
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [Reel planner: how to plan a month of Instagram Reels](/blog/reel-planner)
 - [Scheduled posts not posting on Instagram or TikTok? How to fix it](/blog/scheduled-posts-not-posting)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)

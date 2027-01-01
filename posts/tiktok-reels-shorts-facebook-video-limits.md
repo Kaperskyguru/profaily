@@ -159,6 +159,7 @@ Yes, when you post it in the Facebook app, which dropped its length limit in 202
 
 ## Related guides {#related}
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [Post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [How many posts you can schedule on each platform](/blog/how-many-posts-can-you-schedule)
 - [What to do when a scheduled post doesn't go out](/blog/scheduled-posts-not-posting)

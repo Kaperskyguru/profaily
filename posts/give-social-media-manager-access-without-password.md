@@ -247,6 +247,7 @@ Remove them on each platform separately, because there is no single switch for a
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to get client approval on videos before they post](/blog/how-to-get-client-approval-on-videos-before-they-post)
 - [How to keep a consistent video posting schedule](/blog/consistent-video-posting-schedule)
 - [Reel planner: how to plan a month of Instagram Reels](/blog/reel-planner)

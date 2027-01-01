@@ -213,6 +213,7 @@ You're most likely still posting as your personal profile, or your Page role doe
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [Instagram Reels not sharing to Facebook? How to fix it for your Page](/blog/instagram-reels-not-sharing-to-facebook)
 - [How to schedule Instagram Reels from desktop](/blog/schedule-instagram-reels-from-desktop)
 - [TikTok, Reels, Shorts and Facebook video limits](/blog/tiktok-reels-shorts-facebook-video-limits)

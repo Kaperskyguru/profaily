@@ -207,6 +207,7 @@ No. Connectors work in Claude on the web, the desktop app and the mobile apps. C
 
 ## Related guides {#related}
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [Post videos to TikTok, Reels and Shorts with Grok Build](/blog/publish-videos-with-grok-build)
 - [Is it safe to connect your social media accounts to a scheduler?](/blog/is-profaily-safe-to-connect-social-media-accounts)
