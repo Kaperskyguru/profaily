@@ -7,11 +7,20 @@ import { OgUrl } from "@/components/ui/OgUrl";
 import { platformEventPayload, platformEvents, platformFlow, platformGroups } from "@/content/api/platform";
 import { groups, type Endpoint } from "@/content/api/reference";
 import { developersPage as c } from "@/content/developers";
+import { API_ROOTS } from "@/content/gone";
 import { API_BASE, OPENAPI_URL, describeOperation, exampleResponse, platformExample } from "@/lib/api-docs";
 import { links } from "@/lib/links";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(c.meta);
+
+// Google requests the paths printed below as pages of this site (content/gone.js).
+for (const { endpoints } of [...groups, ...platformGroups]) {
+  for (const { key } of endpoints) {
+    const root = key.split("/")[1];
+    if (!API_ROOTS.includes(root)) throw new Error(`Add "${root}" to API_ROOTS in content/gone.js: ${key} would be a 404 in Search Console.`);
+  }
+}
 
 const anchor = (key: string) => key.replace(/[{}]/g, "").replace(/[^a-z0-9]+/g, "-");
 
