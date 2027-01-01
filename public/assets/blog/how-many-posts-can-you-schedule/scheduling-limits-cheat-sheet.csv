@@ -1,0 +1,11 @@
+platform,route,how far ahead,daily cap,source,source date,what your own date picker shows,notes
+HOW TO USE,,"One row per platform and route. Open the scheduler on your own account and write the furthest date it allows in column G. Plan two weeks at a time, one or two videos a day per account.",,,,,
+Instagram,Instagram app,About 30 days (75 days at launch in 2022),25 scheduled posts a day,post-bridge citing Instagram Help; Search Engine Journal (launch),"Oct 15, 2026; Nov 8, 2022",,Meta's help center has a page on scheduling further ahead with Meta One
+Instagram,Meta Business Suite,29 to 75 days (sources disagree),Same account limits as the app,post-bridge; OneUp; TimeToPost,"Oct 2026; Nov 2026; Aug 2026",,Check the date picker
+Instagram,Scheduling tool (API),Set by the tool,50 published posts per account in a rolling 24 hours,Meta for Developers: IG User Content Publishing Limit,"read Dec 31, 2026",,Shared by every tool posting to the account
+Facebook Page,Meta Business Suite,29 to 30 days in most reports; 75 in some,Not published,post-bridge citing Facebook Help; OneUp; TimeToPost,"Oct 2026; Nov 2026; Aug 2026",,Meta Help describes up to a year ahead with a Meta One plan
+Facebook Page,Scheduling tool (API),10 minutes to 30 days for Page posts (if the tool schedules on Facebook's side),Reels: 30 per Page in 24 hours,Meta for Developers: Pages API Posts; Reels Publishing API,"read Dec 29-31, 2026",,
+TikTok,TikTok Studio (desktop or Studio app),10 days (TikTok launch post) or 30 days (Buffer),Not published,TikTok for Business; Buffer,"undated; Nov 17, 2026",,Scheduled videos couldn't be edited at launch
+TikTok,Scheduling tool (API),Set by the tool,Around 15 posts per account per day,TikTok for Developers: Content Sharing Guidelines,"updated Aug 4, 2026",,Shared by every app using TikTok's posting API
+YouTube,YouTube Studio or YouTube app,Not published,Daily upload limit per channel (number not published),YouTube Help: Feature access for YouTube creators,"read Dec 31, 2026",,Uploads from every device and tool count together
+YouTube,Scheduling tool (API),Set by the tool,Counts toward the same channel upload limit,YouTube Help,"read Dec 31, 2026",,
