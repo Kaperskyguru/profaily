@@ -263,6 +263,7 @@ Four weeks is a fair minimum, with three time slots and the same kind of video i
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to build a consistent video posting schedule](/blog/consistent-video-posting-schedule)
 - [Do scheduled posts get fewer views? How to test it yourself](/blog/do-scheduled-posts-get-less-views)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)

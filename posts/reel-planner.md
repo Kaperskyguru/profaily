@@ -177,6 +177,7 @@ Yes. One vertical video file works on Instagram Reels, TikTok and YouTube Shorts
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to keep a consistent video posting schedule](/blog/consistent-video-posting-schedule)
 - [How to get client approval on videos before they post](/blog/how-to-get-client-approval-on-videos-before-they-post)
 - [How to post one video to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)

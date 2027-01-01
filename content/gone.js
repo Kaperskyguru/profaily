@@ -15,7 +15,6 @@ const MOVED = {
   "/tools/:path*": "/features",
   "/blog/one-video-four-platforms": "/blog/post-to-tiktok-reels-shorts-at-the-same-time",
   "/blog/short-form-video-approval-workflow": "/blog/how-to-get-client-approval-on-videos-before-they-post",
-  "/blog/short-form-video-publishing-workflow": "/blog/consistent-video-posting-schedule",
   "/blog/short-form-video-measurement": "/feature-content-intelligence",
   "/blog/turn-video-comments-into-leads": "/feature-conversation-automation",
 };

@@ -191,6 +191,7 @@ YouTube Studio lets you upload up to 15 videos at a time, but you still set each
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post one video to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [TikTok, Reels, Shorts and Facebook video limits](/blog/tiktok-reels-shorts-facebook-video-limits)
 - [How to build a consistent video posting schedule](/blog/consistent-video-posting-schedule)

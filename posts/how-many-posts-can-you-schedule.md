@@ -195,6 +195,7 @@ Reels count toward the same limits as other posts: 25 a day in the Instagram app
 
 ## Related guides {#related}
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [TikTok, Reels, Shorts and Facebook video limits](/blog/tiktok-reels-shorts-facebook-video-limits)
 - [Can you bulk upload Reels? How to batch schedule Reels, Shorts and TikToks](/blog/bulk-upload-and-schedule-reels)
 - [Scheduled posts not posting on Instagram or TikTok? How to fix it](/blog/scheduled-posts-not-posting)

@@ -199,6 +199,7 @@ Schedule when it lets you post on time every day, and post live when a video nee
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [Scheduled posts not posting on Instagram or TikTok? How to fix it](/blog/scheduled-posts-not-posting)
 - [How to post one video to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [TikTok, Reels, Shorts and Facebook video limits](/blog/tiktok-reels-shorts-facebook-video-limits)

@@ -229,6 +229,7 @@ No. Buffer and Metricool both report that trial Reels can't include collaborator
 
 ## Related guides
 
+- [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to schedule Instagram Reels from desktop](/blog/schedule-instagram-reels-from-desktop)
 - [Do scheduled posts get fewer views? How to test it yourself](/blog/do-scheduled-posts-get-less-views)
 - [Scheduled posts not posting on Instagram or TikTok? How to fix it](/blog/scheduled-posts-not-posting)
