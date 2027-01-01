@@ -1,0 +1,9 @@
+step,prompt,what_to_check
+1. Check the connection,"What channels can you post to, and which brand or account is each one?",Every account is the right one before you post anything
+2. Bring in the video,"Add this video to my library: [link]. Tell me when it's ready.",The file name and length it reports
+3. Draft don't schedule,"Draft this video for TikTok, Instagram Reels, YouTube Shorts and our Facebook Page with this caption: [caption]. Don't schedule it.",Each platform's caption and title
+4. Preview the time,"Show me when this would go out in Eastern time and whether every platform accepts it. Don't confirm yet.",The time zone and that every platform accepted it
+5. Confirm,"Yes, schedule it as previewed.","The reply says scheduled, not published"
+6. Weekly check,"What went out this week, and did anything fail or go out late?",Any failed platform in the tool
+Platform details to include,"TikTok: privacy (Everyone, Friends or Only me) and comments, Duet, Stitch on or off. YouTube: title, made for kids yes or no, privacy. Instagram: Reel, caption, collaborators. Facebook: which Page.",Nothing left for the tool to guess
+First post check,Open each app after the first video goes out,TikTok shows the video as public (not Only me)
