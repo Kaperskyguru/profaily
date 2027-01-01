@@ -154,3 +154,9 @@ Every cell, step, the lede, verdict and price entry re-read against Publer's own
 
 ## Slack (checked December 26, 2026)
 - No Slack integration of its own; the Zapier guide suggests Slack messages when posts publish. Failed-post alerts by email and in-app. (publer.com/blog/publer-zapier-automation-guide, modified 2026-07-21)
+
+## Partial re-check (January 1, 2027)
+Not a full re-check: this run read only Publer's year-in-review post (publer.com/blog/en/year-in-review-2026/, December 29, 2026) and /roadmap (stored Dec 31). Help articles and /plans were not re-read, so `checked` stays at December 22, 2026.
+- New since Dec 22: mixed-media carousels, "combine photos and videos in one post, in any order" on Instagram, Threads and X (blog, Dec 21, 2026). images cell ("Carousels, or one post per file") still true.
+- Roadmap Q4 completed: mix videos and images, Reels with a trending sound, label AI content, app reminders for all post types. No price or plan change mentioned.
+- Nothing found for pre-post checks, compression or conversion, caption variables, images-to-video, Slack or retry changes. No cell change.

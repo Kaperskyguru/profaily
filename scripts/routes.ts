@@ -17,6 +17,7 @@ export const ROUTES: { route: string; file: string }[] = [
   ["/compare/planable-alternative", "compare/planable-alternative/index.html"],
   ["/compare/sendible-alternative", "compare/sendible-alternative/index.html"],
   ["/compare/contentstudio-alternative", "compare/contentstudio-alternative/index.html"],
+  ["/compare/sprout-social-alternative", "compare/sprout-social-alternative/index.html"],
   ["/compare/plann-alternative", "compare/plann-alternative/index.html"],
   ["/compare/planoly-alternative", "compare/planoly-alternative/index.html"],
   ["/compare/publer-alternative", "compare/publer-alternative/index.html"],

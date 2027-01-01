@@ -65,3 +65,8 @@ Help-center dates DD/MM/YYYY. Every cell, step, the lede, verdict and price entr
 
 ## Slack (checked December 26, 2026)
 - No Slack integration shown on repurpose.io or its help center (searched "Repurpose.io Slack", "site:repurpose.io slack"). Zapier hits for "Repurpose LOL" are a different product. Not shown, not proof.
+
+## Partial re-check (January 1, 2027)
+Not a full re-check: this run read only the release notes (updated 30/12/2026). The pricing page and help articles could not be opened, so `checked` stays at December 22, 2026.
+- Dec 23, 2026: smarter AI captions, more TikTok history in Analytics, RioLink changes. Dec 30, 2026: the New Workflow Builder becomes the default ("your existing workflows keep working as they are"; old builder until January 31st, 2027), AI content label and paid partnership label for Instagram, cleaner queues.
+- The notes don't say one workflow now publishes to several platforms, so workflow step 2 stands. No device upload, drafts, team members, approvals, Slack, MCP, caption variables or pre-post checks. No cell change. No price change noted.
