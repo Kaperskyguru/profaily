@@ -126,6 +126,10 @@ export const rivalPricing: Record<string, RivalPricing> = {
     solo: { name: "Core", usd: 35, basis: "per workspace, unlimited users", brands: "1 workspace", channels: "6 profiles", people: "Unlimited", posts: "Unlimited, up to 100 a day" },
     team: { name: "Plus", usd: 99, basis: "per workspace, unlimited users", brands: "3 workspaces", channels: "18 profiles", people: "Unlimited", posts: "Unlimited, up to 200 a day", approvals: "Send for approval; required per user from Premium", trial: "14 days" },
   },
+  "contentstudio-alternative": {
+    solo: { name: "Standard", usd: 29, brands: "1 workspace", channels: "5 social accounts", people: "Just you", posts: "Unlimited" },
+    team: { name: "Advanced", usd: 69, basis: "extra users and accounts cost more", brands: "2 workspaces", channels: "10 social accounts", people: "2", posts: "Unlimited", approvals: "Approval workflow; client approvals on Agency", trial: "7 days" },
+  },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
     team: { name: "Growth", usd: 49, basis: "extra seats cost more", brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Paid per extra seat", posts: "100 a month", approvals: "Yes, with a paid team seat", trial: "Free plan instead" },

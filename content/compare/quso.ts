@@ -2,7 +2,7 @@ import type { ChecklistComparison } from "./types";
 
 /**
  * Profaily vs quso.ai (formerly vidyo.ai), checklist layout. quso.ai cells come from quso.ai's own help center,
- * product pages and pricing page (research notes in research/compare/quso.md, checked 17 Dec 2026).
+ * product pages and pricing page (research notes in research/compare/quso.md, checked 17 Dec 2026, re-checked 31 Dec 2026).
  * A feature its docs don't show is left out and renders as a cross.
  */
 export const quso: ChecklistComparison = {
@@ -14,7 +14,7 @@ export const quso: ChecklistComparison = {
     description:
       "Profaily vs quso.ai for short-form video teams: every feature side by side, from scheduling and captions to pre-post checks, retries, approvals and AI apps.",
   },
-  checked: "December 17, 2026",
+  checked: "December 31, 2026",
   hero: {
     lede:
       "quso.ai cuts long videos into short clips with AI and captions them. It can schedule those clips, or your own videos, to a long list of networks. Profaily is the video-first scheduler, built around getting a finished video out. Upload it once for TikTok, Reels and Shorts, and see what each platform needs fixed before you schedule.",
@@ -27,7 +27,7 @@ export const quso: ChecklistComparison = {
     them: [
       "On the Essential or Growth plan, open the Planner and create a new post.",
       "Add your own video, or a clip you made in quso.ai.",
-      "Choose your TikTok, Instagram and YouTube accounts, then write a caption for each and a title for YouTube. You get a warning if a caption is too long.",
+      "Choose your TikTok, Instagram and YouTube accounts, then write a caption for each and a title for YouTube. quso.ai checks each network's limits before you post.",
       "Pick the date and time, and schedule it.",
       "Follow it on the weekly calendar. You can change the caption, video or time until it goes out.",
     ],
@@ -44,19 +44,19 @@ export const quso: ChecklistComparison = {
     scheduling: { mark: "yes", text: "Pick a date and time, on Essential and Growth" },
     queue: { mark: "partial", text: "Auto-fill makes posts for a week's empty slots" },
     drafts: { mark: "partial", text: "Save a video edit as a draft, on paid plans" },
-    import: { mark: "partial", text: "Videos from Google Drive or Box; bulk upload on a custom plan" },
-    // TikTok: helpdesk.quso.ai/help/subscription-plans (checked 2026-12-17)
+    import: { mark: "partial", text: "From Drive, Box or a Dropbox link; bulk on a custom plan" },
+    // TikTok: quso.ai/help/subscription-plans and quso.ai/help/general-faq (checked 2026-12-31)
     tiktok: { mark: "yes", text: "Straight to TikTok; your own videos from Essential up" },
-    // Instagram: helpdesk.quso.ai/help/connect-instagram-account (checked 2026-12-17)
+    // Instagram: quso.ai/help/connect-instagram-account (checked 2026-12-31)
     instagram: { mark: "yes", text: "Reels, from Business and Creator accounts" },
-    // YouTube: quso.ai/tools/youtube-post-scheduler (checked 2026-12-17)
+    // YouTube: quso.ai/help/publish-external-content (checked 2026-12-31)
     youtube: { mark: "yes", text: "Videos and Shorts" },
-    // Facebook: helpdesk.quso.ai/help/add-social-media-accounts (checked 2026-12-17)
+    // Facebook: quso.ai/help/publish-to-socials-troubleshooting/facebook-instagram-troubleshooting (checked 2026-12-31)
     facebook: { mark: "yes", text: "To a Facebook Page" },
     captions: { mark: "yes", text: "Write a caption for each account" },
     ytTitle: { mark: "yes", text: "A YouTube title for each post" },
-    images: { mark: "yes", text: "Instagram carousels and TikTok photo posts" },
-    ready: { mark: "partial", text: "Checks caption limits per network before you post" },
+    images: { mark: "yes", text: "Instagram carousels of up to 10 images" },
+    ready: { mark: "partial", text: "Checks each network's limits before you post" },
     status: { mark: "partial", text: "Calendar shows scheduled, published and failed posts" },
     team: { mark: "yes", text: "Extra members as a paid add-on" },
     roles: { mark: "yes", text: "Owner and Member" },
