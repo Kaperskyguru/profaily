@@ -1,7 +1,7 @@
 ---
 category: "Publishing"
 title: "Instagram Reels Not Sharing to Facebook? How to Fix It for Your Page"
-seoTitle: "Reel Shared to Instagram but Not to Facebook? How to Fix It ({year})"
+seoTitle: "Instagram Reels Not Sharing to Facebook? How to Fix It ({year})"
 description: "Your Reel was shared to Instagram but could not be shared to Facebook? Check the sound, the sharing setting and the Page link, or post it directly."
 datePublished: "2026-12-27"
 author: "Solomon Eseme"
