@@ -160,3 +160,10 @@ Not a full re-check: this run read only Publer's year-in-review post (publer.com
 - New since Dec 22: mixed-media carousels, "combine photos and videos in one post, in any order" on Instagram, Threads and X (blog, Dec 21, 2026). images cell ("Carousels, or one post per file") still true.
 - Roadmap Q4 completed: mix videos and images, Reels with a trending sound, label AI content, app reminders for all post types. No price or plan change mentioned.
 - Nothing found for pre-post checks, compression or conversion, caption variables, images-to-video, Slack or retry changes. No cell change.
+
+## Partial re-check (January 2, 2027)
+Not a full re-check: Instagram Reels, YouTube Shorts, Facebook Reels, scheduling methods and AutoSchedule, drafts and labels, carousels and bulk upload, TikTok direct posting and AI Assist help articles were not re-read, one was blocked (158fclv), and /plans still renders no amounts. `checked` stays at December 22, 2026. No cell or price changed.
+- Re-confirmed: calendar, import, tiktok, youtube, facebook, captions, ytTitle, variables, ready, fix, status, email, retry, team, roles, approvals, brandAccess, mcp, campaigns; steps 3 and 5; lede and verdict.
+- Conflict for Solomon: the plan comparison article (1sge3f7, updated 29/12/2026) now lists "Use roles and permissions and post approval workflows" under Professional; the pricing article (15h4yqh, no date) and /plans still put approval workflows under Business. If Professional has approvals, the team column would move to Professional ($12 for 3 accounts, 7-day trial), a price change over 20%, so it waits for Solomon. No value changed.
+- Year in Review (Dec 29, 2026): Instagram Reels scheduled in Publer can use trending audio since Dec 8, 2026. The Do NOT say line about trending audio is out of date; Dec 8 post not opened.
+- Crosses stand: ytImages (post-types article, updated 28/12/2026: YouTube takes no standalone photos or carousels), slack (Zapier only).
