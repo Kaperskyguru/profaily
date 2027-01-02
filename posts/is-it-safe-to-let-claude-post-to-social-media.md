@@ -92,7 +92,7 @@ Anthropic says you're responsible for what Claude does in your browser, includin
 
 ## Why is a connector safer? {#connector}
 
-Claude works through a posting tool instead of your signed-in browser. You connect TikTok, Instagram or YouTube to the tool once, then connect the tool to Claude.
+Claude works through a posting tool instead of your signed-in browser. You connect TikTok, Instagram or YouTube to the tool once, then connect the tool to Claude. For the steps on one platform, see [how to connect Claude to Instagram](/blog/can-claude-post-to-instagram).
 
 X allows automated posts through its API as long as they aren't spammy or duplicates, and TikTok, Meta and YouTube have publishing APIs too. Claude can only use the actions the tool offers, so it can't read your messages if the tool has no way to read them. You can disconnect the tool without changing a password.
 
