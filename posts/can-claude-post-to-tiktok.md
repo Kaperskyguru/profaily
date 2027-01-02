@@ -159,5 +159,8 @@ It depends on the tool. Profaily connects any TikTok account, personal or busine
 
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media?](/blog/can-claude-post-to-social-media)
+- [Can Claude post to Instagram?](/blog/can-claude-post-to-instagram)
+- [Can Claude post to Facebook?](/blog/can-claude-post-to-facebook)
+- [Can Claude upload videos to YouTube?](/blog/can-claude-upload-to-youtube)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [Video limits for TikTok, Reels, Shorts and Facebook](/blog/tiktok-reels-shorts-facebook-video-limits)

@@ -207,6 +207,10 @@ No. Connectors work in Claude on the web, the desktop app and the mobile apps. C
 
 ## Related guides {#related}
 
+- [Can Claude post to Instagram?](/blog/can-claude-post-to-instagram)
+- [Can Claude post to TikTok?](/blog/can-claude-post-to-tiktok)
+- [Can Claude post to Facebook?](/blog/can-claude-post-to-facebook)
+- [Can Claude upload videos to YouTube?](/blog/can-claude-upload-to-youtube)
 - [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [Post videos to TikTok, Reels and Shorts with Grok Build](/blog/publish-videos-with-grok-build)

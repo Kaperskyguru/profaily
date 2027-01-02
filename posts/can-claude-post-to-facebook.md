@@ -161,6 +161,9 @@ It's safer if you sign in on Facebook's own page and share only the Pages you ne
 
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media?](/blog/can-claude-post-to-social-media)
+- [Can Claude post to Instagram?](/blog/can-claude-post-to-instagram)
+- [Can Claude post to TikTok?](/blog/can-claude-post-to-tiktok)
+- [Can Claude upload videos to YouTube?](/blog/can-claude-upload-to-youtube)
 - [How to post Reels on a Facebook Page](/blog/post-reels-on-facebook-page)
 - [Instagram Reels not sharing to Facebook? How to fix it](/blog/instagram-reels-not-sharing-to-facebook)
 - [How to share Shorts and TikToks to Facebook Reels](/blog/share-youtube-shorts-and-tiktoks-to-facebook-reels)

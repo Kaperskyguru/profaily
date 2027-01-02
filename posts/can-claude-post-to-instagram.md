@@ -178,6 +178,9 @@ Claude lets you add connectors on every plan, including Free. The posting tool h
 
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media? TikTok, YouTube and Facebook too](/blog/can-claude-post-to-social-media)
+- [Can Claude post to TikTok?](/blog/can-claude-post-to-tiktok)
+- [Can Claude post to Facebook?](/blog/can-claude-post-to-facebook)
+- [Can Claude upload videos to YouTube?](/blog/can-claude-upload-to-youtube)
 - [How to schedule Instagram Reels from desktop](/blog/schedule-instagram-reels-from-desktop)
 - [How to schedule Instagram trial Reels](/blog/schedule-instagram-trial-reels)
 - [Instagram Reels not sharing to Facebook? How to fix it](/blog/instagram-reels-not-sharing-to-facebook)

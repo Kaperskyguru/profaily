@@ -148,5 +148,8 @@ Claude can write the script, title, description and chapter list. You'll need a 
 
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media?](/blog/can-claude-post-to-social-media)
+- [Can Claude post to Instagram?](/blog/can-claude-post-to-instagram)
+- [Can Claude post to TikTok?](/blog/can-claude-post-to-tiktok)
+- [Can Claude post to Facebook?](/blog/can-claude-post-to-facebook)
 - [How to schedule YouTube Shorts](/blog/how-to-schedule-youtube-shorts)
 - [How to post images to YouTube](/blog/how-to-post-images-to-youtube)
