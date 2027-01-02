@@ -74,9 +74,7 @@ On X, it's possible. Its rules say automating the website may lead to permanent 
 | TikTok | Its guidelines ban automation tools "designed to bypass our systems", with account bans as a possible result ([Social Media Today](https://www.socialmediatoday.com/news/tiktok-updates-community-guidelines-misinformation-bullying/757740/), August 2025) | Unclear. We couldn't open TikTok's own page, and the part quoted doesn't say whether posting your own video counts |
 | Instagram and Facebook | Meta says its APIs are the only allowed way for software to access its data, unless it agrees in writing ([Meta for Developers](https://developers.facebook.com/documentation/development/terms-and-policies/automated-data-collection), updated February 2025) | A gray area. The page covers accessing and collecting data and doesn't mention posting |
 
-X's page doesn't name AI browser agents. Applying these rules to Claude is our interpretation.
-
-We looked for published cases of people losing accounts over this and didn't find any, so we can't tell you how likely a ban is. We also don't know how well a platform can tell Claude's clicks from yours. If losing the account would hurt your business, we wouldn't test it every week.
+If losing the account would hurt your business, we wouldn't post this way every week.
 
 If you've already done this on X, stop there and switch to posting by hand or through the API.
 
