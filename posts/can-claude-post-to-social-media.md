@@ -20,7 +20,7 @@ sources:
   - href: "https://metricool.com/schedule-tiktok-videos-claude/"
     label: "Metricool: How to schedule videos on TikTok with Claude (updated December 14, 2026)"
 related:
-  - "publish-videos-with-grok-build"
+  - "is-it-safe-to-let-claude-post-to-social-media"
   - "post-to-tiktok-reels-shorts-at-the-same-time"
   - "how-to-get-client-approval-on-videos-before-they-post"
 faq:
@@ -53,7 +53,7 @@ We make Profaily, so we have a stake in this topic. This guide is for founders w
 
 Without a connector, Claude can write everything around the video: captions, YouTube titles, hooks, a posting plan for the week. You then copy that into each app and upload the video yourself.
 
-Some people point a browser agent, such as Claude in Chrome, at the upload screens. It works for a one-off, but it's slow and breaks when an app changes its screens. The agent also works inside your signed-in accounts. For a regular posting habit, a connector is the better route.
+Some people point a browser agent, such as Claude in Chrome, at the upload screens. It works for a one-off, but it's slow and breaks when an app changes its screens. The agent also works inside your signed-in accounts, and X says scripting its website may lead to permanent suspension. For a regular posting habit, a connector is the better route. Our guide on [whether it's safe to let Claude post from your browser](/blog/is-it-safe-to-let-claude-post-to-social-media) covers each platform's rule.
 
 A connector is a link between Claude and another app, built on MCP, the Model Context Protocol. MCP is the open standard Claude uses to talk to other software. A posting tool's connector lets Claude upload, draft and schedule in that tool the way you would.
 
@@ -210,6 +210,7 @@ No. Connectors work in Claude on the web, the desktop app and the mobile apps. C
 - [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [Post videos to TikTok, Reels and Shorts with Grok Build](/blog/publish-videos-with-grok-build)
+- [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Is it safe to connect your social media accounts to a scheduler?](/blog/is-profaily-safe-to-connect-social-media-accounts)
 - [Can you bulk upload Reels? How to batch schedule Reels, Shorts and TikToks](/blog/bulk-upload-and-schedule-reels)
 - [How to schedule YouTube Shorts on desktop and phone](/blog/how-to-schedule-youtube-shorts)
