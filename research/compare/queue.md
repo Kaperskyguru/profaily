@@ -28,7 +28,7 @@ Status: `queued`, `pr-open #N`, `live`, `skipped: reason`.
 | Sendible | sendible-alternative | live | December 30, 2026 |
 | ContentStudio | contentstudio-alternative | live | December 31, 2026 |
 | Sprout Social | sprout-social-alternative | pr-open #133 | January 1, 2027 |
-| Agorapulse | agorapulse-alternative | pr-open (this PR) | January 2, 2027 |
+| Agorapulse | agorapulse-alternative | pr-open #137 | January 2, 2027 |
 
 ## Focus (Solomon, 10 Dec 2026)
 
@@ -63,7 +63,7 @@ YouTube and sells approvals before research.
 2. Sendible: live (merged Dec 30, 2026, PR #125). Facts: `sendible.md`. Priced per workspace (6 profiles each) with unlimited users on every plan; Core is the solo column, Plus the team column (a post sent for approval waits until approved; required approval per user starts on Premium). Bills in USD, GBP or EUR; US visitors see USD.
 3. ContentStudio: live (merged Dec 31, 2026, PR #130). Facts: `contentstudio.md`. Priced per plan in USD only (Paddle); Standard is the solo column (1 user), Advanced the team column (first plan with approvals, 2 users). Table uses regular monthly prices; a New Year promo to Jan 4, 2027 only lowers yearly prices.
 4. Sprout Social: pr-open #133 (Jan 1, 2027, needs-solomon). Facts: `sprout-social.md`. Priced per seat in USD. Essentials is the solo column (monthly billing, no approvals); Professional the team column (first plan with Message Approval Workflows), billed yearly because no monthly price is published.
-5. Agorapulse: pr-open (Jan 2, 2027, stacked on #133). Facts: `agorapulse.md`. Priced per user in USD only. Standard is the solo column (no approvals), Professional the team column (first plan with one-step approvals); both monthly billing. Queues, CSV import, labels and custom fields are Advanced only, so those cells are partial.
+5. Agorapulse: pr-open #137 (Jan 2, 2027, needs-solomon, stacked on #133). Facts: `agorapulse.md`. Priced per user in USD only. Standard is the solo column (no approvals), Professional the team column (first plan with one-step approvals); both monthly billing. Queues, CSV import, labels and custom fields are Advanced only, so those cells are partial.
 
 ## Skipped (Solomon, 10 Dec 2026: not direct competitors)
 
