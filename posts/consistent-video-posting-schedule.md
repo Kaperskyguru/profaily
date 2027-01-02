@@ -223,7 +223,7 @@ Install Profaily on your phone and turn on notifications, and you'll hear about 
 
 For a gap in the calendar, open a video you've already published and use Smart Repost. You pick in one, two or three months, and it makes a copy of the video for that channel in the composer, the screen where you write and schedule a post.
 
-You can also plan from Claude or ChatGPT. Connect your AI assistant and ask it to schedule videos for you. Before it schedules or publishes anything, it shows you a preview and waits for your yes. See [how to connect Claude](/help/connect-claude).
+You can also plan from Claude or ChatGPT. Connect your AI assistant and ask it to schedule videos for you. Before it schedules or publishes anything, it shows you a preview and waits for your yes. See [how to connect Claude](/help/connect-claude) and [whether it's safe to let Claude post](/blog/is-it-safe-to-let-claude-post-to-social-media).
 
 > Working with a team or clients? The Business plan adds team roles, up to three brands and approvals. An editor sends a video for review, and an approver approves it. [How approvals work](/help/approve-videos-before-they-post).
 

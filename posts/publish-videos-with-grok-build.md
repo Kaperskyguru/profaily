@@ -69,7 +69,7 @@ Claude and ChatGPT can do this with a connector. Grok Build can too, and it uses
 
 ## Is it safe to let an AI agent post to your accounts? {#safe}
 
-It depends on the connection. With Profaily, you sign in on Profaily's own page, so the AI app never sees your platform passwords. It can only do what your role allows, every schedule runs as a preview before the confirmed call, and you can disconnect it any time in Profaily under Settings, then AI & Integrations. I've written the longer answer in [is Profaily safe to connect to your social media accounts](/blog/is-profaily-safe-to-connect-social-media-accounts).
+It depends on the connection. With Profaily, you sign in on Profaily's own page, so the AI app never sees your platform passwords. It can only do what your role allows, every schedule runs as a preview before the confirmed call, and you can disconnect it any time in Profaily under Settings, then AI & Integrations. I've written the longer answer in [is Profaily safe to connect to your social media accounts](/blog/is-profaily-safe-to-connect-social-media-accounts). Letting an AI app click through the websites for you is a different matter, and our guide to [posting through a browser or a connector](/blog/is-it-safe-to-let-claude-post-to-social-media) covers it.
 
 ## What do you need first? {#what-you-need}
 

@@ -15,8 +15,8 @@ sources:
     label: "YouTube: Terms of Service (dated December 15, 2023)"
   - href: "https://developers.facebook.com/documentation/development/terms-and-policies/automated-data-collection"
     label: "Meta for Developers: Automated Data Collection (updated February 3, 2025)"
-  - href: "https://www.socialmediatoday.com/news/tiktok-updates-community-guidelines-misinformation-bullying/757740/"
-    label: "Social Media Today: TikTok updates its Community Guidelines (August 2025)"
+  - href: "https://ag.ny.gov/sites/default/files/social-media-policy-report/2026-q1q2-tiktok-inc-policy-1.pdf"
+    label: "TikTok: US terms and Community Guidelines, as filed with the New York Attorney General (2026)"
   - href: "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely"
     label: "Claude Help Center: Use Claude in Chrome safely (read January 2, 2027)"
 related:
@@ -71,7 +71,7 @@ On X, it's possible. Its rules say automating the website may lead to permanent 
 |---|---|---|
 | X | Don't use "non-API-based forms of automation, such as scripting the X website". Doing so "may result in the permanent suspension of your account" ([automation rules](https://help.x.com/en/rules-and-policies/x-automation), updated April 2026) | The clearest of these rules. Post by hand, or through a tool that uses X's API |
 | YouTube | No access "using any automated means" without written permission, except search engines that follow its robots.txt file ([terms](https://www.youtube.com/static?gl=US&template=terms), dated December 15, 2023) | In our reading, broad enough to cover a browser agent |
-| TikTok | Its guidelines ban automation tools "designed to bypass our systems", with account bans as a possible result ([Social Media Today](https://www.socialmediatoday.com/news/tiktok-updates-community-guidelines-misinformation-bullying/757740/), August 2025) | Unclear. We couldn't open TikTok's own page, and the part quoted doesn't say whether posting your own video counts |
+| TikTok | Its guidelines ban automation tools "designed to bypass our systems", and name running many accounts and sending repetitive content ([TikTok's guidelines](https://ag.ny.gov/sites/default/files/social-media-policy-report/2026-q1q2-tiktok-inc-policy-1.pdf), in effect since September 24, 2026) | Unclear. They don't say whether an AI posting your own video through the website counts |
 | Instagram and Facebook | Meta says its APIs are the only allowed way for software to access its data, unless it agrees in writing ([Meta for Developers](https://developers.facebook.com/documentation/development/terms-and-policies/automated-data-collection), updated February 2025) | A gray area. The page covers accessing and collecting data and doesn't mention posting |
 
 If losing the account would hurt your business, we wouldn't post this way every week.
@@ -92,7 +92,9 @@ Anthropic says you're responsible for what Claude does in your browser, includin
 
 ## Why is a connector safer? {#connector}
 
-Claude works through a posting tool instead of your signed-in browser. You connect TikTok, Instagram or YouTube to the tool once, then connect the tool to Claude.
+Claude works through a posting tool instead of your signed-in browser. You connect TikTok, Instagram or YouTube to the tool once, then connect the tool to Claude. Each platform has its own risks, so we wrote a safety guide for [TikTok](/blog/is-it-safe-to-let-claude-post-to-tiktok), [Instagram](/blog/is-it-safe-to-let-claude-post-to-instagram), [Facebook](/blog/is-it-safe-to-let-claude-post-to-facebook) and [YouTube](/blog/is-it-safe-to-let-claude-post-to-youtube).
+
+For setup, follow the steps for [Instagram](/blog/can-claude-post-to-instagram), [TikTok](/blog/can-claude-post-to-tiktok), [Facebook](/blog/can-claude-post-to-facebook) and [YouTube](/blog/can-claude-upload-to-youtube).
 
 X allows automated posts through its API as long as they aren't spammy or duplicates, and TikTok, Meta and YouTube have publishing APIs too. Claude can only use the actions the tool offers, so it can't read your messages if the tool has no way to read them. You can disconnect the tool without changing a password.
 
@@ -180,7 +182,9 @@ It doesn't need to. With a connector, you sign in on the platform's own page, no
 ## Related guides
 
 - [Can Claude post to social media? How to post videos from Claude](/blog/can-claude-post-to-social-media)
+- [Post videos to TikTok, Reels and Shorts with Grok Build](/blog/publish-videos-with-grok-build)
 - [Is it safe to connect your social media accounts to Profaily?](/blog/is-profaily-safe-to-connect-social-media-accounts)
+- [How to get client approval on videos before they post](/blog/how-to-get-client-approval-on-videos-before-they-post)
 - [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [How to give a social media manager access without your password](/blog/give-social-media-manager-access-without-password)

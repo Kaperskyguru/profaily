@@ -122,7 +122,7 @@ A passed review doesn't mean a platform vouches for everything an app does. It m
 
 Profaily also posts only through each platform's official route: TikTok's Content Posting API, Instagram's content publishing API and the YouTube Data API.
 
-These are the routes the platforms built for scheduling tools. Accounts usually get into trouble with tools that bypass them, for example by logging in as you or automating the app.
+These are the routes the platforms built for scheduling tools. Accounts usually get into trouble with tools that bypass them, for example by logging in as you or automating the app. That includes [letting an AI assistant post from your browser](/blog/is-it-safe-to-let-claude-post-to-social-media), which X's rules warn against.
 
 ## How does Profaily store access to your accounts? {#keys}
 

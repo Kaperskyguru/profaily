@@ -86,4 +86,4 @@ You'll find the same steps in Profaily under **Settings → AI & Integrations �
 
 In Profaily, open **Settings → AI & Integrations**. Under **Connected**, click **Disconnect** next to Claude. It loses access straight away. You can also remove the connector in Claude's Plugins page.
 
-To see what you can ask once it's connected, read [Profaily for ChatGPT and Claude](/mcp).
+To see what you can ask once it's connected, read [Profaily for ChatGPT and Claude](/mcp). To compare this with letting Claude post from your browser, read [is it safe to let Claude post to social media](/blog/is-it-safe-to-let-claude-post-to-social-media).

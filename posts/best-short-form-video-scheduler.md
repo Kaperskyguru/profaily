@@ -136,7 +136,7 @@ Every platform is checked and marked Ready, or told what to fix, before you sche
 
 A week of videos can come in at once from Google Drive, Dropbox, OneDrive or a CSV file. On the Business plan, an Editor's video waits for a Producer or Admin to approve it, and a public link lets a client watch it first without an account.
 
-If one platform fails, you get an email with that platform's reason, and you retry only that one while the rest stay posted. Temporary platform errors are retried automatically. You can also draft and schedule from ChatGPT or Claude.
+If one platform fails, you get an email with that platform's reason, and you retry only that one while the rest stay posted. Temporary platform errors are retried automatically. You can also draft and schedule from ChatGPT or Claude, which is [safer than letting them post from your browser](/blog/is-it-safe-to-let-claude-post-to-social-media).
 
 **What it misses:** Profaily posts to four platforms, not LinkedIn, X, Threads or Pinterest. It has no analytics, and no social inbox for comments and DMs, so pair it with a tool that has them if you need reports.
 
