@@ -176,6 +176,7 @@ Claude lets you add connectors on every plan, including Free. The posting tool h
 
 ## Related guides
 
+- [Is it safe to let Claude post to Instagram?](/blog/is-it-safe-to-let-claude-post-to-instagram)
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media? TikTok, YouTube and Facebook too](/blog/can-claude-post-to-social-media)
 - [Can Claude post to TikTok?](/blog/can-claude-post-to-tiktok)

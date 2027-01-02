@@ -157,6 +157,7 @@ It depends on the tool. Profaily connects any TikTok account, personal or busine
 
 ## Related guides
 
+- [Is it safe to let Claude post to TikTok?](/blog/is-it-safe-to-let-claude-post-to-tiktok)
 - [Is it safe to let Claude post to social media from your browser?](/blog/is-it-safe-to-let-claude-post-to-social-media)
 - [Can Claude post to social media?](/blog/can-claude-post-to-social-media)
 - [Can Claude post to Instagram?](/blog/can-claude-post-to-instagram)
