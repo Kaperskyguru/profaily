@@ -2,10 +2,10 @@
 category: "Publishing"
 title: "Instagram Reels Not Sharing to Facebook? How to Fix It for Your Page"
 seoTitle: "Instagram Reels Not Sharing to Facebook? How to Fix It ({year})"
-description: "Instagram Reels not sharing to your Facebook Page? Check the sharing setting, Page link, Page access and sound, or post the Reel to the Page directly."
+description: "Your Reel was shared to Instagram but could not be shared to Facebook? Check the sound, the sharing setting and the Page link, or post it directly."
 datePublished: "2026-12-27"
 author: "Solomon Eseme"
-sourcesChecked: "December 27, 2026"
+sourcesChecked: "January 2, 2027"
 cover: "Reels not sharing to [your Facebook Page]"
 coverShot: "ch-facebook-composer.jpg"
 sources:
@@ -17,13 +17,17 @@ sources:
     label: "TimeToPost: Instagram to Facebook cross-posting guide (reviewed October 18, 2026)"
   - href: "https://posteverywhere.ai/blog/how-to-cross-post-instagram-reels-to-facebook-reels"
     label: "PostEverywhere: How to cross-post Instagram Reels to Facebook Reels (April 26, 2026)"
-  - href: "https://www.guidingtech.com/fix-instagram-share-to-facebook-not-working/"
-    label: "Guiding Tech: Fix Instagram share to Facebook not working (updated September 2, 2024)"
+  - href: "https://support.label-worx.com/hc/en-us/articles/20507455423378-Instagram-Create-Engaging-Reels-with-Multiple-Audio-Tracks"
+    label: "Label Worx Help Center: Instagram Reels with multiple audio tracks (read January 2, 2027)"
 related:
   - "scheduled-posts-not-posting"
   - "schedule-instagram-reels-from-desktop"
   - "give-social-media-manager-access-without-password"
 faq:
+  - q: "What does \"Your reel was shared to Instagram but could not be shared to Facebook\" mean?"
+    a: "Your Reel is live on Instagram and only the Facebook copy failed. Check that the Reel uses one sound that's allowed on Facebook, that sharing points at the right Page, and that Instagram is still linked to it. To get it on Facebook right away, upload the same video to your Page."
+  - q: "Why can't Reels with more than one audio track be shared to Facebook?"
+    a: "Instagram lets you mix several tracks in one Reel, but a Reel with an audio mix can't be shared to Facebook. Make a version with a single sound and share that one, or upload a version to your Facebook Page directly with sound you have the rights to use there."
   - q: "Why are my Instagram Reels not sharing to Facebook?"
     a: "Most often, automatic sharing in Accounts Center is off, or it points at your personal profile instead of your Page. Other common causes are an Instagram account that isn't linked to the Page, a person whose Page access changed, and music that isn't cleared for Facebook."
   - q: "Why can't I share my Reel to my Facebook Page?"
@@ -39,9 +43,16 @@ faq:
 coverImage: "/assets/blog-featured-instagram-reels-not-sharing-to-facebook.jpg?v=22d0b6c7"
 ---
 
-When Instagram Reels aren't sharing to Facebook, it's usually one of four things. Automatic sharing is off, or it points at your personal profile instead of your Page. The Instagram account isn't linked to the Page anymore. The person who linked them lost their access to the Page. Or the Reel uses a song that isn't cleared for Facebook.
+If Instagram says "Your reel was shared to Instagram but could not be shared to Facebook", your Reel is live on Instagram. Only the Facebook copy failed.
 
-You can check all four in one sitting. If the Reels still won't arrive, post them to the Page directly, which also lets you write Facebook its own caption.
+Check these four things, in this order:
+
+1. **The sound.** A Reel with more than one audio track [can't be shared to Facebook](#audio-tracks), and some songs [aren't cleared for it](#step-5).
+2. **The sharing setting.** It may be off, or pointing at your personal profile instead of your Page. [Check it in Accounts Center](#step-3).
+3. **The link.** Instagram may not be connected to the Page anymore. [Check it from the Page](#step-4).
+4. **Page access.** The person who linked the two may have lost their access to the Page. [See who has it](#step-4).
+
+> **Need it on Facebook now?** Upload the same video to your Page. It doesn't depend on Instagram's sharing setting. [Post it to the Page yourself](#step-7), or [send one video to both apps at once](#in-profaily).
 
 We make Profaily, so we have a stake in this topic. Every fix below works with Instagram, Facebook and Meta Business Suite alone.
 
@@ -53,6 +64,8 @@ What you see tells you which step to start with. Open your Page on Facebook, fin
 
 | What you see | Most likely cause | Go to |
 |---|---|---|
+| "Could not be shared to Facebook" after you post | Sound, sharing setting or link | Step 5, then Step 3 and Step 4 |
+| "Reels with more than one audio track can't be shared to Facebook" | An audio mix | [Audio tracks](#audio-tracks) |
 | No "Share to Facebook" switch when you post the Reel | Account type or link | Step 2 and Step 4 |
 | The switch is on, but nothing arrives | Sharing setting or Page access | Step 3 and Step 4 |
 | The Reel lands on your personal profile, not the Page | Sharing points at the wrong account | Step 3 |
@@ -72,7 +85,7 @@ On Instagram, open your profile and look under your name for a category such as 
 
 On Facebook, make sure you mean a Page, not your personal profile. A Page has its own name, followers and settings, and you switch into it from your profile picture.
 
-Some fix-it guides tell you to switch Instagram to a personal account to make sharing work. Don't do that for a business. Guiding Tech (updated September 2024) notes that business accounts can post to Facebook Pages.
+Some fix-it guides tell you to switch Instagram to a personal account to make sharing work. Don't do that for a business.
 
 Moving off a professional account also turns off the business tools that depend on it, including Meta Business Suite and scheduling tools.
 
@@ -128,6 +141,16 @@ The fix is to use sound you control:
 
 If only one Reel fails, check its song first.
 
+## Why can't Reels with more than one audio track be shared to Facebook? {#audio-tracks}
+
+Because Instagram's audio mixes stay on Instagram. Instagram lets you add several tracks to one Reel, but a Reel with a mix can't be shared to Facebook, according to music distributor Label Worx's help center (read January 2, 2027).
+
+Changing your sharing settings won't help with this one. Do one of these instead:
+
+- **Use one sound.** Make the Reel again with a single track, and share that version.
+- **Mix the sound before you upload.** Do it in your video editor, using only audio you have the rights to use on both apps, so the video arrives with one soundtrack.
+- **Post a separate version to your Page.** [Step 7](#step-7) shows how.
+
 ## Step 6: Relink the apps, carefully {#step-6}
 
 If Steps 2 to 5 check out and sharing still fails, reset the connection.
@@ -173,9 +196,12 @@ If your role on the Page changes, Profaily tells you it can no longer publish th
 
 If your role in Profaily is Editor, the button reads **Send for review**, as in the screenshot. It shows the Profaily brand on our demo account, and the like and comment counts in the preview are placeholders.
 
+[Try Profaily free for 14 days](https://app.useprofaily.com/auth/register?utm_source=blog&utm_medium=article&utm_campaign=instagram-reels-not-sharing-to-facebook "button")
+
 ## Which Reels can't be shared to Facebook? {#limits}
 
 - **Reels with a song that isn't cleared for Facebook.** No setting changes that, so swap the sound.
+- **Reels with more than one audio track.** Share a version with a single sound instead.
 - **Most Reels posted before you turned sharing on.** The setting covers new Reels. Upload older ones to the Page directly.
 - **Reels for a Page nobody on your team controls.** If no one has full control of the Page, get that back first, starting from Meta's Page access settings. Scheduling tools also can't post to personal profiles, because Facebook only lets apps publish to Pages.
 
@@ -186,6 +212,14 @@ We made a free one: [the Reels-to-Facebook check (CSV)](/assets/blog/instagram-r
 Each row is one check, in the order of this guide, with where to look and what to do if it fails. Run it once when sharing breaks, and again when someone with Page access leaves.
 
 ## Frequently asked questions {#faq}
+
+### What does "Your reel was shared to Instagram but could not be shared to Facebook" mean?
+
+Your Reel is live on Instagram and only the Facebook copy failed. Check that the Reel uses one sound that's allowed on Facebook, that sharing points at the right Page, and that Instagram is still linked to it. To get it on Facebook right away, upload the same video to your Page.
+
+### Why can't Reels with more than one audio track be shared to Facebook?
+
+Instagram lets you mix several tracks in one Reel, but a Reel with an audio mix can't be shared to Facebook. Make a version with a single sound and share that one, or upload a version to your Facebook Page directly with sound you have the rights to use there.
 
 ### Why are my Instagram Reels not sharing to Facebook?
 
