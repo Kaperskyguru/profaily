@@ -190,7 +190,7 @@ AI assistants like Claude and ChatGPT can now connect to scheduling tools and pr
 
 But an assistant works fast and sounds confident, even when it's wrong. It can pick the wrong clip or miss the tone of your brand, and you'd hear about it from your audience.
 
-I found it telling that TikTok has already built a human check into its rules: a preview, a privacy choice you make yourself, and your consent before anything is posted. I'd do the same with any AI assistant. Let it draft and schedule. Keep the final yes with a person.
+I found it telling that TikTok has already built a human check into its rules: a preview, a privacy choice you make yourself, and your consent before anything is posted. I'd do the same with any AI assistant. Let it draft and schedule. Keep the final yes with a person. How the assistant posts matters too: [a connector is safer than your browser](/blog/is-it-safe-to-let-claude-post-to-social-media).
 
 ## Where Profaily fits {#profaily}
 

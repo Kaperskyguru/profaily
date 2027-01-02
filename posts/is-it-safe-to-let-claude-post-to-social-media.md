@@ -180,7 +180,9 @@ It doesn't need to. With a connector, you sign in on the platform's own page, no
 ## Related guides
 
 - [Can Claude post to social media? How to post videos from Claude](/blog/can-claude-post-to-social-media)
+- [Post videos to TikTok, Reels and Shorts with Grok Build](/blog/publish-videos-with-grok-build)
 - [Is it safe to connect your social media accounts to Profaily?](/blog/is-profaily-safe-to-connect-social-media-accounts)
+- [How to get client approval on videos before they post](/blog/how-to-get-client-approval-on-videos-before-they-post)
 - [The full short-form video publishing workflow](/blog/short-form-video-publishing-workflow)
 - [How to post to TikTok, Reels and Shorts at the same time](/blog/post-to-tiktok-reels-shorts-at-the-same-time)
 - [How to give a social media manager access without your password](/blog/give-social-media-manager-access-without-password)

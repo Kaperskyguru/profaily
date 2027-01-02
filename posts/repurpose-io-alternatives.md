@@ -162,7 +162,7 @@ Every platform is checked and marked Ready, or told what to fix, before you sche
 
 A week of videos can come in at once from Google Drive, Dropbox, OneDrive or a CSV file. On the Business plan, an Editor's video waits for a Producer or Admin to approve it, and a public link lets a client watch it first without an account.
 
-If one platform fails, you get an email with that platform's reason, and you retry only that one while the rest stay posted. A connection that needs renewing shows an amber mark on the brand, so you can reconnect before the next video. You can also draft and schedule from ChatGPT or Claude.
+If one platform fails, you get an email with that platform's reason, and you retry only that one while the rest stay posted. A connection that needs renewing shows an amber mark on the brand, so you can reconnect before the next video. You can also draft and schedule from ChatGPT or Claude. If you let an AI assistant post for you, [check how it gets into your accounts](/blog/is-it-safe-to-let-claude-post-to-social-media) first.
 
 **What it misses:** Profaily doesn't watch your TikTok and copy new posts over; you upload or import each video. It posts to four platforms, not Snapchat, Pinterest, LinkedIn, X or Threads.
 

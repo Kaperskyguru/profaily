@@ -192,7 +192,7 @@ Profaily covers Steps 2 to 7 in one place. You bring the finished file.
 
 The screenshots show demo accounts. Reviews and roles depend on the plan, and the [pricing page](/pricing) has the details.
 
-If you work in Claude, you can do most of this by asking. See [how to post videos from Claude](/blog/can-claude-post-to-social-media).
+If you work in Claude, you can do most of this by asking. See [how to post videos from Claude](/blog/can-claude-post-to-social-media), and [what's safe to let Claude do on your accounts](/blog/is-it-safe-to-let-claude-post-to-social-media).
 
 ## FAQ {#faq}
 
