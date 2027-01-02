@@ -11,6 +11,7 @@ step,check,where to look,if it fails
 4,The person who linked it still has full control of the Page,Page settings: Page access,Have a current admin with full control disconnect and reconnect Instagram
 4,People who only post have the Content task,Page settings: Page access,Ask an admin to give them the Content task
 5,The Reel uses sound you control,The Reel's audio,Use original audio / a voiceover / a licensed track / Meta's Sound Collection
+5,The Reel has one audio track and not a mix,The Reel's audio when you edit it,Make a version with a single sound or post it to the Page directly
 6,Both apps are up to date,App Store or Google Play,Update and test again
 6,You logged out and back in to both apps,Instagram and Facebook,Log out and in then post a test Reel
 6,Facebook was removed and added again in Accounts Center,Accounts Center > Accounts,Remove and re-add then redo the step 3 checks

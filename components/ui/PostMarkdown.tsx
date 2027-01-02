@@ -9,6 +9,7 @@ import { EXPLICIT_ID, idMaker } from "@/content/posts/headings";
  *  - a blockquote becomes <div class="article-callout"> holding its first paragraph's inline content
  *  - a table is wrapped as div.table-wrap.article-table-wrap > table.article-table (the shared table primitive)
  *  - http(s) links open in a new tab (target + rel); internal links stay plain
+ *  - `[label](url "button")` becomes the mint button, and stays in the same tab like every other sign-up button
  *  - top-level blocks are separated by a single " " text node, and no whitespace nodes are emitted
  *    inside lists and tables (the template previously did the same with hand-written JSX)
  */
@@ -33,7 +34,10 @@ function transform(node: Element, nextId: (text: string) => string): Element {
       node.properties = { ...node.properties, id: nextId(plain(node)) };
     }
   }
-  if (node.tagName === "a" && /^https?:\/\//.test(String(node.properties?.href))) {
+  if (node.tagName === "a" && node.properties?.title === "button") {
+    const { title: _title, ...rest } = node.properties;
+    node.properties = { ...rest, className: ["btn", "btn-mint"] };
+  } else if (node.tagName === "a" && /^https?:\/\//.test(String(node.properties?.href))) {
     node.properties = { ...node.properties, target: "_blank", rel: ["noopener", "noreferrer"] };
   }
   // A screen recording: `![what it shows](/assets/help/<slug>/flow.mp4)` plays silently on a loop, like a GIF,
