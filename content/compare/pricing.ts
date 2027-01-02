@@ -16,8 +16,8 @@ import { plans } from "@/content/plans";
 
 export const CHECKED = "20 November 2026";
 /** CBN NFEM volume-weighted rate, ₦ per $1. */
-export const NGN_PER_USD = 1396.5;
-export const RATE_DATE = "24 December 2026";
+export const NGN_PER_USD = 1387.11;
+export const RATE_DATE = "30 December 2026";
 
 /** One plan's column. `usd` is the monthly price for TikTok, Instagram and YouTube; `basis` says how it adds up. */
 export type PlanColumn = {
@@ -72,7 +72,7 @@ export const rivalPricing: Record<string, RivalPricing> = {
   },
   "repurpose-io-alternative": {
     solo: { name: "Starter", usd: 35, brands: "Not stated", channels: "3 per network", people: "Not stated", posts: "1,000 posts a month" },
-    team: { name: "Pro", usd: 79, brands: "Up to 10", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Yes, length not stated" },
+    team: { name: "Pro", usd: 79, brands: "Up to 10", channels: "10 per network", people: "Not stated", posts: "Unlimited", approvals: "Not stated", trial: "Free plan instead" },
   },
   "hootsuite-alternative": {
     solo: { name: "Essentials", usd: 69, basis: "billed yearly", brands: "Not stated", channels: "5", people: "Just you", posts: "Unlimited" },
@@ -129,6 +129,15 @@ export const rivalPricing: Record<string, RivalPricing> = {
   "contentstudio-alternative": {
     solo: { name: "Standard", usd: 29, brands: "1 workspace", channels: "5 social accounts", people: "Just you", posts: "Unlimited" },
     team: { name: "Advanced", usd: 69, basis: "extra users and accounts cost more", brands: "2 workspaces", channels: "10 social accounts", people: "2", posts: "Unlimited", approvals: "Approval workflow; client approvals on Agency", trial: "7 days" },
+  },
+  // Sprout: approvals per support article 205974715 (Professional and Advanced); Professional shows only its yearly price.
+  "sprout-social-alternative": {
+    solo: { name: "Essentials", usd: 99, basis: "per seat, billed monthly", brands: "Not stated", channels: "5 social profiles", people: "Paid per seat", posts: "Not stated" },
+    team: { name: "Professional", usd: 299, basis: "per seat, billed yearly", brands: "Not stated", channels: "Unlimited profiles", people: "Paid per seat", posts: "Not stated", approvals: "Multi-step workflows", trial: "30 days" },
+  },
+  "agorapulse-alternative": {
+    solo: { name: "Standard", usd: 99, basis: "per user, billed monthly", brands: "Not stated", channels: "10 social profiles", people: "Paid per user", posts: "Unlimited" },
+    team: { name: "Professional", usd: 149, basis: "per user, billed monthly", brands: "Not stated", channels: "10 social profiles", people: "Paid per user", posts: "Unlimited", approvals: "One-step; multi-step on Custom", trial: "30 days" },
   },
   "quso-ai-alternative": {
     solo: { name: "Essential", usd: 39, brands: "1 social set, more as an add-on", channels: "1 of each network per set", people: "Just you; seats are an add-on", posts: "50 a month" },
